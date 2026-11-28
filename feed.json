@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T07:54:31Z",
+  "generatedAt": "2026-11-28T17:35:48Z",
   "articles": [
+    {
+      "id": "de47f60327c9e6d2e2e28d11",
+      "title": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and",
+      "summary": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and lidar systems. Full details in the com Facebook",
+      "category": "Defense",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGVna1J1RnF1TzByQmNodXUtTFNMOXEtZzRVb1dmc2dFS0tiNTZKaktKWXl0R3ZGbFN6eHNjS3pKcnQzbWRLWVNaWnJJTHdqR2hBSXJXTVFhel9uNUV6Y3M5VnBKeUpuTVMtNG02VGRndldzZ0dqUnhDVUJWVlpPV0lDVF9abHRQZHRPck1GZjAzRVR1eW1aSkF2UDFCZGZsY2dvQ3Y4RXN5cmlnai1CdlBBRl90Q2kydzNJZThLRkFMSEt5cmNYNFlPRi04X3pWTGFGWU1UdUdCOTdQSU5WZWN5UQ?oc=5",
+      "publishedAt": "2026-11-28T16:30:00Z"
+    },
     {
       "id": "9aa5c3ef59fceb3b922f75be",
       "title": "From tragedy to transformation: The story of the Turkey Creek Flood Damage Reduction Project",
@@ -352,15 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/11/24/opening-remarks-from-william-toti-to-be-undersecretary-of-the-navy",
       "publishedAt": "2026-11-24T14:42:57Z"
-    },
-    {
-      "id": "ae1073ac7eef9ebb00f30b9e",
-      "title": "Armaments Center thanked for contributions to thriving Dover school robotics team",
-      "summary": "PICATINNY ARSENAL, N.J. - The Dover School Board gave its thanks to the U.S. Army Combat Capabilities Development Command (DEVCOM) Armaments Center for sponsoring its district’s robotics team during its business meeting on Tuesday, Nov. 17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580153/armaments-center-thanked-contributions-thriving-dover-school-robotics-team",
-      "publishedAt": "2026-11-24T13:17:38Z"
     }
   ],
   "nextPage": "pages/page-2.json"

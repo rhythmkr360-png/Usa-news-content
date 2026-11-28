@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T07:54:31Z",
+  "generatedAt": "2026-11-28T17:35:48Z",
   "articles": [
+    {
+      "id": "bb061be407c1f89ef5d8d449",
+      "title": "Hegseth, in Caracas, announces US-Venezuela military partnership agreement",
+      "summary": "U.S. Defense Secretary Pete Hegseth announced a new agreement on military cooperation with Venezuela in his first visit to the country since U.S. special forces deposed President Nicolas Maduro in a January raid.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/11/19/hegseth-in-caracas-announces-us-venezuela-military-partnership-agreement/",
+      "publishedAt": "2026-11-19T17:03:28Z"
+    },
     {
       "id": "e58e7d211d98896e33494612",
       "title": "CycloKinetics wins $86.3 million Pentagon contract for alternative fuels",
@@ -271,33 +280,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/579634/preventing-illness-global-stage-navy-corpsman-reflects-pacific-partnership-2026",
       "publishedAt": "2026-11-18T17:54:35Z"
-    },
-    {
-      "id": "84e91c7d8113c5e6535b5b94",
-      "title": "Report to Congress on the Defense Innovation Ecosystem",
-      "summary": "The following is the Nov. 16, 2026, Congressional Research Service report, the Defense Innovation Ecosystem. From the Report Providing for the national defense is a central concern of Congress. Technological advantage has long contributed to decisive U.S. military victories and deterred potential conflicts. Underpinning U.S.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/18/report-to-congress-on-the-defense-innovation-ecosystem",
-      "publishedAt": "2026-11-18T15:32:41Z"
-    },
-    {
-      "id": "541390114241cf3309ce208f",
-      "title": "The Pentagon fails another audit. Can it turn things around by 2028?",
-      "summary": "The Defense Department has struggled for years to get its books in order. Now, officials say a new approach could change that.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/the-pentagon-fails-another-audit-can-it-turn-things-around-by-2028/",
-      "publishedAt": "2026-11-18T14:23:52Z"
-    },
-    {
-      "id": "35a6f6c317c6fb9ecf4ffdde",
-      "title": "AFRICOM commander visits Mali, Senegal to address regional security",
-      "summary": "U.S. Air Force Gen. Dagvin Anderson, commander of U.S. Africa Command, completed a multi-day trip to West Africa Nov. 10-12.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579593/africom-commander-visits-mali-senegal-address-regional-security",
-      "publishedAt": "2026-11-18T09:16:51Z"
     }
   ]
 }

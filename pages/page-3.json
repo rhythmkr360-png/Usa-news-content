@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T07:54:31Z",
+  "generatedAt": "2026-11-28T17:35:48Z",
   "articles": [
+    {
+      "id": "71835a7beb6a6bb6ebaaa75c",
+      "title": "Col. Carrie Wentzel reflects on 25 years of service during retirement ceremony",
+      "summary": "The Washington National Guard honored Col. Carrie Wentzel at a Nov. 7, 2026, retirement ceremony at Camp Murray, Washington, after nearly 25 years of military service.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/579993/col-carrie-wentzel-reflects-25-years-service-during-retirement-ceremony",
+      "publishedAt": "2026-11-20T20:25:52Z"
+    },
     {
       "id": "d7a7ee244126abe54e375339",
       "title": "Oklahoma Army National Guard's Camp Gruber Training Center holds change of command",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/579759/fort-lee-announces-holiday-office-hours",
       "publishedAt": "2026-11-19T18:49:00Z"
-    },
-    {
-      "id": "bb061be407c1f89ef5d8d449",
-      "title": "Hegseth, in Caracas, announces US-Venezuela military partnership agreement",
-      "summary": "U.S. Defense Secretary Pete Hegseth announced a new agreement on military cooperation with Venezuela in his first visit to the country since U.S. special forces deposed President Nicolas Maduro in a January raid.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/11/19/hegseth-in-caracas-announces-us-venezuela-military-partnership-agreement/",
-      "publishedAt": "2026-11-19T17:03:28Z"
     }
   ],
   "nextPage": "page-4.json"

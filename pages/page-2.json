@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T07:54:31Z",
+  "generatedAt": "2026-11-28T17:35:48Z",
   "articles": [
+    {
+      "id": "ae1073ac7eef9ebb00f30b9e",
+      "title": "Armaments Center thanked for contributions to thriving Dover school robotics team",
+      "summary": "PICATINNY ARSENAL, N.J. - The Dover School Board gave its thanks to the U.S. Army Combat Capabilities Development Command (DEVCOM) Armaments Center for sponsoring its district’s robotics team during its business meeting on Tuesday, Nov. 17.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580153/armaments-center-thanked-contributions-thriving-dover-school-robotics-team",
+      "publishedAt": "2026-11-24T13:17:38Z"
+    },
     {
       "id": "d320d0f064975a5ed620a937",
       "title": "U.S. Army pilots join NATO partners at Latvia’s 108th independence day flyover",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/579988/netcom-puts-people-first-through-recognition-engagement-and-transparent-leadership",
       "publishedAt": "2026-11-20T20:39:47Z"
-    },
-    {
-      "id": "71835a7beb6a6bb6ebaaa75c",
-      "title": "Col. Carrie Wentzel reflects on 25 years of service during retirement ceremony",
-      "summary": "The Washington National Guard honored Col. Carrie Wentzel at a Nov. 7, 2026, retirement ceremony at Camp Murray, Washington, after nearly 25 years of military service.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579993/col-carrie-wentzel-reflects-25-years-service-during-retirement-ceremony",
-      "publishedAt": "2026-11-20T20:25:52Z"
     }
   ],
   "nextPage": "page-3.json"
