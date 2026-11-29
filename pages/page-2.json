@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T07:33:17Z",
+  "generatedAt": "2026-11-29T17:54:43Z",
   "articles": [
+    {
+      "id": "e047b97246b2a6c56ed29c5b",
+      "title": "Opening Remarks from William Toti to be Undersecretary of the Navy",
+      "summary": "The following are William Toti’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Nov. 19, 2026, hearing to consider Toti to be the undersecretary of the Navy. From the Report The hearing saw testimony from Toti who has served in an acting capacity since May.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/24/opening-remarks-from-william-toti-to-be-undersecretary-of-the-navy",
+      "publishedAt": "2026-11-24T14:42:57Z"
+    },
     {
       "id": "ae1073ac7eef9ebb00f30b9e",
       "title": "Armaments Center thanked for contributions to thriving Dover school robotics team",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/579995/fort-buchanan-recognizes-army-recruiter-contributions-soldier-readiness-community-engagement",
       "publishedAt": "2026-11-20T20:47:28Z"
-    },
-    {
-      "id": "4b18f4a45fcc9520970aa0c8",
-      "title": "NETCOM puts people first through recognition, engagement and transparent leadership",
-      "summary": "FORT HUACHUCA, Ariz. — From early morning physical training to an afternoon command headquarters town hall, the U.S. Army Network Enterprise Technology Command (NETCOM) dedicated November 6th, 2026 to its most important asset, its people.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579988/netcom-puts-people-first-through-recognition-engagement-and-transparent-leadership",
-      "publishedAt": "2026-11-20T20:39:47Z"
     }
   ],
   "nextPage": "page-3.json"

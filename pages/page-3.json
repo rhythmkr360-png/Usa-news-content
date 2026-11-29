@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T07:33:17Z",
+  "generatedAt": "2026-11-29T17:54:43Z",
   "articles": [
+    {
+      "id": "4b18f4a45fcc9520970aa0c8",
+      "title": "NETCOM puts people first through recognition, engagement and transparent leadership",
+      "summary": "FORT HUACHUCA, Ariz. — From early morning physical training to an afternoon command headquarters town hall, the U.S. Army Network Enterprise Technology Command (NETCOM) dedicated November 6th, 2026 to its most important asset, its people.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/579988/netcom-puts-people-first-through-recognition-engagement-and-transparent-leadership",
+      "publishedAt": "2026-11-20T20:39:47Z"
+    },
     {
       "id": "71835a7beb6a6bb6ebaaa75c",
       "title": "Col. Carrie Wentzel reflects on 25 years of service during retirement ceremony",
@@ -352,15 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/11/19/pentagon-lacks-overarching-plan-for-munitions-production-watchdog-warns/",
       "publishedAt": "2026-11-19T18:59:12Z"
-    },
-    {
-      "id": "cdf192e1874ce5337311b521",
-      "title": "Fort Lee announces holiday office hours",
-      "summary": "Many Fort Lee offices will change their hours of operation and/or close on specific days during the holidays, including Thanksgiving break Nov. 26-29 and Holiday Block Leave Dec. 17 to Jan. 2. This reduction is aligned with the Army’s annual HBL, whereby U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579759/fort-lee-announces-holiday-office-hours",
-      "publishedAt": "2026-11-19T18:49:00Z"
     }
   ],
   "nextPage": "page-4.json"

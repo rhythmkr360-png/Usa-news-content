@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T07:33:17Z",
+  "generatedAt": "2026-11-29T17:54:43Z",
   "articles": [
+    {
+      "id": "dfe5a7f9ec336e90f0a86479",
+      "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
+      "summary": "SURABAYA, Indonesia (Nov. 29, 2026) – Sailors from U.S. 7th Fleet and Tentara Nasional Indonesia Angkatan Laut (TNI-AL) successfully concluded Cooperation Afloat Readiness and Training (CARAT) Indonesia 2026 with a closing ceremony in Surabaya, Nov. 29.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
+      "publishedAt": "2026-11-29T10:08:15Z"
+    },
     {
       "id": "de47f60327c9e6d2e2e28d11",
       "title": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and",
@@ -352,15 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
       "publishedAt": "2026-11-24T16:30:00Z"
-    },
-    {
-      "id": "e047b97246b2a6c56ed29c5b",
-      "title": "Opening Remarks from William Toti to be Undersecretary of the Navy",
-      "summary": "The following are William Toti’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Nov. 19, 2026, hearing to consider Toti to be the undersecretary of the Navy. From the Report The hearing saw testimony from Toti who has served in an acting capacity since May.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/24/opening-remarks-from-william-toti-to-be-undersecretary-of-the-navy",
-      "publishedAt": "2026-11-24T14:42:57Z"
     }
   ],
   "nextPage": "pages/page-2.json"
