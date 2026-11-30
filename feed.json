@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T17:54:43Z",
+  "generatedAt": "2026-11-30T00:21:45Z",
   "articles": [
+    {
+      "id": "280ca966b89cf4e0f11d887e",
+      "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
+      "summary": "A Georgia Army National Guard HH-60M MEDEVAC crew assigned to Joint Task Force–Southern Border rescued a stranded hiker near Emory Peak in Big Bend National Park on Thanksgiving Day. The crew conducted a complex hoist recovery in steep, windy terrain and transported the hiker for further medical care.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
+      "publishedAt": "2026-11-29T21:34:04Z"
+    },
+    {
+      "id": "3b658724839256a562d4574f",
+      "title": "WHY I SERVE: LRMC Chaplain Answers the Call to Serve Soldiers and Their Families",
+      "summary": "In 2008, the evening news reports carried a steady drumbeat of tension in the middle east. The U.S. military was in the midst of a troop surge, deploying tens of thousands of service members into volatile combat zones. While many Americans watched with concern for their loved serving overseas, Chaplain Randy Croel saw an opportunity to serve.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
+      "publishedAt": "2026-11-29T20:22:58Z"
+    },
     {
       "id": "dfe5a7f9ec336e90f0a86479",
       "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580222/ussf-cso-gen-schiess-promotes-guardian-ethos-ssc-all-call",
       "publishedAt": "2026-11-24T20:21:23Z"
-    },
-    {
-      "id": "925c0bc003a1909b4e254531",
-      "title": "Camp Murray Memorial Trail sculpture proposal honors Washington Guard’s World War II fallen",
-      "summary": "Sculptor Mardie Rees’ 2-foot clay model could become the first memorial sculpture on the Camp Murray Memorial Trail.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580214/camp-murray-memorial-trail-sculpture-proposal-honors-washington-guards-world-war-ii-fallen",
-      "publishedAt": "2026-11-24T19:37:47Z"
-    },
-    {
-      "id": "a173de5b0c9865652b759f10",
-      "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
-      "summary": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
-      "publishedAt": "2026-11-24T16:30:00Z"
     }
   ],
   "nextPage": "pages/page-2.json"

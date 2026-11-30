@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T17:54:43Z",
+  "generatedAt": "2026-11-30T00:21:45Z",
   "articles": [
+    {
+      "id": "925c0bc003a1909b4e254531",
+      "title": "Camp Murray Memorial Trail sculpture proposal honors Washington Guard’s World War II fallen",
+      "summary": "Sculptor Mardie Rees’ 2-foot clay model could become the first memorial sculpture on the Camp Murray Memorial Trail.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580214/camp-murray-memorial-trail-sculpture-proposal-honors-washington-guards-world-war-ii-fallen",
+      "publishedAt": "2026-11-24T19:37:47Z"
+    },
+    {
+      "id": "a173de5b0c9865652b759f10",
+      "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
+      "summary": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
+      "publishedAt": "2026-11-24T16:30:00Z"
+    },
     {
       "id": "e047b97246b2a6c56ed29c5b",
       "title": "Opening Remarks from William Toti to be Undersecretary of the Navy",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/579998/presidio-monterey-recognizes-youth-leaders-porter-youth-center",
       "publishedAt": "2026-11-20T21:55:02Z"
-    },
-    {
-      "id": "90669907ac9bcc3d7cb4aad6",
-      "title": "Navy’s Shipbuilding Plan Would Exceed Budget Estimates by Hundreds of Billions, CBO Finds",
-      "summary": "Increasing the size of the Navy’s fleet by 112 ships over the next three decades would require a 41 percent increase in the sea service’s annual budget and exceed the Navy’s own budget estimates by about 18 percent – a total delta of some $234 billion. That’s according to a new analysis from the Congressional Budget Office, released Wednesday.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
-      "publishedAt": "2026-11-20T20:57:51Z"
-    },
-    {
-      "id": "62e6bb812b70ea23918a8817",
-      "title": "Fort Buchanan recognizes Army recruiter for contributions to Soldier readiness, community engagement",
-      "summary": "— Soldiers gathered at the installation headquarters Nov. 20 to witness the recognition of Staff Sgt. Julie M. Perez Gomez, a recruiter assigned to the U.S. Army San Juan Recruiting Company, as Col. David L. Brewer, Fort Buchanan garrison commander, presented her with the Army Commendation Medal for her contributions to the installation.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579995/fort-buchanan-recognizes-army-recruiter-contributions-soldier-readiness-community-engagement",
-      "publishedAt": "2026-11-20T20:47:28Z"
     }
   ],
   "nextPage": "page-3.json"

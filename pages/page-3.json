@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T17:54:43Z",
+  "generatedAt": "2026-11-30T00:21:45Z",
   "articles": [
+    {
+      "id": "90669907ac9bcc3d7cb4aad6",
+      "title": "Navy’s Shipbuilding Plan Would Exceed Budget Estimates by Hundreds of Billions, CBO Finds",
+      "summary": "Increasing the size of the Navy’s fleet by 112 ships over the next three decades would require a 41 percent increase in the sea service’s annual budget and exceed the Navy’s own budget estimates by about 18 percent – a total delta of some $234 billion. That’s according to a new analysis from the Congressional Budget Office, released Wednesday.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
+      "publishedAt": "2026-11-20T20:57:51Z"
+    },
+    {
+      "id": "62e6bb812b70ea23918a8817",
+      "title": "Fort Buchanan recognizes Army recruiter for contributions to Soldier readiness, community engagement",
+      "summary": "— Soldiers gathered at the installation headquarters Nov. 20 to witness the recognition of Staff Sgt. Julie M. Perez Gomez, a recruiter assigned to the U.S. Army San Juan Recruiting Company, as Col. David L. Brewer, Fort Buchanan garrison commander, presented her with the Army Commendation Medal for her contributions to the installation.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/579995/fort-buchanan-recognizes-army-recruiter-contributions-soldier-readiness-community-engagement",
+      "publishedAt": "2026-11-20T20:47:28Z"
+    },
     {
       "id": "4b18f4a45fcc9520970aa0c8",
       "title": "NETCOM puts people first through recognition, engagement and transparent leadership",
@@ -190,178 +208,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/579802/utah-national-guard-welcomes-new-senior-enlisted-leader-csm-spencer-nielsen-retires-after-33-years-service",
       "publishedAt": "2026-11-20T01:13:56Z"
-    },
-    {
-      "id": "a03ef8f72f0364c555c0988d",
-      "title": "U.S. Army Yuma Proving Ground Soldiers spread Thanksgiving cheer",
-      "summary": "The residents of the Arizona State Veteran Home Yuma are having a happier Thanksgiving after a visit from Soldiers from U.S. Army Yuma Proving Ground.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579800/us-army-yuma-proving-ground-soldiers-spread-thanksgiving-cheer",
-      "publishedAt": "2026-11-19T23:59:19Z"
-    },
-    {
-      "id": "f9276de3283ed3ff3fbc6d43",
-      "title": "A Different Path to Service: Federal Way Sailor Returns to His Recruiting Roots",
-      "summary": "For Conner DeCoursey, returning home from Marine Corps recruit training in 2025 was not the homecoming he had imagined. He had left Federal Way, Washington, determined to earn the title of United States Marine, beginning what he believed would be a career serving his country.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579795/different-path-service-federal-way-sailor-returns-his-recruiting-roots",
-      "publishedAt": "2026-11-19T22:55:34Z"
-    },
-    {
-      "id": "f3ebd75a6e6a298f6a2abbdf",
-      "title": "JPMRC 27-01: 5th SFAB Validates Advisor Readiness, Refines Warfighting Role",
-      "summary": "SCHOFIELD BARRACKS, Hawaii — As the U.S. Army continues to transform how it fights, Soldiers assigned to the 5th Security Force Assistance Brigade (5th SFAB) are leveraging the Joint Pacific Multinational Readiness Center (JPMRC) 27-01 rotation in Hawaii to validate Force Package Task Force elements preparing for upcoming deployments while further…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579792/jpmrc-27-01-5th-sfab-validates-advisor-readiness-refines-warfighting-role",
-      "publishedAt": "2026-11-19T22:32:50Z"
-    },
-    {
-      "id": "5fc372221f52687e8453718f",
-      "title": "La. Guard’s 773d Military Police Battalion welcomes new commander",
-      "summary": "PINEVILLE, La. – The Louisiana National Guard’s 773d Military Police Battalion, 139th Regional Support Group, welcomed a new commander during a change of command ceremony at the Armed Forces Readiness Center at Camp Beauregard, Nov. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579787/la-guards-773d-military-police-battalion-welcomes-new-commander",
-      "publishedAt": "2026-11-19T22:09:42Z"
-    },
-    {
-      "id": "8f2ee6fbf256df74b631d680",
-      "title": "159th Fighter Wing gains new cyberspace operations squadron",
-      "summary": "NEW ORLEANS – The Louisiana Air National Guard’s 122d Air Support Operations Squadron was redesignated as the 122d Cyberspace Operations Squadron during a ceremony at Jackson Barracks, Nov. 7, 2026, establishing a new cyber mission within the 159th Fighter Wing.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579784/159th-fighter-wing-gains-new-cyberspace-operations-squadron",
-      "publishedAt": "2026-11-19T22:09:41Z"
-    },
-    {
-      "id": "772aeba035bdb120e139846b",
-      "title": "DSCU and Armenian Defense Leaders Partner to Advance Military Transformation in Armenia",
-      "summary": "The Defense Security Cooperation University (DSCU) spearheaded an intensive Strategic Leadership and Planning course here, marking a significant milestone in Armenia’s military transformation and deepening bilateral defense cooperation with the United States.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579785/dscu-and-armenian-defense-leaders-partner-advance-military-transformation-armenia",
-      "publishedAt": "2026-11-19T21:57:37Z"
-    },
-    {
-      "id": "cffe26b76940d30ae11e9ba3",
-      "title": "Modernizing Mateship: Marine Corps Acquisition Leaders Strengthen Partnerships With Australia",
-      "summary": "Portfolio Acquisition Executive Marine Corps (PAE MC) officials traveled Sept. 28 to Oct. 10 to strengthen military partnerships and explore how Australia's industrial capacity could help sustain U.S. Marines operating across the Pacific theater. Led by Col.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579782/modernizing-mateship-marine-corps-acquisition-leaders-strengthen-partnerships-with-australia",
-      "publishedAt": "2026-11-19T21:36:46Z"
-    },
-    {
-      "id": "fc74ba423f01d563f80ee762",
-      "title": "Navy Wants New U.S. Frigate Shipyard Paid for by Foreign Shipbuilder",
-      "summary": "WASHINGTON — The Navy wants a new foreign-owned shipyard devoted to building small surface combatants in the United States, the service’s nominee for its number two civilian told lawmakers Thursday. Pressed by Sen.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder",
-      "publishedAt": "2026-11-19T21:15:50Z"
-    },
-    {
-      "id": "9571bdde2ebb95e64c05648c",
-      "title": "U.S. Expands Iranian Blockade As Ship Attacks Continue",
-      "summary": "The U.S. expanded its blockade of Iranian ports and coastline to include any ship that receives cargo via ship-to-ship transfer, according to Joint Maritime Information Center.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue",
-      "publishedAt": "2026-11-19T20:54:23Z"
-    },
-    {
-      "id": "70b669e0776c904a37436407",
-      "title": "xTech|Kinetic Reach Competition Seeks Next-Generation Agile Sustainment Solutions",
-      "summary": "The Army FUZE xTech Program, in partnership with G-TEAD and USAREUR-AF, has launched xTech|Kinetic Reach, a competition focused on sustainment and mobility technologies that support distributed operations at the tactical edge.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579775/xtech-kinetic-reach-competition-seeks-next-generation-agile-sustainment-solutions",
-      "publishedAt": "2026-11-19T20:18:06Z"
-    },
-    {
-      "id": "90fbf5ddb78bdd1770264fa4",
-      "title": "Washington Army National Guard, Singapore Army Begin Planning for Tiger Balm 2027",
-      "summary": "Washington Army National Guard and Singapore Army soldiers met at Mandai Hill Camp, Singapore, Oct. 19–23, 2026, for the initial planning conference for Exercise Tiger Balm 2027.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579774/washington-army-national-guard-singapore-army-begin-planning-tiger-balm-2027",
-      "publishedAt": "2026-11-19T20:12:10Z"
-    },
-    {
-      "id": "b8e4f3f103bbf30b3473455b",
-      "title": "U.S. Naval Academy Class of 2027 Obtain Career Assignments",
-      "summary": "A total of 1,041 midshipmen in the U.S. Naval Academy Class of 2027 received their service assignments in Bancroft Hall in Annapolis, Maryland, Nov. 19, 2026, marking a major milestone toward their May 2027 commissioning.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579773/us-naval-academy-class-2027-obtain-career-assignments",
-      "publishedAt": "2026-11-19T20:07:25Z"
-    },
-    {
-      "id": "da2897229a50e6dce726faf2",
-      "title": "READOUT: Pacific Fleet Commander’s travel to Papua New Guinea, Nov. 15-17",
-      "summary": "U.S. Navy Adm. Steve Koehler, commander, U.S. Pacific Fleet, visited Port Moresby, Papua New Guines, Nov. 15-17 to affirm the longstanding partnership and bilateral relationship between Papua New Guinea and the United States.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579768/readout-pacific-fleet-commanders-travel-papua-new-guinea-nov-15-17",
-      "publishedAt": "2026-11-19T19:59:03Z"
-    },
-    {
-      "id": "73ea987b1ac0a3334b68ede6",
-      "title": "READOUT: Pacific Fleet Commander’s travel to Tonga, Nov. 17-19",
-      "summary": "U.S. Navy Adm. Steve Koehler, commander, U.S. Pacific Fleet, traveled to Nuku’alofa, Tonga, Nov. 17-19 to reaffirm the longstanding partnership and deepening defense ties between the Kingdom of Tonga and the United States in support of shared maritime security and regional stability.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579771/readout-pacific-fleet-commanders-travel-tonga-nov-17-19",
-      "publishedAt": "2026-11-19T19:58:51Z"
-    },
-    {
-      "id": "a8db76e3f140fe80ae9241ac",
-      "title": "Candidates are lining up to be the next top HASC Republican.",
-      "summary": "With Democrats preparing to take control of the House Armed Services Committee, a Republican leadership race could shape the next round of Pentagon oversight.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/new-leadership-new-tensions-for-top-house-defense-panel/",
-      "publishedAt": "2026-11-19T19:54:46Z"
-    },
-    {
-      "id": "49de806ab35273a67f173c4a",
-      "title": "Teen panelists turn leadership into action for Wisconsin military youth",
-      "summary": "Nine military youth representatives participated in the Wisconsin National Guard Child and Youth Program’s State Teen Panel Fall Leadership Summit Nov. 13-15 at the Wisconsin Lions Camp.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579766/teen-panelists-turn-leadership-into-action-wisconsin-military-youth",
-      "publishedAt": "2026-11-19T19:47:26Z"
-    },
-    {
-      "id": "00155eb92640b2450dd083d7",
-      "title": "Army Guard senior leaders align on mobilization, combat readiness at 2026 GTCC",
-      "summary": "NORTH LITTLE ROCK, Ark. — Army National Guard senior commanders gathered Nov. 6-8 at the National Guard Professional Education Center at Camp Robinson for the 2026 Green Tab Commanders Conference. Hosted by Lt. Gen. Jonathan M.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579762/army-guard-senior-leaders-align-mobilization-combat-readiness-2026-gtcc",
-      "publishedAt": "2026-11-19T19:26:03Z"
-    },
-    {
-      "id": "6ea78fe01703ad0318523394",
-      "title": "NSWCPD Industry Day Connects Government and Industry Partners to Advance Navy Mission",
-      "summary": "From small businesses exploring opportunities to support the U.S. Navy to established industry partners providing advanced engineering and technical solutions, more than 580 participants came together Nov. 5, 2026, for Naval Surface Warfare Center, Philadelphia Division's (NSWCPD) Hybrid Industry Day.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/579760/nswcpd-industry-day-connects-government-and-industry-partners-advance-navy-mission",
-      "publishedAt": "2026-11-19T18:59:45Z"
-    },
-    {
-      "id": "cd10d8f6708de9e496790534",
-      "title": "Pentagon lacks ‘overarching plan’ for munitions production, watchdog warns",
-      "summary": "“DoD does not have an overarching plan that links munitions production and funding to requirements,” warned the Government Accountability Office study.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/11/19/pentagon-lacks-overarching-plan-for-munitions-production-watchdog-warns/",
-      "publishedAt": "2026-11-19T18:59:12Z"
     }
-  ],
-  "nextPage": "page-4.json"
+  ]
 }
