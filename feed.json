@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T00:21:45Z",
+  "generatedAt": "2026-11-30T13:48:49Z",
   "articles": [
+    {
+      "id": "4c709313af4fd9a0cefce5d9",
+      "title": "DAF advances space medicine force development, designates first specialty consultant",
+      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
+      "publishedAt": "2026-11-30T11:56:26Z"
+    },
+    {
+      "id": "b1e47831f21b623e2138da26",
+      "title": "CFAO strengthens readiness and morale ahead of holidays",
+      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
+      "publishedAt": "2026-11-30T06:20:25Z"
+    },
+    {
+      "id": "163772feb2e5152d7686a2b6",
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
+      "publishedAt": "2026-11-30T02:06:27Z"
+    },
     {
       "id": "280ca966b89cf4e0f11d887e",
       "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580250/thunderbirds-conclude-historic-record-breaking-2026-season",
       "publishedAt": "2026-11-24T23:03:47Z"
-    },
-    {
-      "id": "d88e7b93293d7351474efad9",
-      "title": "NETCOM Thanksgiving activities strengthen the team behind the Army’s global network",
-      "summary": "Soldiers, Department of the Army civilians and their families gathered at Fort Huachuca to celebrate Thanksgiving with a series of activities highlighting the people and relationships that sustain the U.S. Army Network Enterprise Technology Command's global mission.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580233/netcom-thanksgiving-activities-strengthen-team-behind-armys-global-network",
-      "publishedAt": "2026-11-24T21:40:06Z"
-    },
-    {
-      "id": "64172b2e6499997c6052235f",
-      "title": "Ford in talks with the Pentagon to supply military vehicles",
-      "summary": "Ford said on Tuesday it has held talks with the Pentagon about supplying military vehicles and other defense products to the U.S. military.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/11/24/ford-in-talks-with-the-pentagon-to-supply-military-vehicles/",
-      "publishedAt": "2026-11-24T21:30:00Z"
-    },
-    {
-      "id": "fb276c3e5d14eac4e0768056",
-      "title": "USSF CSO Gen. Schiess Promotes Guardian Ethos at SSC All-Call",
-      "summary": "In the seven years since its inception, the U.S. Space Force has transitioned from a support element to an integral part of the Joint Force. Speaking to Space Systems Command (SSC) personnel on Nov. 19, Chief of Space Operations Gen. Douglas A.",
-      "category": "Space Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580222/ussf-cso-gen-schiess-promotes-guardian-ethos-ssc-all-call",
-      "publishedAt": "2026-11-24T20:21:23Z"
     }
   ],
   "nextPage": "pages/page-2.json"
