@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T05:49:19Z",
+  "generatedAt": "2026-12-02T02:43:26Z",
   "articles": [
+    {
+      "id": "7211442d2d9d39b2f4840e01",
+      "title": "MSCoE, Fort Leonard Wood welcomes new commanding general",
+      "summary": "Brig. Gen. Daniel Hibner assumed command of the U.S. Army Maneuver Support Center of Excellence and Fort Leonard Wood Nov. 23, 2026, in a ceremony on MSCoE Plaza.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580118/mscoe-fort-leonard-wood-welcomes-new-commanding-general",
+      "publishedAt": "2026-11-23T22:26:40Z"
+    },
+    {
+      "id": "34573a63c509373d2bc465fd",
+      "title": "Serving the one beside you: Tooele depot commander reflects on sacrifice and faith",
+      "summary": "At a Veterans Day event in Tooele, Utah, Col. Ben Fortune, Commander, Tooele Army Depot, illustrates the service and sacrifice made by veterans of the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580116/serving-one-beside-you-tooele-depot-commander-reflects-sacrifice-and-faith",
+      "publishedAt": "2026-11-23T22:25:23Z"
+    },
+    {
+      "id": "12c4bc161e36433fe1b12099",
+      "title": "Oregon Guard Physician Assistant Adds L-Sit Chin-Up World Record to His Collection",
+      "summary": "Maj. Tommy Vu, a physician assistant with the Oregon Army National Guard Medical Command, completed 425 L-sit chin-ups in one hour on Nov. 21, 2026, at Keizer Physiq in Keizer, Oregon. That beat the previous Guinness World Records mark of 371.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580108/oregon-guard-physician-assistant-adds-l-sit-chin-up-world-record-his-collection",
+      "publishedAt": "2026-11-23T20:52:12Z"
+    },
+    {
+      "id": "3e08f2b3b34ed3f1ceacef53",
+      "title": "Hawaiʻi National Guard Completes Months-Long Tropical Cyclone Lala Recovery",
+      "summary": "The Hawaiʻi National Guard (HING) concluded its support to Tropical Cyclone Lala recovery operations Oct. 30, 2026, marking the completion of a multi-month disaster response that brought soldiers and airmen together with state and county agencies to assist storm-affected communities across Hawaiʻi.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580107/hawaii-national-guard-completes-months-long-tropical-cyclone-lala-recovery",
+      "publishedAt": "2026-11-23T20:50:09Z"
+    },
+    {
+      "id": "70448e394023d283ed6bf107",
+      "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 23, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+      "publishedAt": "2026-11-23T19:39:32Z"
+    },
+    {
+      "id": "dbdc03978e6bcc4a18e0e10d",
+      "title": "U.S. Commits $2B Defense Loan for Philippine Military, Luzon Strait Development",
+      "summary": "MANILA, Philippines — The U.S. pledged to grant a $2 billion foreign military financing loan package for Manila’s military modernization efforts and the development of an airport in the Luzon Strait.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/23/u-s-commits-2b-defense-loan-for-philippine-military-luzon-strait-development",
+      "publishedAt": "2026-11-23T15:29:41Z"
+    },
     {
       "id": "5c759f38fdf5cac9bcd0efdf",
       "title": "Acting Navy Secretary Hung Cao heads to the Hill and the Pentagon fails an audit | Headlines",
@@ -91,42 +145,6 @@
       "sourceName": "Task & Purpose",
       "sourceUrl": "https://taskandpurpose.com/news/pentagon-canada-limit-social-activities/",
       "publishedAt": "2026-11-22T23:50:57Z"
-    },
-    {
-      "id": "37160ec56283a68cf53e7925",
-      "title": "USACE assists with local flood fight efforts in western Washington",
-      "summary": "U.S. Army Corps of Engineers' efforts to provide materials and assistance across western Washington in response to coastal flooding risk associated with king tides, coupled with storm surge, continues.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580018/usace-assists-with-local-flood-fight-efforts-western-washington",
-      "publishedAt": "2026-11-21T18:08:31Z"
-    },
-    {
-      "id": "9ca33c42f915322918acdc5c",
-      "title": "Despite Hegseth memo, Canada hasn’t seen changes to defense relationship with US, says DefMin",
-      "summary": "Chief Pentagon Spokesman Sean Parnell told Breaking Defense the department is “taking steps to ensure its engagements with Canada advance tangible US defense objectives and ultimately support a reinvigorated defense relationship.”",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/canada-hasnt-seen-changes-to-defense-relationship-with-us-says-mcguinty/",
-      "publishedAt": "2026-11-21T18:06:38Z"
-    },
-    {
-      "id": "a35ccb5880d3dff2edf6cf61",
-      "title": "Testing Emerging Sustainment Systems for the Modern Battlefield at Kinetic Reach",
-      "summary": "U.S. Army Soldiers evaluated emerging autonomous sustainment technologies during Kinetic Reach 2026, held Nov. 10-20 in Baumholder, Germany. Conducted by the 21st Theater Sustainment Command, U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580016/testing-emerging-sustainment-systems-modern-battlefield-kinetic-reach",
-      "publishedAt": "2026-11-21T14:20:55Z"
-    },
-    {
-      "id": "3e817178fc5b6a3632c405c6",
-      "title": "Florida National Guard Soldiers help protect Sanford hospital from flooding",
-      "summary": "SANFORD, FLORIDA – Florida National Guard soldiers constructed a temporary flood barrier to help protect a Sanford hospital from rising water as heavy flooding threatened parts of central Florida on November 20, 2026. First Lt.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580015/florida-national-guard-soldiers-help-protect-sanford-hospital-flooding",
-      "publishedAt": "2026-11-21T12:49:05Z"
     }
   ]
 }

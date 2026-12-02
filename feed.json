@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T05:49:19Z",
+  "generatedAt": "2026-12-02T02:43:26Z",
   "articles": [
+    {
+      "id": "43e9f38afa57b51810da5769",
+      "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
+      "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
+      "publishedAt": "2026-12-02T00:58:12Z"
+    },
+    {
+      "id": "2ca11b7ed203f995ba92cb51",
+      "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
+      "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
+      "publishedAt": "2026-12-01T20:22:17Z"
+    },
+    {
+      "id": "0b4c41c2b26d06addf6e83d0",
+      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+      "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "publishedAt": "2026-12-01T20:10:07Z"
+    },
+    {
+      "id": "d1fa005782eee54ee57adf2d",
+      "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
+      "summary": "The U.S. Navy is careening towards crisis-level retention troubles, particularly among pilots and flight officers, according to Rear Adm. Christopher “Chowdah” Hill.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+      "publishedAt": "2026-12-01T18:38:13Z"
+    },
+    {
+      "id": "96c577f817f4cc283977aca4",
+      "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
+      "summary": "Fast attack submarine USS Colorado (SSN-788) departed Monday from HMAS Stirling, Western Australia, following completion of a 37-day maintenance and repair period at the Royal Australian Navy base.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
+      "publishedAt": "2026-12-01T18:02:44Z"
+    },
+    {
+      "id": "41df108e4deeec8fe0cedeb9",
+      "title": "Production delays snag the US Army’s new 120mm tank shell",
+      "summary": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+      "publishedAt": "2026-12-01T17:26:57Z"
+    },
     {
       "id": "7f297f12ac8c64ede6f8f396",
       "title": "From The Yellow Footprints to Navy Medicine, Cmdr. Stephen Remick Continues a Career of Service",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580330/joint-navy-coast-guard-maritime-security-exercise-strengthens-interoperability",
       "publishedAt": "2026-11-26T03:15:41Z"
-    },
-    {
-      "id": "f848ca659d944ed0296a4f87",
-      "title": "JMSDF, U.S. conduct Mine Warfare Exercise 3JA",
-      "summary": "The U.S. Navy and Japan Maritime Self-Defense Force (JMSDF) conducted Mine Warfare Exercise 3JA (MINEX 3JA) 2026 in the vicinity of Hososhima, Japan, Nov. 10–26, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580325/jmsdf-us-conduct-mine-warfare-exercise-3ja",
-      "publishedAt": "2026-11-26T00:31:35Z"
-    },
-    {
-      "id": "b4267da049fee2a77b58b2b2",
-      "title": "Escape from Kabul: One Ally’s Journey to Serve the U.S.",
-      "summary": "A former Afghan interpreter and logistics specialist who narrowly escaped the 2021 fall of Kabul brought his journey of service full circle by enlisting in the U.S. Air Force Reserve. Zakaria “Zak” Bahaduri, who supported U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580322/escape-kabul-one-allys-journey-serve-us",
-      "publishedAt": "2026-11-25T23:41:00Z"
-    },
-    {
-      "id": "2318e06081091db174fe940f",
-      "title": "Send Me: The making of a Soldier | Week 9",
-      "summary": "Closing in on the final hurdle of U.S. Army Basic Combat Training, Fort Leonard Wood trainees with Company A, 3rd Battalion, 10th Infantry Regiment, 3rd Chemical Brigade, started Week 9 as trainees and ended it as U.S. Army Soldiers.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580320/send-me-making-soldier-week-9",
-      "publishedAt": "2026-11-25T21:55:16Z"
-    },
-    {
-      "id": "3e3fb9cfb9ac2d8a203e73c5",
-      "title": "Carla Babb Named Head of Content for Military Times and Defense News",
-      "summary": "Carla Babb is joining Military Times and Defense News as our new Head of Content. In nearly two decades covering national security and international affairs, Babb has earned a reputation for fearless, fact-driven journalism and deep relationships across the U.S. defense establishment.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news/",
-      "publishedAt": "2026-11-25T21:51:50Z"
-    },
-    {
-      "id": "2491f49a23d71a37ccf53cce",
-      "title": "Pacific Land Forces Strengthen Cooperation During Land Forces Dialogue Technical Working Group in Sydney",
-      "summary": "Military planners and senior leaders from Australia, Japan, the Philippines and the United States convened in Sydney, Nov. 17-20, 2026, for the Land Forces Dialogue Technical Working Group, bringing together four nations and six military services to strengthen multinational land force integration and operational readiness across the Indo-Pacific.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580318/pacific-land-forces-strengthen-cooperation-during-land-forces-dialogue-technical-working-group-sydney",
-      "publishedAt": "2026-11-25T21:02:32Z"
-    },
-    {
-      "id": "0cb330e714a33d6aeed2d25f",
-      "title": "STEU2 Strengthens Readiness for Atlantic Fleet Seabees",
-      "summary": "NAVAL CONSTRUCTION BATTALION CENTER GULFPORT, Miss. — The U.S. Navy officially established Seabee Training and Evaluation Unit (STEU) Two during a joint disestablishment and establishment ceremony at Naval Construction Battalion Center (NCBC) Gulfport, Mississippi, Aug. 28, 2026.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580315/steu2-strengthens-readiness-atlantic-fleet-seabees",
-      "publishedAt": "2026-11-25T20:14:26Z"
     }
   ],
   "nextPage": "pages/page-2.json"

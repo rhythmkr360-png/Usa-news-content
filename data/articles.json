@@ -1,5 +1,59 @@
 [
   {
+    "id": "43e9f38afa57b51810da5769",
+    "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
+    "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
+    "publishedAt": "2026-12-02T00:58:12Z"
+  },
+  {
+    "id": "2ca11b7ed203f995ba92cb51",
+    "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
+    "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
+    "publishedAt": "2026-12-01T20:22:17Z"
+  },
+  {
+    "id": "0b4c41c2b26d06addf6e83d0",
+    "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+    "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+    "publishedAt": "2026-12-01T20:10:07Z"
+  },
+  {
+    "id": "d1fa005782eee54ee57adf2d",
+    "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
+    "summary": "The U.S. Navy is careening towards crisis-level retention troubles, particularly among pilots and flight officers, according to Rear Adm. Christopher “Chowdah” Hill.",
+    "category": "Navy",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+    "publishedAt": "2026-12-01T18:38:13Z"
+  },
+  {
+    "id": "96c577f817f4cc283977aca4",
+    "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
+    "summary": "Fast attack submarine USS Colorado (SSN-788) departed Monday from HMAS Stirling, Western Australia, following completion of a 37-day maintenance and repair period at the Royal Australian Navy base.",
+    "category": "Navy",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
+    "publishedAt": "2026-12-01T18:02:44Z"
+  },
+  {
+    "id": "41df108e4deeec8fe0cedeb9",
+    "title": "Production delays snag the US Army’s new 120mm tank shell",
+    "summary": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
+    "category": "Army",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+    "publishedAt": "2026-12-01T17:26:57Z"
+  },
+  {
     "id": "7f297f12ac8c64ede6f8f396",
     "title": "From The Yellow Footprints to Navy Medicine, Cmdr. Stephen Remick Continues a Career of Service",
     "summary": "More than two decades after stepping onto the yellow footprints at Marine Corps Recruit Depot Parris Island, U.S. Navy Cmdr. Stephen Remick is once again serving alongside Marines. This time a certified anesthesiologist.",
@@ -808,41 +862,5 @@
     "sourceName": "Task & Purpose",
     "sourceUrl": "https://taskandpurpose.com/news/pentagon-canada-limit-social-activities/",
     "publishedAt": "2026-11-22T23:50:57Z"
-  },
-  {
-    "id": "37160ec56283a68cf53e7925",
-    "title": "USACE assists with local flood fight efforts in western Washington",
-    "summary": "U.S. Army Corps of Engineers' efforts to provide materials and assistance across western Washington in response to coastal flooding risk associated with king tides, coupled with storm surge, continues.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580018/usace-assists-with-local-flood-fight-efforts-western-washington",
-    "publishedAt": "2026-11-21T18:08:31Z"
-  },
-  {
-    "id": "9ca33c42f915322918acdc5c",
-    "title": "Despite Hegseth memo, Canada hasn’t seen changes to defense relationship with US, says DefMin",
-    "summary": "Chief Pentagon Spokesman Sean Parnell told Breaking Defense the department is “taking steps to ensure its engagements with Canada advance tangible US defense objectives and ultimately support a reinvigorated defense relationship.”",
-    "category": "Defense",
-    "sourceName": "Breaking Defense",
-    "sourceUrl": "https://breakingdefense.com/2026/11/canada-hasnt-seen-changes-to-defense-relationship-with-us-says-mcguinty/",
-    "publishedAt": "2026-11-21T18:06:38Z"
-  },
-  {
-    "id": "a35ccb5880d3dff2edf6cf61",
-    "title": "Testing Emerging Sustainment Systems for the Modern Battlefield at Kinetic Reach",
-    "summary": "U.S. Army Soldiers evaluated emerging autonomous sustainment technologies during Kinetic Reach 2026, held Nov. 10-20 in Baumholder, Germany. Conducted by the 21st Theater Sustainment Command, U.S.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580016/testing-emerging-sustainment-systems-modern-battlefield-kinetic-reach",
-    "publishedAt": "2026-11-21T14:20:55Z"
-  },
-  {
-    "id": "3e817178fc5b6a3632c405c6",
-    "title": "Florida National Guard Soldiers help protect Sanford hospital from flooding",
-    "summary": "SANFORD, FLORIDA – Florida National Guard soldiers constructed a temporary flood barrier to help protect a Sanford hospital from rising water as heavy flooding threatened parts of central Florida on November 20, 2026. First Lt.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580015/florida-national-guard-soldiers-help-protect-sanford-hospital-flooding",
-    "publishedAt": "2026-11-21T12:49:05Z"
   }
 ]
