@@ -1,5 +1,104 @@
 [
   {
+    "id": "396f30e5bc0fe69fae9c3eb3",
+    "title": "West Point modernizes Thayer Hall while preserving historic exterior",
+    "summary": "The U.S. Military Academy will reconstruct and modernize Thayer Hall as part of its Academic Building Upgrade Program, while preserving historic exterior stonework. The project supports the Academy’s long-term modernization priorities and its mission to prepare future Army leaders for the demands of 21st-century military service.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580780/west-point-modernizes-thayer-hall-while-preserving-historic-exterior",
+    "publishedAt": "2026-12-04T21:12:41Z"
+  },
+  {
+    "id": "ad6f331012295360cecd0312",
+    "title": "551st Infantry Regiment Highlights Strategic Return on Investment of Jungle Operations in Panama",
+    "summary": "551st Infantry Regiment leaders discussed how the Army is building readiness by converting trusted partner relationships into tangible joint operational capability in Panama during their Army Current Operation Engagement Tour.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580765/551st-infantry-regiment-highlights-strategic-return-investment-jungle-operations-panama",
+    "publishedAt": "2026-12-04T20:15:29Z"
+  },
+  {
+    "id": "d4a18e6af9291ab609c54ba1",
+    "title": "China tested a space-based interceptor: Report",
+    "summary": "A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details.",
+    "category": "Defense",
+    "sourceName": "Breaking Defense",
+    "sourceUrl": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+    "publishedAt": "2026-12-04T20:06:30Z"
+  },
+  {
+    "id": "3fd62791987790cbd8d4fd2c",
+    "title": "185th ARW's 2026 Airmen of the Year",
+    "summary": "The Iowa Air National Guard’s 185th Air Refueling Wing announced the selection of the 2026 Airmen of the Year.",
+    "category": "Air Force",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580759/185th-arws-2026-airmen-year",
+    "publishedAt": "2026-12-04T19:32:38Z"
+  },
+  {
+    "id": "8d40b6c16b6026e5bc6924a8",
+    "title": "US Army to prioritize plug-and-play features in spending on new weapons",
+    "summary": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
+    "category": "Army",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+    "publishedAt": "2026-12-04T19:10:10Z"
+  },
+  {
+    "id": "3f9aef52807a315d5ed88b6f",
+    "title": "U.S., Japan, and Australia Advance Maritime Information Warfare Cooperation",
+    "summary": "Representatives from Royal Australian Navy (RAN), Japan Maritime Self-Defense Force (JMSDF) and the U.S. Navy assembled at U.S. Pacific Fleet headquarters for the fourth convening of the Trilateral Maritime Information Warfare Working Group.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580755/us-japan-and-australia-advance-maritime-information-warfare-cooperation",
+    "publishedAt": "2026-12-04T18:52:44Z"
+  },
+  {
+    "id": "3026739bad0bf8dd4fbb10d2",
+    "title": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumes responsibility for Camp Smith Training Site",
+    "summary": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumed responsibility as the senior enlisted leader of Camp Smith Training Site during an Oct. 24 ceremony in Cortlandt Manor.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580752/new-york-army-national-guard-command-sgt-maj-alfonso-villacres-valley-stream-resident-assumes-responsibility-camp-smith-training",
+    "publishedAt": "2026-12-04T18:28:46Z"
+  },
+  {
+    "id": "4a4ee61987ea8faee0dd1c0d",
+    "title": "Rising waters: Brookville Lake",
+    "summary": "Following significant rainfall across southeastern Indiana in August 2026, the U.S. Army Corps of Engineers Louisville District managed floodwater at Brookville Lake to reduce downstream flood risk and protect lives and property.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580751/rising-waters-brookville-lake",
+    "publishedAt": "2026-12-04T18:20:50Z"
+  },
+  {
+    "id": "f9cff927022bb7646a8b3286",
+    "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
+    "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+    "publishedAt": "2026-12-04T17:57:44Z"
+  },
+  {
+    "id": "b753d3bf9068712f93334712",
+    "title": "VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim",
+    "summary": "A previous version of this story has been updated to correct that Vice Adm. Michael Wosje will handle some of the VCNO duties in the interim. Vice Chief of Naval Operations Adm. James Kilby retired on Friday, vacating the sea service’s second-highest officer position.",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
+    "publishedAt": "2026-12-04T17:07:59Z"
+  },
+  {
+    "id": "7bfd196a9729bbd63cdc2fc7",
+    "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+    "summary": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts.",
+    "category": "Space Force",
+    "sourceName": "Breaking Defense",
+    "sourceUrl": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+    "publishedAt": "2026-12-04T16:42:29Z"
+  },
+  {
     "id": "92289e26c75535884180b3aa",
     "title": "Army medical maintenance leaders focus on quality, customer support during management review",
     "summary": "FORT DETRICK, Md. – Leaders from across the U.S. Army Medical Logistics Command’s medical maintenance enterprise gathered at command headquarters Nov. 17-19 to align quality management standards and sharpen operational readiness for the joint force.",
@@ -799,50 +898,5 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/580250/thunderbirds-conclude-historic-record-breaking-2026-season",
     "publishedAt": "2026-11-24T23:03:47Z"
-  },
-  {
-    "id": "d88e7b93293d7351474efad9",
-    "title": "NETCOM Thanksgiving activities strengthen the team behind the Army’s global network",
-    "summary": "Soldiers, Department of the Army civilians and their families gathered at Fort Huachuca to celebrate Thanksgiving with a series of activities highlighting the people and relationships that sustain the U.S. Army Network Enterprise Technology Command's global mission.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580233/netcom-thanksgiving-activities-strengthen-team-behind-armys-global-network",
-    "publishedAt": "2026-11-24T21:40:06Z"
-  },
-  {
-    "id": "64172b2e6499997c6052235f",
-    "title": "Ford in talks with the Pentagon to supply military vehicles",
-    "summary": "Ford said on Tuesday it has held talks with the Pentagon about supplying military vehicles and other defense products to the U.S. military.",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/pentagon/2026/11/24/ford-in-talks-with-the-pentagon-to-supply-military-vehicles/",
-    "publishedAt": "2026-11-24T21:30:00Z"
-  },
-  {
-    "id": "fb276c3e5d14eac4e0768056",
-    "title": "USSF CSO Gen. Schiess Promotes Guardian Ethos at SSC All-Call",
-    "summary": "In the seven years since its inception, the U.S. Space Force has transitioned from a support element to an integral part of the Joint Force. Speaking to Space Systems Command (SSC) personnel on Nov. 19, Chief of Space Operations Gen. Douglas A.",
-    "category": "Space Force",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580222/ussf-cso-gen-schiess-promotes-guardian-ethos-ssc-all-call",
-    "publishedAt": "2026-11-24T20:21:23Z"
-  },
-  {
-    "id": "925c0bc003a1909b4e254531",
-    "title": "Camp Murray Memorial Trail sculpture proposal honors Washington Guard’s World War II fallen",
-    "summary": "Sculptor Mardie Rees’ 2-foot clay model could become the first memorial sculpture on the Camp Murray Memorial Trail.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580214/camp-murray-memorial-trail-sculpture-proposal-honors-washington-guards-world-war-ii-fallen",
-    "publishedAt": "2026-11-24T19:37:47Z"
-  },
-  {
-    "id": "a173de5b0c9865652b759f10",
-    "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
-    "summary": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned.",
-    "category": "Defense",
-    "sourceName": "Breaking Defense",
-    "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
-    "publishedAt": "2026-11-24T16:30:00Z"
   }
 ]

@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T14:55:56Z",
+  "generatedAt": "2026-12-04T22:32:03Z",
   "articles": [
+    {
+      "id": "2318e06081091db174fe940f",
+      "title": "Send Me: The making of a Soldier | Week 9",
+      "summary": "Closing in on the final hurdle of U.S. Army Basic Combat Training, Fort Leonard Wood trainees with Company A, 3rd Battalion, 10th Infantry Regiment, 3rd Chemical Brigade, started Week 9 as trainees and ended it as U.S. Army Soldiers.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580320/send-me-making-soldier-week-9",
+      "publishedAt": "2026-11-25T21:55:16Z"
+    },
+    {
+      "id": "3e3fb9cfb9ac2d8a203e73c5",
+      "title": "Carla Babb Named Head of Content for Military Times and Defense News",
+      "summary": "Carla Babb is joining Military Times and Defense News as our new Head of Content. In nearly two decades covering national security and international affairs, Babb has earned a reputation for fearless, fact-driven journalism and deep relationships across the U.S. defense establishment.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news/",
+      "publishedAt": "2026-11-25T21:51:50Z"
+    },
+    {
+      "id": "2491f49a23d71a37ccf53cce",
+      "title": "Pacific Land Forces Strengthen Cooperation During Land Forces Dialogue Technical Working Group in Sydney",
+      "summary": "Military planners and senior leaders from Australia, Japan, the Philippines and the United States convened in Sydney, Nov. 17-20, 2026, for the Land Forces Dialogue Technical Working Group, bringing together four nations and six military services to strengthen multinational land force integration and operational readiness across the Indo-Pacific.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580318/pacific-land-forces-strengthen-cooperation-during-land-forces-dialogue-technical-working-group-sydney",
+      "publishedAt": "2026-11-25T21:02:32Z"
+    },
+    {
+      "id": "0cb330e714a33d6aeed2d25f",
+      "title": "STEU2 Strengthens Readiness for Atlantic Fleet Seabees",
+      "summary": "NAVAL CONSTRUCTION BATTALION CENTER GULFPORT, Miss. — The U.S. Navy officially established Seabee Training and Evaluation Unit (STEU) Two during a joint disestablishment and establishment ceremony at Naval Construction Battalion Center (NCBC) Gulfport, Mississippi, Aug. 28, 2026.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580315/steu2-strengthens-readiness-atlantic-fleet-seabees",
+      "publishedAt": "2026-11-25T20:14:26Z"
+    },
+    {
+      "id": "720d4ece32972aa057cd85bf",
+      "title": "Korean War Veteran Presented Long Overdue Medals and Decorations",
+      "summary": "HONOLULU — 97-year-old U.S. Army veteran who served in WWII and the Korean War received his long-overdue military recognition more than seven decades after serving his country.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580312/korean-war-veteran-presented-long-overdue-medals-and-decorations",
+      "publishedAt": "2026-11-25T20:03:28Z"
+    },
+    {
+      "id": "1e796b93b1d65b1996652904",
+      "title": "The next generation of music",
+      "summary": "The U.S. Air Force Band's Airmen of Note toured the midwest region, mentoring high school and college jazz musicians.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580310/next-generation-music",
+      "publishedAt": "2026-11-25T19:29:16Z"
+    },
+    {
+      "id": "8ff728b948bae58f5423767e",
+      "title": "A degree of gratitude: Airmen surprise fellow Guardsman with graduation ceremony",
+      "summary": "U.S. Air Force Master Sgt. Christine Norman, a personnel systems manager with the 189th Force Support Squadron, received a surprise commencement ceremony Nov. 12 after earning her bachelor's degree in applied human resources management from Grand Canyon University.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580295/degree-gratitude-airmen-surprise-fellow-guardsman-with-graduation-ceremony",
+      "publishedAt": "2026-11-25T17:36:01Z"
+    },
+    {
+      "id": "685ed1394bdf387b895508bd",
+      "title": "Air Force issues Boeing $2.8 billion for more KC-46s",
+      "summary": "The award brings the total number of air refuelers under contract to 203, and is the final production batch for the US Air Force under the program’s original fixed-price contract.",
+      "category": "Air Force",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/",
+      "publishedAt": "2026-11-25T16:45:00Z"
+    },
+    {
+      "id": "a5e76b8de64ef29b70a833c2",
+      "title": "Different branches, same mission: Marine firefighters conduct live-fire training at JBLG",
+      "summary": "JOINT BASE LINDSEY GRAHAM, S.C. — U.S. Marines with Aircraft Rescue Firefighting, Marine Corps Air Station Beaufort conducted live-fire aircraft training using a C-17 Globemaster III to practice emergency response procedures and strengthen their firefighting capabilities, Nov. 17 and 18, 2026, at Joint Base Lindsey Graham.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580286/different-branches-same-mission-marine-firefighters-conduct-live-fire-training-jblg",
+      "publishedAt": "2026-11-25T16:16:12Z"
+    },
+    {
+      "id": "5e6a588636ffd88a37e016d7",
+      "title": "Washington National Guard History: F.A. Boutelle’s Unlikely Journey to Adjutant General",
+      "summary": "After fighting at the Second Battle of Bull Run and finishing the Civil War as a Union cavalry captain, Frazier Augustus Boutelle returned to military service in 1866 as a private. He earned a new commission in the Regular Army and served as acting superintendent of Yellowstone National Park before becoming Washington’s adjutant general in 1895.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580281/washington-national-guard-history-fa-boutelles-unlikely-journey-adjutant-general",
+      "publishedAt": "2026-11-25T15:45:26Z"
+    },
+    {
+      "id": "ddb27316bc85744cf875bc03",
+      "title": "US Air Force buys final KC-46 lot under Boeing’s original tanker deal",
+      "summary": "The Pentagon announced a $2.82 billion Boeing contract for 15 more KC-46A Pegasus tankers, the final production lot under the program's original 2011 contract.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
+      "publishedAt": "2026-11-25T14:58:13Z"
+    },
     {
       "id": "edf3292dad18fe35ca2bdc7a",
       "title": "Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official",
@@ -82,51 +181,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580250/thunderbirds-conclude-historic-record-breaking-2026-season",
       "publishedAt": "2026-11-24T23:03:47Z"
-    },
-    {
-      "id": "d88e7b93293d7351474efad9",
-      "title": "NETCOM Thanksgiving activities strengthen the team behind the Army’s global network",
-      "summary": "Soldiers, Department of the Army civilians and their families gathered at Fort Huachuca to celebrate Thanksgiving with a series of activities highlighting the people and relationships that sustain the U.S. Army Network Enterprise Technology Command's global mission.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580233/netcom-thanksgiving-activities-strengthen-team-behind-armys-global-network",
-      "publishedAt": "2026-11-24T21:40:06Z"
-    },
-    {
-      "id": "64172b2e6499997c6052235f",
-      "title": "Ford in talks with the Pentagon to supply military vehicles",
-      "summary": "Ford said on Tuesday it has held talks with the Pentagon about supplying military vehicles and other defense products to the U.S. military.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/11/24/ford-in-talks-with-the-pentagon-to-supply-military-vehicles/",
-      "publishedAt": "2026-11-24T21:30:00Z"
-    },
-    {
-      "id": "fb276c3e5d14eac4e0768056",
-      "title": "USSF CSO Gen. Schiess Promotes Guardian Ethos at SSC All-Call",
-      "summary": "In the seven years since its inception, the U.S. Space Force has transitioned from a support element to an integral part of the Joint Force. Speaking to Space Systems Command (SSC) personnel on Nov. 19, Chief of Space Operations Gen. Douglas A.",
-      "category": "Space Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580222/ussf-cso-gen-schiess-promotes-guardian-ethos-ssc-all-call",
-      "publishedAt": "2026-11-24T20:21:23Z"
-    },
-    {
-      "id": "925c0bc003a1909b4e254531",
-      "title": "Camp Murray Memorial Trail sculpture proposal honors Washington Guard’s World War II fallen",
-      "summary": "Sculptor Mardie Rees’ 2-foot clay model could become the first memorial sculpture on the Camp Murray Memorial Trail.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580214/camp-murray-memorial-trail-sculpture-proposal-honors-washington-guards-world-war-ii-fallen",
-      "publishedAt": "2026-11-24T19:37:47Z"
-    },
-    {
-      "id": "a173de5b0c9865652b759f10",
-      "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
-      "summary": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
-      "publishedAt": "2026-11-24T16:30:00Z"
     }
   ]
 }
