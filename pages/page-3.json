@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T04:23:47Z",
+  "generatedAt": "2026-12-04T14:55:56Z",
   "articles": [
+    {
+      "id": "edf3292dad18fe35ca2bdc7a",
+      "title": "Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official",
+      "summary": "The following are Richard Breckenridge’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Nov. 19, 2026, hearing to consider Breckenridge to be the assistant secretary of the Navy for research, development and acquisition.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/25/opening-remarks-from-richard-breckenridge-to-be-the-navys-chief-acquisition-official",
+      "publishedAt": "2026-11-25T14:43:05Z"
+    },
+    {
+      "id": "eb6634042a07cabb9b54a893",
+      "title": "Why the Pentagon is asking for ‘anomalies’ as it plans for a long-term CR",
+      "summary": "The Trump administration is trying to protect Golden Dome and other priority programs as the budget remains uncertain.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/11/why-the-pentagon-is-asking-for-anomalies-as-it-plans-for-a-long-term-cr/",
+      "publishedAt": "2026-11-25T14:40:55Z"
+    },
+    {
+      "id": "a0be83f64e5d406dac5d8345",
+      "title": "More than 100 military families sue contractor over rampant mold on Florida base housing",
+      "summary": "MacDill Air Force Base is at the center of what may be the largest military housing lawsuit in United States history. The post More than 100 military families sue contractor over rampant mold on Florida base housing appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/macdill-base-housing-mold-lawsuit/",
+      "publishedAt": "2026-11-25T13:00:00Z"
+    },
+    {
+      "id": "14e408fcb451274c014e197c",
+      "title": "Pride of the Pack: Staff Sgt. Jacob Nowakowski",
+      "summary": "KUNSAN AIR BASE, Republic of Korea – U.S. Air Force Staff Sgt. Jacob Nowakowski, a native of Eureka, Mont., and 8th Aircraft Maintenance Squadron weapons load crew chief, was named the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 23-27 for rapidly assuming major leadership roles within his unit in less than two months.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580263/pride-pack-staff-sgt-jacob-nowakowski",
+      "publishedAt": "2026-11-25T06:28:49Z"
+    },
     {
       "id": "f22fbf390903225192ed10d6",
       "title": "Mustang Going Gold: Tyler Thomas’ Enlisted to Commissioning Journey",
@@ -91,87 +127,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
       "publishedAt": "2026-11-24T16:30:00Z"
-    },
-    {
-      "id": "e047b97246b2a6c56ed29c5b",
-      "title": "Opening Remarks from William Toti to be Undersecretary of the Navy",
-      "summary": "The following are William Toti’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Nov. 19, 2026, hearing to consider Toti to be the undersecretary of the Navy. From the Report The hearing saw testimony from Toti who has served in an acting capacity since May.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/24/opening-remarks-from-william-toti-to-be-undersecretary-of-the-navy",
-      "publishedAt": "2026-11-24T14:42:57Z"
-    },
-    {
-      "id": "ae1073ac7eef9ebb00f30b9e",
-      "title": "Armaments Center thanked for contributions to thriving Dover school robotics team",
-      "summary": "PICATINNY ARSENAL, N.J. - The Dover School Board gave its thanks to the U.S. Army Combat Capabilities Development Command (DEVCOM) Armaments Center for sponsoring its district’s robotics team during its business meeting on Tuesday, Nov. 17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580153/armaments-center-thanked-contributions-thriving-dover-school-robotics-team",
-      "publishedAt": "2026-11-24T13:17:38Z"
-    },
-    {
-      "id": "d320d0f064975a5ed620a937",
-      "title": "U.S. Army pilots join NATO partners at Latvia’s 108th independence day flyover",
-      "summary": "RIGA, Latvia — Cold November winds swept across the Daugava River as thousands of spectators lined the streets and bridges of Riga on Nov. 18 to celebrate Latvia's 108th Independence Day.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580142/us-army-pilots-join-nato-partners-latvias-108th-independence-day-flyover",
-      "publishedAt": "2026-11-24T12:24:06Z"
-    },
-    {
-      "id": "3b65372ce9685be4919200e6",
-      "title": "AFNORTH Battalion Event Connects SHAPE Community Through Touch-a-Truck",
-      "summary": "AFNORTH Battalion, U.S. Army NATO Brigade, hosted its annual Touch-a-Truck event, bringing military and civilian families from across the multinational community together for a day of hands-on learning and fun.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580146/afnorth-battalion-event-connects-shape-community-through-touch-truck",
-      "publishedAt": "2026-11-24T12:05:47Z"
-    },
-    {
-      "id": "9dff88132ade78281d281186",
-      "title": "Engineering Technician by Day, Graffiti Artist by Night: Meet DPW’s Marco Holzinger",
-      "summary": "ANSBACH, Germany — In Ansbach’s urban art scene, the graffiti tag ERAS is hard to miss. Bright colors, sharp lines and bold compositions mark the work of Marco Holzinger, a local graffiti artist whose pieces appear across facades, underpasses and public art spaces.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580145/engineering-technician-day-graffiti-artist-night-meet-dpws-marco-holzinger",
-      "publishedAt": "2026-11-24T10:40:36Z"
-    },
-    {
-      "id": "0bf6a5148b6ee7be8271dfa4",
-      "title": "SETAF-AF, US Air Force team with Kenya Defence Forces for donation to school",
-      "summary": "U.S. Soldiers assigned to Civil Affairs Team Kenya, Civil Affairs Battalion, U.S. Army Southern European Task Force, Africa (SETAF-AF) partnered with U.S. Airmen and Kenyan Defence Forces to provide donations to Safarisi Primary School during a civil affairs engagement in Safarisi, Kenya, July 22, in a combined, joint effort.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580143/setaf-af-us-air-force-team-with-kenya-defence-forces-donation-school",
-      "publishedAt": "2026-11-24T09:01:36Z"
-    },
-    {
-      "id": "8f0dd3e82104fe9e19807870",
-      "title": "Europe District navigates historic archeological discoveries at a construction site in Hungary",
-      "summary": "The U.S. Army Corps of Engineers, Europe District began construction to increase the capacity for the air base in Kecskemét, Hungary in 2025, only to stumble upon a historic archeological discovery.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580141/europe-district-navigates-historic-archeological-discoveries-construction-site-hungary",
-      "publishedAt": "2026-11-24T07:32:58Z"
-    },
-    {
-      "id": "0dc34df39a12a3ae2ea80035",
-      "title": "USFK holds 2026 Commander's Conference in Seoul",
-      "summary": "U.S. Forces Korea leaders, Department of the Army civilians and spouses gathered at Dragon Hill Lodge Nov. 18-20 for the 2026 USFK Commander's Conference.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580140/usfk-holds-2026-commanders-conference-seoul",
-      "publishedAt": "2026-11-24T06:45:08Z"
-    },
-    {
-      "id": "d66218f8bb0c9e46c0a32f6b",
-      "title": "CNFK Sailors participate in Iron Alliance 2026",
-      "summary": "U.S. service members concluded Iron Alliance, a joint training event held Nov. 15–20, designed to strengthen teamwork, interoperability, and readiness across the Korean Peninsula.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580129/cnfk-sailors-participate-iron-alliance-2026",
-      "publishedAt": "2026-11-24T05:01:01Z"
     }
   ]
 }

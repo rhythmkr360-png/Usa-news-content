@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T04:23:47Z",
+  "generatedAt": "2026-12-04T14:55:56Z",
   "articles": [
+    {
+      "id": "e28cb10d9644cef087f1ebb7",
+      "title": "US blows up Iranian drone in struggle against magnetic mines",
+      "summary": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping route of magnetic sea mines. Members of the Iranian Revolutionary Guards Corps launched the USV, commonly known as a sea drone, into the Strait to […]",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+      "publishedAt": "2026-11-30T21:45:42Z"
+    },
+    {
+      "id": "e0d1dd1bb4848bdb22e15050",
+      "title": "Thousands of troops from numerous military organizations train at Fort McCoy during November 2026",
+      "summary": "Thousands of military personnel representing numerous Army Reserve, Army National Guard, active Army, and Air Force Reserve organizations conducted training at Fort McCoy during November 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580440/thousands-troops-numerous-military-organizations-train-fort-mccoy-during-november-2026",
+      "publishedAt": "2026-11-30T21:23:10Z"
+    },
+    {
+      "id": "2134315fc0b4cae2ab6673c2",
+      "title": "Airman 1st Class Emma Wright selected for SLECP-O program",
+      "summary": "U.S. Air Force Airman 1st Class Emma Wright, 97th Air Mobility Wing public affairs journeyman, was selected for the Air Force’s Senior Leader Enlisted Commissioning Program-Officer Training School (SLECP-O) here on Oct. 27, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580431/airman-1st-class-emma-wright-selected-slecp-o-program",
+      "publishedAt": "2026-11-30T21:07:29Z"
+    },
+    {
+      "id": "a8fe44d1902b9c7c7e699533",
+      "title": "Army to Highlight All-Domain Training Transformation at I/ITSEC 2026",
+      "summary": "When the 2026 Interservice/Industry Training, Simulation and Education Conference (I/ITSEC) opened today in Orlando, Florida, the U.S.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580429/army-highlight-all-domain-training-transformation-itsec-2026",
+      "publishedAt": "2026-11-30T20:38:38Z"
+    },
     {
       "id": "de73fe4cd74e6eccc5b73aad",
       "title": "New Dutch memorial honors Black American soldiers from World War II",
@@ -325,42 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
       "publishedAt": "2026-11-25T14:58:13Z"
-    },
-    {
-      "id": "edf3292dad18fe35ca2bdc7a",
-      "title": "Opening Remarks from Richard Breckenridge to be the Navy’s Chief Acquisition Official",
-      "summary": "The following are Richard Breckenridge’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Nov. 19, 2026, hearing to consider Breckenridge to be the assistant secretary of the Navy for research, development and acquisition.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/25/opening-remarks-from-richard-breckenridge-to-be-the-navys-chief-acquisition-official",
-      "publishedAt": "2026-11-25T14:43:05Z"
-    },
-    {
-      "id": "eb6634042a07cabb9b54a893",
-      "title": "Why the Pentagon is asking for ‘anomalies’ as it plans for a long-term CR",
-      "summary": "The Trump administration is trying to protect Golden Dome and other priority programs as the budget remains uncertain.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/why-the-pentagon-is-asking-for-anomalies-as-it-plans-for-a-long-term-cr/",
-      "publishedAt": "2026-11-25T14:40:55Z"
-    },
-    {
-      "id": "a0be83f64e5d406dac5d8345",
-      "title": "More than 100 military families sue contractor over rampant mold on Florida base housing",
-      "summary": "MacDill Air Force Base is at the center of what may be the largest military housing lawsuit in United States history. The post More than 100 military families sue contractor over rampant mold on Florida base housing appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/macdill-base-housing-mold-lawsuit/",
-      "publishedAt": "2026-11-25T13:00:00Z"
-    },
-    {
-      "id": "14e408fcb451274c014e197c",
-      "title": "Pride of the Pack: Staff Sgt. Jacob Nowakowski",
-      "summary": "KUNSAN AIR BASE, Republic of Korea – U.S. Air Force Staff Sgt. Jacob Nowakowski, a native of Eureka, Mont., and 8th Aircraft Maintenance Squadron weapons load crew chief, was named the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 23-27 for rapidly assuming major leadership roles within his unit in less than two months.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580263/pride-pack-staff-sgt-jacob-nowakowski",
-      "publishedAt": "2026-11-25T06:28:49Z"
     }
   ],
   "nextPage": "page-3.json"
