@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T02:26:44Z",
+  "generatedAt": "2026-12-04T04:23:47Z",
   "articles": [
+    {
+      "id": "e1100b929a1abcf19a39a505",
+      "title": "Pride of the Pack: Senior Airman Don Flowers",
+      "summary": "U.S. Air Force Senior Airman Don Flowers, an 8th Civil Engineer Squadron water and fuels systems maintenance journeyman and Houston native, was recognized as the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 30 - Dec. 4, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580701/pride-pack-senior-airman-don-flowers",
+      "publishedAt": "2026-12-04T03:50:39Z"
+    },
+    {
+      "id": "ec54d5b6db4f042d8fe7f91d",
+      "title": "A legacy of vigilance at Clear Space Force Station",
+      "summary": "CLEAR SPACE FORCE STATION, Alaska – Airmen and Guardians gathered at Clear Space Force Station, Alaska, Sept. 30, 2026, for a mission transfer ceremony recognizing a significant chapter in the installation’s history and honoring the Alaska Air National Guard Airmen who supported the nation’s missile warning mission for decades.",
+      "category": "Space Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580700/legacy-vigilance-clear-space-force-station",
+      "publishedAt": "2026-12-04T02:48:04Z"
+    },
+    {
+      "id": "5c1bb78dc44bc88b5bc8f20f",
+      "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
+      "summary": "A clean-sheet American warship design and a German export frigate have gone public with concepts for the Navy’s follow-on program to the cancelled Constellation-class frigate.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
+      "publishedAt": "2026-12-03T22:25:45Z"
+    },
+    {
+      "id": "da4784d6b8b7fda88705dc5e",
+      "title": "Davis-Monthan breaks ground on pararescue memorial",
+      "summary": "U.S. Air Force Col. Jose Cabrera, 355th Wing commander, and Air Force rescue leaders broke ground on the future site of an Air Force pararescue memorial at Heritage Park at Davis-Monthan Air Force Base, Arizona, Dec. 2, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
+      "publishedAt": "2026-12-03T22:22:04Z"
+    },
+    {
+      "id": "f1366b2402b451a9796a4394",
+      "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
+      "summary": "The annual Fort Wainwright Thanksgiving Dinner brought together 350 Soldiers, families and community members in 2026, a 75% increase from the previous year. Organized by the U.S. Army Garrison Alaska Religious Support Office, the event offered fellowship and support to those spending the holiday far from home.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580684/fort-wainwright-thanksgiving-dinner-builds-connection-arctic",
+      "publishedAt": "2026-12-03T21:43:06Z"
+    },
+    {
+      "id": "6dbd6ead67ba7fde31252696",
+      "title": "US general discusses peacekeeping force in southern Gaza",
+      "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+      "publishedAt": "2026-12-03T21:05:45Z"
+    },
+    {
+      "id": "1d22c7b0da4db70949c15042",
+      "title": "US-led military coalition is deploying to Gaza, Army general says",
+      "summary": "500 troops are expected to deploy to Rafah by February, although the U.S. has said previously that no American forces will cross into Gaza. The post US-led military coalition is deploying to Gaza, Army general says appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/us-led-force-gaza-deployment/",
+      "publishedAt": "2026-12-03T20:50:09Z"
+    },
+    {
+      "id": "15c1c2eb95dc88e8ceab6342",
+      "title": "US Army looks to transform commercial bulldozers for combat",
+      "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
+      "publishedAt": "2026-12-03T20:40:48Z"
+    },
+    {
+      "id": "ac92fc5964dd78f4339676ed",
+      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+      "publishedAt": "2026-12-03T20:28:11Z"
+    },
+    {
+      "id": "c7f5dfa9fa4a760e2ece1cc1",
+      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
+      "publishedAt": "2026-12-03T17:51:13Z"
+    },
+    {
+      "id": "d7a840e87780f533d85eb0b1",
+      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+      "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+      "publishedAt": "2026-12-03T17:26:22Z"
+    },
+    {
+      "id": "2f76f9d1f5b5c6c89fa210b7",
+      "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
+      "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts say.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+      "publishedAt": "2026-12-03T16:36:58Z"
+    },
+    {
+      "id": "f6d1628a34f50f7eb9b1b293",
+      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
+      "summary": "“And we’re not the Russians who, quite frankly, are losing 30,000 soldiers every single month” in Ukraine, said U.S. Army Brig. Gen. Steven Carpenter.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
+      "publishedAt": "2026-12-03T16:10:12Z"
+    },
+    {
+      "id": "6e2cd3af7cd809c5e1f5f846",
+      "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
+      "summary": "“We’re using some very advanced tools now to speed our targeting,” said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
+      "publishedAt": "2026-12-03T15:55:01Z"
+    },
+    {
+      "id": "a6dbb6a7470798ffa6a2cc89",
+      "title": "US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs",
+      "summary": "The current \"hottest\" MOSs include precision fires, unmanned systems and air defense artillery systems specialists, along with cyber and electronic jobs and other technology specialties.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
+      "publishedAt": "2026-12-03T15:01:31Z"
+    },
     {
       "id": "e93827856dbf86a2773b59aa",
       "title": "US Army to test robots for hauling supplies in the Arctic",
@@ -64,6 +199,15 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
       "publishedAt": "2026-12-02T14:56:23Z"
+    },
+    {
+      "id": "652a81de43c4dc187d470413",
+      "title": "The Pentagon confirmed on Tuesday that China tested a space-based weapon system, signaling growing military competition in Earth's orbit between the world's two largest economies. \"This event demonstrates that space is b",
+      "summary": "The Pentagon confirmed on Tuesday that China tested a space-based weapon system, signaling growing military competition in Earth's orbit between the world's two largest economies.",
+      "category": "Defense",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLVBvUHliRm9xcnpjb295ZVpQNDBqXzY0a0t6S1NZMVNXZUd5YU93eUl3MldCNy1IMjhYV2ZKLWREUDAtSkFhWmNUZ1dIWG9zOENPTkYxbDRjenZSV0RTU251c2VyYnYtcWtEUERyY3Z2bVVxdk1GYldYU2pQTVVrM18xRGZZNVRxNHZxSjMzZFhYbHJSeTBQaXY5Sm9rcUpiaU9scllUVURSMXRhWWhMZmxSNkdOVTJXRXRzb2pJUVB0T3Q2aEp4R2pjd092SW1McmowYWNwc2R6MEtCbXc?oc=5",
+      "publishedAt": "2026-12-02T09:23:43Z"
     },
     {
       "id": "43e9f38afa57b51810da5769",
@@ -217,150 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580429/army-highlight-all-domain-training-transformation-itsec-2026",
       "publishedAt": "2026-11-30T20:38:38Z"
-    },
-    {
-      "id": "de73fe4cd74e6eccc5b73aad",
-      "title": "New Dutch memorial honors Black American soldiers from World War II",
-      "summary": "The memorial at Eijsden-Margraten was unveiled a year after panels on the Black Liberators were taken down at the Netherlands American Cemetery. The post New Dutch memorial honors Black American soldiers from World War II appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/history/black-soldiers-netherlands-memorial-margraten/",
-      "publishedAt": "2026-11-30T19:55:09Z"
-    },
-    {
-      "id": "0626f940fd043b416a5530d1",
-      "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
-      "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
-      "publishedAt": "2026-11-30T17:46:34Z"
-    },
-    {
-      "id": "7273a831212766ef0087d700",
-      "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
-      "publishedAt": "2026-11-30T17:22:45Z"
-    },
-    {
-      "id": "a46ce62533c5a9939f379b3b",
-      "title": "George Washington Carrier Strike Group Now in the South China Sea",
-      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-      "publishedAt": "2026-11-30T16:48:12Z"
-    },
-    {
-      "id": "60e6c725b221fd168a03ccaa",
-      "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
-      "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
-      "publishedAt": "2026-11-30T14:47:21Z"
-    },
-    {
-      "id": "4c709313af4fd9a0cefce5d9",
-      "title": "DAF advances space medicine force development, designates first specialty consultant",
-      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
-      "publishedAt": "2026-11-30T11:56:26Z"
-    },
-    {
-      "id": "b1e47831f21b623e2138da26",
-      "title": "CFAO strengthens readiness and morale ahead of holidays",
-      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
-      "publishedAt": "2026-11-30T06:20:25Z"
-    },
-    {
-      "id": "163772feb2e5152d7686a2b6",
-      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
-      "publishedAt": "2026-11-30T02:06:27Z"
-    },
-    {
-      "id": "280ca966b89cf4e0f11d887e",
-      "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
-      "summary": "A Georgia Army National Guard HH-60M MEDEVAC crew assigned to Joint Task Force–Southern Border rescued a stranded hiker near Emory Peak in Big Bend National Park on Thanksgiving Day. The crew conducted a complex hoist recovery in steep, windy terrain and transported the hiker for further medical care.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
-      "publishedAt": "2026-11-29T21:34:04Z"
-    },
-    {
-      "id": "3b658724839256a562d4574f",
-      "title": "WHY I SERVE: LRMC Chaplain Answers the Call to Serve Soldiers and Their Families",
-      "summary": "In 2008, the evening news reports carried a steady drumbeat of tension in the middle east. The U.S. military was in the midst of a troop surge, deploying tens of thousands of service members into volatile combat zones. While many Americans watched with concern for their loved serving overseas, Chaplain Randy Croel saw an opportunity to serve.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
-      "publishedAt": "2026-11-29T20:22:58Z"
-    },
-    {
-      "id": "dfe5a7f9ec336e90f0a86479",
-      "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
-      "summary": "SURABAYA, Indonesia (Nov. 29, 2026) – Sailors from U.S. 7th Fleet and Tentara Nasional Indonesia Angkatan Laut (TNI-AL) successfully concluded Cooperation Afloat Readiness and Training (CARAT) Indonesia 2026 with a closing ceremony in Surabaya, Nov. 29.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
-      "publishedAt": "2026-11-29T10:08:15Z"
-    },
-    {
-      "id": "de47f60327c9e6d2e2e28d11",
-      "title": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and",
-      "summary": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and lidar systems. Full details in the com Facebook",
-      "category": "Defense",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGVna1J1RnF1TzByQmNodXUtTFNMOXEtZzRVb1dmc2dFS0tiNTZKaktKWXl0R3ZGbFN6eHNjS3pKcnQzbWRLWVNaWnJJTHdqR2hBSXJXTVFhel9uNUV6Y3M5VnBKeUpuTVMtNG02VGRndldzZ0dqUnhDVUJWVlpPV0lDVF9abHRQZHRPck1GZjAzRVR1eW1aSkF2UDFCZGZsY2dvQ3Y4RXN5cmlnai1CdlBBRl90Q2kydzNJZThLRkFMSEt5cmNYNFlPRi04X3pWTGFGWU1UdUdCOTdQSU5WZWN5UQ?oc=5",
-      "publishedAt": "2026-11-28T16:30:00Z"
-    },
-    {
-      "id": "9aa5c3ef59fceb3b922f75be",
-      "title": "From tragedy to transformation: The story of the Turkey Creek Flood Damage Reduction Project",
-      "summary": "On October 4, 1998, devastating flooding along Turkey Creek left communities across the Kansas City metropolitan area in shock and disarray. The recurring issue demanded action. Fortunately, the Unified Government of Wyandotte County and Kansas City, Kansas, the City of Kansas City, Missouri, and the Kansas City District, U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580350/tragedy-transformation-story-turkey-creek-flood-damage-reduction-project",
-      "publishedAt": "2026-11-27T18:13:47Z"
-    },
-    {
-      "id": "4077d38cdd6f06b8173f583b",
-      "title": "INSCOM logistician's artwork highlighted by George Mason University",
-      "summary": "George Mason University’s Mason Exhibitions highlighted the works of 31 artists, including a U.S. Army Intelligence and Security Command (INSCOM) civilian employee, during its \"As You Were ...\" military veterans exhibition. The exhibition ran from Aug. 24 to Nov. 11, in the Art and Design Building's Gillespie Gallery.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580349/inscom-logisticians-artwork-highlighted-george-mason-university",
-      "publishedAt": "2026-11-27T17:48:45Z"
-    },
-    {
-      "id": "392829f6e3398672709a0801",
-      "title": "U.S. Forces Disable Commercial Vessel During Blockade Enforcement Against Iran",
-      "summary": "TAMPA, Fla. – U.S. Central Command (CENTCOM) disabled a commercial vessel in the Gulf of Oman, Nov. 26, after the crew attempted to run the U.S. naval blockade, despite multiple warnings, following departure from an Iranian port.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
-      "publishedAt": "2026-11-27T16:14:21Z"
-    },
-    {
-      "id": "608537e33893e22d6aa60037",
-      "title": "USS Delbert D. Black Concludes Port Visit to Cape Town Following Thanksgiving with U.S. Ambassador L. Brent Bozell III",
-      "summary": "CAPE TOWN, South Africa — The Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG 119) departed Cape Town, South Africa, Nov. 27, 2026, following a scheduled, routine port visit to conduct resupply and refueling operations.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580341/uss-delbert-d-black-concludes-port-visit-cape-town-following-thanksgiving-with-us-ambassador-l-brent-bozell-iii",
-      "publishedAt": "2026-11-27T15:49:28Z"
     }
   ],
   "nextPage": "pages/page-2.json"

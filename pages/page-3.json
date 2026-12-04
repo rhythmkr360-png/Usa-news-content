@@ -1,7 +1,151 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T02:26:44Z",
+  "generatedAt": "2026-12-04T04:23:47Z",
   "articles": [
+    {
+      "id": "f22fbf390903225192ed10d6",
+      "title": "Mustang Going Gold: Tyler Thomas’ Enlisted to Commissioning Journey",
+      "summary": "When U.S. Marine Corps 1st Lt. Tyler Thomas, III Marine Expeditionary Force Media Engagement Officer, was preparing to graduate high school in 2012, college was nowhere on his radar.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580262/mustang-going-gold-tyler-thomas-enlisted-commissioning-journey",
+      "publishedAt": "2026-11-25T05:33:04Z"
+    },
+    {
+      "id": "31128813fc53cb3b6666a3bd",
+      "title": "USNH Yokosuka hosts Joint Nursing Symposium with host-nation and joint military partners",
+      "summary": "YOKOSUKA, Japan (Nov. 3, 2026) — U.S. Naval Hospital (USNH) Yokosuka hosted its 2026 Joint Nursing Symposium at the Admiral Arleigh A. Burke Officers’ Club onboard Fleet Activities Yokosuka, bringing together nursing professionals from Japanese host-nation hospitals and U.S. military medical organizations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580258/usnh-yokosuka-hosts-joint-nursing-symposium-with-host-nation-and-joint-military-partners",
+      "publishedAt": "2026-11-25T04:34:02Z"
+    },
+    {
+      "id": "b30fe6e0249f42a455743c88",
+      "title": "Mustang of the Week: Staff Sgt. Tina Wang",
+      "summary": "U.S. Air Force Staff Sgt. Tina Wang, 51st Operational Medical Readiness Squadron executive assistant, was selected as Mustang of the Week for her dedication to supporting Airmen, strengthening communication and helping ensure the squadron's mission continues to run smoothly.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580257/mustang-week-staff-sgt-tina-wang",
+      "publishedAt": "2026-11-25T04:24:42Z"
+    },
+    {
+      "id": "e5f6bda5d8b155c345454482",
+      "title": "Army announces controlled detonation of degraded explosive material at Iowa Army Ammunition Plant",
+      "summary": "The U.S. Army, in close coordination with the U.S. Environmental Protection Agency (EPA), the Federal Emergency Management Agency (FEMA), the Department of Health and Human Services (HHS), the Bureau of Alcohol, Tobacco, Firearms & Explosives (ATF), and state and local emergency management authorities, announced plans today to conduct a…",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580256/army-announces-controlled-detonation-degraded-explosive-material-iowa-army-ammunition-plant",
+      "publishedAt": "2026-11-25T03:21:45Z"
+    },
+    {
+      "id": "d8ef8e1bc0dfa6a1c631ff4b",
+      "title": "Thunderbirds Conclude Historic, Record-Breaking 2026 Season",
+      "summary": "The United States Air Force Air Demonstration Squadron, known as the “Thunderbirds,” concluded a historic 2026 show season and bid farewell to four members of the squadron’s officer team.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580250/thunderbirds-conclude-historic-record-breaking-2026-season",
+      "publishedAt": "2026-11-24T23:03:47Z"
+    },
+    {
+      "id": "d88e7b93293d7351474efad9",
+      "title": "NETCOM Thanksgiving activities strengthen the team behind the Army’s global network",
+      "summary": "Soldiers, Department of the Army civilians and their families gathered at Fort Huachuca to celebrate Thanksgiving with a series of activities highlighting the people and relationships that sustain the U.S. Army Network Enterprise Technology Command's global mission.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580233/netcom-thanksgiving-activities-strengthen-team-behind-armys-global-network",
+      "publishedAt": "2026-11-24T21:40:06Z"
+    },
+    {
+      "id": "64172b2e6499997c6052235f",
+      "title": "Ford in talks with the Pentagon to supply military vehicles",
+      "summary": "Ford said on Tuesday it has held talks with the Pentagon about supplying military vehicles and other defense products to the U.S. military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/11/24/ford-in-talks-with-the-pentagon-to-supply-military-vehicles/",
+      "publishedAt": "2026-11-24T21:30:00Z"
+    },
+    {
+      "id": "fb276c3e5d14eac4e0768056",
+      "title": "USSF CSO Gen. Schiess Promotes Guardian Ethos at SSC All-Call",
+      "summary": "In the seven years since its inception, the U.S. Space Force has transitioned from a support element to an integral part of the Joint Force. Speaking to Space Systems Command (SSC) personnel on Nov. 19, Chief of Space Operations Gen. Douglas A.",
+      "category": "Space Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580222/ussf-cso-gen-schiess-promotes-guardian-ethos-ssc-all-call",
+      "publishedAt": "2026-11-24T20:21:23Z"
+    },
+    {
+      "id": "925c0bc003a1909b4e254531",
+      "title": "Camp Murray Memorial Trail sculpture proposal honors Washington Guard’s World War II fallen",
+      "summary": "Sculptor Mardie Rees’ 2-foot clay model could become the first memorial sculpture on the Camp Murray Memorial Trail.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580214/camp-murray-memorial-trail-sculpture-proposal-honors-washington-guards-world-war-ii-fallen",
+      "publishedAt": "2026-11-24T19:37:47Z"
+    },
+    {
+      "id": "a173de5b0c9865652b759f10",
+      "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
+      "summary": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
+      "publishedAt": "2026-11-24T16:30:00Z"
+    },
+    {
+      "id": "e047b97246b2a6c56ed29c5b",
+      "title": "Opening Remarks from William Toti to be Undersecretary of the Navy",
+      "summary": "The following are William Toti’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Nov. 19, 2026, hearing to consider Toti to be the undersecretary of the Navy. From the Report The hearing saw testimony from Toti who has served in an acting capacity since May.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/24/opening-remarks-from-william-toti-to-be-undersecretary-of-the-navy",
+      "publishedAt": "2026-11-24T14:42:57Z"
+    },
+    {
+      "id": "ae1073ac7eef9ebb00f30b9e",
+      "title": "Armaments Center thanked for contributions to thriving Dover school robotics team",
+      "summary": "PICATINNY ARSENAL, N.J. - The Dover School Board gave its thanks to the U.S. Army Combat Capabilities Development Command (DEVCOM) Armaments Center for sponsoring its district’s robotics team during its business meeting on Tuesday, Nov. 17.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580153/armaments-center-thanked-contributions-thriving-dover-school-robotics-team",
+      "publishedAt": "2026-11-24T13:17:38Z"
+    },
+    {
+      "id": "d320d0f064975a5ed620a937",
+      "title": "U.S. Army pilots join NATO partners at Latvia’s 108th independence day flyover",
+      "summary": "RIGA, Latvia — Cold November winds swept across the Daugava River as thousands of spectators lined the streets and bridges of Riga on Nov. 18 to celebrate Latvia's 108th Independence Day.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580142/us-army-pilots-join-nato-partners-latvias-108th-independence-day-flyover",
+      "publishedAt": "2026-11-24T12:24:06Z"
+    },
+    {
+      "id": "3b65372ce9685be4919200e6",
+      "title": "AFNORTH Battalion Event Connects SHAPE Community Through Touch-a-Truck",
+      "summary": "AFNORTH Battalion, U.S. Army NATO Brigade, hosted its annual Touch-a-Truck event, bringing military and civilian families from across the multinational community together for a day of hands-on learning and fun.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580146/afnorth-battalion-event-connects-shape-community-through-touch-truck",
+      "publishedAt": "2026-11-24T12:05:47Z"
+    },
+    {
+      "id": "9dff88132ade78281d281186",
+      "title": "Engineering Technician by Day, Graffiti Artist by Night: Meet DPW’s Marco Holzinger",
+      "summary": "ANSBACH, Germany — In Ansbach’s urban art scene, the graffiti tag ERAS is hard to miss. Bright colors, sharp lines and bold compositions mark the work of Marco Holzinger, a local graffiti artist whose pieces appear across facades, underpasses and public art spaces.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580145/engineering-technician-day-graffiti-artist-night-meet-dpws-marco-holzinger",
+      "publishedAt": "2026-11-24T10:40:36Z"
+    },
+    {
+      "id": "0bf6a5148b6ee7be8271dfa4",
+      "title": "SETAF-AF, US Air Force team with Kenya Defence Forces for donation to school",
+      "summary": "U.S. Soldiers assigned to Civil Affairs Team Kenya, Civil Affairs Battalion, U.S. Army Southern European Task Force, Africa (SETAF-AF) partnered with U.S. Airmen and Kenyan Defence Forces to provide donations to Safarisi Primary School during a civil affairs engagement in Safarisi, Kenya, July 22, in a combined, joint effort.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580143/setaf-af-us-air-force-team-with-kenya-defence-forces-donation-school",
+      "publishedAt": "2026-11-24T09:01:36Z"
+    },
     {
       "id": "8f0dd3e82104fe9e19807870",
       "title": "Europe District navigates historic archeological discoveries at a construction site in Hungary",
@@ -28,168 +172,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580129/cnfk-sailors-participate-iron-alliance-2026",
       "publishedAt": "2026-11-24T05:01:01Z"
-    },
-    {
-      "id": "6a249f50ab8ea889083b1212",
-      "title": "419th FSS Commander Shares Meaning of Veterans Day with Local Third-Graders",
-      "summary": "Third-grade students at Municipal Elementary School received a firsthand lesson on military service and history on Veterans Day, Nov. 11, when U.S. Air Force Maj. Andrew Olsen, commander of the 419th Force Support Squadron at Hill Air Force Base, visited their classrooms to speak about the holiday.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580127/419th-fss-commander-shares-meaning-veterans-day-with-local-third-graders",
-      "publishedAt": "2026-11-24T02:08:56Z"
-    },
-    {
-      "id": "f818ec81984394aaf8eb3da9",
-      "title": "515th AMOW Airmen connect with Radford students",
-      "summary": "515th Air Mobility Operations Wing participated in a career day at Radford High School, sharing their experiences in aviation and aircraft maintenance while highlighting career opportunities in the U.S. Air Force.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580126/515th-amow-airmen-connect-with-radford-students",
-      "publishedAt": "2026-11-24T02:00:50Z"
-    },
-    {
-      "id": "16d7083da573acf8df1e2611",
-      "title": "403rd AFSB hosts community kimchi making event",
-      "summary": "More than 40 Soldiers, KATUSA Soldiers, civilian employees and family members from the 403rd AFSB, 19th ESC, 168th MMB, and USAG-Daegu participated in the kimjang event at the U.S. Army Garrison-Daegu Chapel Annex, Nov. 18. Kimjang is the traditional Korean practice of making and sharing large batches of kimchi in late autumn or early winter.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580125/403rd-afsb-hosts-community-kimchi-making-event",
-      "publishedAt": "2026-11-24T00:59:02Z"
-    },
-    {
-      "id": "cc661b9b3df7c845ebf9ba74",
-      "title": "3rd MLG conducts tsunami evacuation drill alongside Urasoe City officials",
-      "summary": "U.S. Marine Corps Col. Robert Gerbracht, commanding officer of Combat Logistics Regiment 37, 3rd Marine Logistics Group, and base commander of Camp Kinser, guides Urasoe City Mayor Tetsuji Matsumoto and other city officials through the installation during a tsunami evacuation drill at Camp Kinser, Okinawa, Japan, Nov. 19, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580123/3rd-mlg-conducts-tsunami-evacuation-drill-alongside-urasoe-city-officials",
-      "publishedAt": "2026-11-23T23:58:41Z"
-    },
-    {
-      "id": "7211442d2d9d39b2f4840e01",
-      "title": "MSCoE, Fort Leonard Wood welcomes new commanding general",
-      "summary": "Brig. Gen. Daniel Hibner assumed command of the U.S. Army Maneuver Support Center of Excellence and Fort Leonard Wood Nov. 23, 2026, in a ceremony on MSCoE Plaza.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580118/mscoe-fort-leonard-wood-welcomes-new-commanding-general",
-      "publishedAt": "2026-11-23T22:26:40Z"
-    },
-    {
-      "id": "34573a63c509373d2bc465fd",
-      "title": "Serving the one beside you: Tooele depot commander reflects on sacrifice and faith",
-      "summary": "At a Veterans Day event in Tooele, Utah, Col. Ben Fortune, Commander, Tooele Army Depot, illustrates the service and sacrifice made by veterans of the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580116/serving-one-beside-you-tooele-depot-commander-reflects-sacrifice-and-faith",
-      "publishedAt": "2026-11-23T22:25:23Z"
-    },
-    {
-      "id": "12c4bc161e36433fe1b12099",
-      "title": "Oregon Guard Physician Assistant Adds L-Sit Chin-Up World Record to His Collection",
-      "summary": "Maj. Tommy Vu, a physician assistant with the Oregon Army National Guard Medical Command, completed 425 L-sit chin-ups in one hour on Nov. 21, 2026, at Keizer Physiq in Keizer, Oregon. That beat the previous Guinness World Records mark of 371.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580108/oregon-guard-physician-assistant-adds-l-sit-chin-up-world-record-his-collection",
-      "publishedAt": "2026-11-23T20:52:12Z"
-    },
-    {
-      "id": "3e08f2b3b34ed3f1ceacef53",
-      "title": "Hawaiʻi National Guard Completes Months-Long Tropical Cyclone Lala Recovery",
-      "summary": "The Hawaiʻi National Guard (HING) concluded its support to Tropical Cyclone Lala recovery operations Oct. 30, 2026, marking the completion of a multi-month disaster response that brought soldiers and airmen together with state and county agencies to assist storm-affected communities across Hawaiʻi.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580107/hawaii-national-guard-completes-months-long-tropical-cyclone-lala-recovery",
-      "publishedAt": "2026-11-23T20:50:09Z"
-    },
-    {
-      "id": "70448e394023d283ed6bf107",
-      "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 23, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
-      "publishedAt": "2026-11-23T19:39:32Z"
-    },
-    {
-      "id": "dbdc03978e6bcc4a18e0e10d",
-      "title": "U.S. Commits $2B Defense Loan for Philippine Military, Luzon Strait Development",
-      "summary": "MANILA, Philippines — The U.S. pledged to grant a $2 billion foreign military financing loan package for Manila’s military modernization efforts and the development of an airport in the Luzon Strait.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/23/u-s-commits-2b-defense-loan-for-philippine-military-luzon-strait-development",
-      "publishedAt": "2026-11-23T15:29:41Z"
-    },
-    {
-      "id": "5c759f38fdf5cac9bcd0efdf",
-      "title": "Acting Navy Secretary Hung Cao heads to the Hill and the Pentagon fails an audit | Headlines",
-      "summary": "The acting secretary of the Navy faced tough questions from Senators during his confirmation hearing, while the Pentagon must target fraud following an internal report.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/11/23/acting-navy-secretary-hung-cao-heads-to-the-hill-and-the-pentagon-fails-an-audit-headlines/",
-      "publishedAt": "2026-11-23T14:14:00Z"
-    },
-    {
-      "id": "4c1a738b8cdf11fe9ca77121",
-      "title": "Learning from the industry: Europe District holds Design-Build Bootcamp for its employees",
-      "summary": "In its journey to update business processes and improve efficiency, the U.S. Army Corps of Engineers, Europe District held a Design-Build Bootcamp from Oct. 27 to 29 on U.S. Army Garrison Wiesbaden.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580029/learning-industry-europe-district-holds-design-build-bootcamp-its-employees",
-      "publishedAt": "2026-11-23T08:35:04Z"
-    },
-    {
-      "id": "7cc36d358ae411dd4b8aedcc",
-      "title": "U.S. Marines, Finnish military build maritime readiness in the Baltic",
-      "summary": "U.S. Marines, alongside Finnish and Estonian forces, will strengthen combined maritime readiness during Finnish Navy-led Exercise Narrow Waters, scheduled for Nov. 26 through Dec. 4, 2026, in the Northern Baltic Sea and Gulf of Finland. Led by Finnish naval forces, the exercise builds on recent Allied cooperation in the region, including U.S.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580028/us-marines-finnish-military-build-maritime-readiness-baltic",
-      "publishedAt": "2026-11-23T08:32:10Z"
-    },
-    {
-      "id": "32378c0c844af6d04a39f4c6",
-      "title": "Proving their mettle: More than 1,100 U.S., ROK troops take on E2B",
-      "summary": "More than 1,100 U.S. and Republic of Korea service members tested their tactical proficiency side by side across Camp Casey and Camp Hovey during a weeklong combined Expert Infantryman Badge and Expert Soldier Badge qualification, known as E2B, which concluded Nov. 21.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580027/proving-their-mettle-more-than-1100-us-rok-troops-take-e2b",
-      "publishedAt": "2026-11-23T08:29:18Z"
-    },
-    {
-      "id": "7005e677647fb82f290a8144",
-      "title": "SETAF-AF will build readiness, test capabilities for how the Army fights through connected campaign in Africa",
-      "summary": "U.S. Army Southern European Task Force, Africa (SETAF-AF) will strengthen the Army's land power network on the continent by linking its fiscal year 2027 events into a connected innovation campaign in support of U.S. Africa Command.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580017/setaf-af-will-build-readiness-test-capabilities-army-fights-through-connected-campaign-africa",
-      "publishedAt": "2026-11-23T08:06:51Z"
-    },
-    {
-      "id": "cb0efb31951772ae21b00000",
-      "title": "3rd LSB redesignates to distribution battalion in Okinawa",
-      "summary": "U.S. Marines and Sailors with 3rd Distribution Support Battalion, 3rd Marine Logistics Group, participate in a redesignation ceremony at Camp Foster, Okinawa, Japan, Nov. 18, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580023/3rd-lsb-redesignates-distribution-battalion-okinawa",
-      "publishedAt": "2026-11-23T06:25:22Z"
-    },
-    {
-      "id": "c0e8eb471317bc15e0cf728a",
-      "title": "USARPAC Best Medic Competition Tests Medical Readiness Across the Indo-Pacific",
-      "summary": "U.S. Army Pacific (USARPAC) hosted its annual Best Medic Competition Nov. 16-20, bringing together Soldiers from various medical specialties across multiple USARPAC units to demonstrate their physical fitness, medical proficiency and ability to perform under pressure.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580025/usarpac-best-medic-competition-tests-medical-readiness-across-indo-pacific",
-      "publishedAt": "2026-11-23T06:21:27Z"
-    },
-    {
-      "id": "bcb70ce2a53010742e12841f",
-      "title": "CNFK Hosts 2026 Trilateral Junior Officer Exchange in Republic of Korea",
-      "summary": "Junior officers assigned to Commander, U.S. Naval Forces Korea, U.S. Marine Forces Korea, the Republic of Korea Navy, and the Japan Maritime Self-Defense Force participated in the 2026 Trilateral Junior Officer Exchange in the Republic of Korea, Nov. 12-14.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580022/cnfk-hosts-2026-trilateral-junior-officer-exchange-republic-korea",
-      "publishedAt": "2026-11-23T05:52:54Z"
     }
   ]
 }
