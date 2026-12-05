@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:54:26Z",
+  "generatedAt": "2026-12-05T18:03:37Z",
   "articles": [
+    {
+      "id": "d0212810f68acd4642d837ec",
+      "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
+      "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
+      "publishedAt": "2026-12-02T20:42:30Z"
+    },
+    {
+      "id": "557f542070894f0caf99b27b",
+      "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
+      "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
+      "publishedAt": "2026-12-02T19:24:00Z"
+    },
+    {
+      "id": "5cfd0115cc2f8e8d789ae2a5",
+      "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
+      "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)?",
+      "category": "Army",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
+      "publishedAt": "2026-12-02T14:56:23Z"
+    },
     {
       "id": "43e9f38afa57b51810da5769",
       "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
@@ -334,33 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages",
       "publishedAt": "2026-11-26T14:48:32Z"
-    },
-    {
-      "id": "5fd1e1e53853b37818ac8928",
-      "title": "Establishment of a Guam Defense System on the forefront of recent U.S. military Terrain Walk",
-      "summary": "GUAM – U.S. service members assigned to the U.S Pacific Command (PACOM), conducted a terrain walk on Guam, November 17-19, 2026, to assess the operational environment and examine how the island’s terrain can support the development and integration of the Guam Defense System while strengthening joint efforts to defend the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580336/establishment-guam-defense-system-forefront-recent-us-military-terrain-walk",
-      "publishedAt": "2026-11-26T05:28:43Z"
-    },
-    {
-      "id": "4a5356d77e2d783fbcf01fa9",
-      "title": "Recce Town Spotlight: Staff Sgt. Cristian Martinez",
-      "summary": "The 9th Reconnaissance Wing selected U.S. Air Force Staff Sgt. Cristian Martinez, 9th Operational Medical Readiness Squadron optometry noncommissioned officer in charge, as November’s Recce Town Spotlight recipient for his leadership, dedication to patient care and contributions to mission readiness.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580334/recce-town-spotlight-staff-sgt-cristian-martinez",
-      "publishedAt": "2026-11-26T03:30:54Z"
-    },
-    {
-      "id": "f4e88c8b646cd48b0d9c352a",
-      "title": "Joint Navy-Coast Guard Maritime Security Exercise Strengthens Interoperability",
-      "summary": "SEAL BEACH, Calif. -- U.S. Navy Maritime Expeditionary Security Squadron (MSRON) 7 completed a maritime security training exercise off the coast of Long Beach, Calif. alongside U.S. Coast Guard Port Security Unit (PSU) 311 and the Sentinel-class fast response cutter USCGC Robert Ward (WPC-1130), Nov. 7.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580330/joint-navy-coast-guard-maritime-security-exercise-strengthens-interoperability",
-      "publishedAt": "2026-11-26T03:15:41Z"
     }
   ],
   "nextPage": "page-3.json"

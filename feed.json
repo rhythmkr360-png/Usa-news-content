@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:54:26Z",
+  "generatedAt": "2026-12-05T18:03:37Z",
   "articles": [
+    {
+      "id": "4215de631beb7195e89c799b",
+      "title": "Maine National Guard cyber and communications experts strengthen NATO security in Hungary",
+      "summary": "A specialized joint team from the Maine National Guard recently completed an intensive technical training mission to Pápa Air Base in Hungary, providing high-level communication expertise to international partners operating under the NATO Strategic Airlift Capability.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580793/maine-national-guard-cyber-and-communications-experts-strengthen-nato-security-hungary",
+      "publishedAt": "2026-12-05T17:58:39Z"
+    },
+    {
+      "id": "702469228a68db105fc5fcba",
+      "title": "Behind the Mobilization: Yearlong Preparation Drives Readiness for Deploying Army Sustainment Command",
+      "summary": "Long before a deploying U.S. Army unit sets foot in an overseas theater, a complex network of planners, trainers and evaluators spends nearly a year building the high-stakes training environment designed to validate its combat readiness.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580791/behind-mobilization-yearlong-preparation-drives-readiness-deploying-army-sustainment-command",
+      "publishedAt": "2026-12-05T17:03:00Z"
+    },
+    {
+      "id": "e9ad40f1296c78d098c94732",
+      "title": "128th ARW Chief Kuspa Reflects on 35 Years of Service, Leadership and Family Legacy",
+      "summary": "Chief Master Sgt. Matthew Kuspa, the 128th Air Refueling Wing Maintenance Group Equipment Maintenance Flight senior enlisted leader, reflects on a 35-year Air National Guard career defined by mentorship, technical discipline and a commitment to mission-ready aircraft.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580790/128th-arw-chief-kuspa-reflects-35-years-service-leadership-and-family-legacy",
+      "publishedAt": "2026-12-05T16:41:56Z"
+    },
     {
       "id": "9a5e37b76b070d62fd7d6a12",
       "title": "U.S. Army Reserve Soldier Killed in Accident in Jordan",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
       "publishedAt": "2026-12-02T22:38:50Z"
-    },
-    {
-      "id": "d0212810f68acd4642d837ec",
-      "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
-      "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
-      "publishedAt": "2026-12-02T20:42:30Z"
-    },
-    {
-      "id": "557f542070894f0caf99b27b",
-      "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
-      "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
-      "publishedAt": "2026-12-02T19:24:00Z"
-    },
-    {
-      "id": "5cfd0115cc2f8e8d789ae2a5",
-      "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
-      "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)?",
-      "category": "Army",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
-      "publishedAt": "2026-12-02T14:56:23Z"
     }
   ],
   "nextPage": "pages/page-2.json"
