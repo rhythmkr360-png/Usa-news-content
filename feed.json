@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T22:32:03Z",
+  "generatedAt": "2026-12-05T07:54:26Z",
   "articles": [
+    {
+      "id": "9a5e37b76b070d62fd7d6a12",
+      "title": "U.S. Army Reserve Soldier Killed in Accident in Jordan",
+      "summary": "FOREST PARK, Ga. – Capt. Farrah Sanchez, a U.S. Army Reserve Soldier deployed to Jordan, died Dec. 3, 2026, following a non-tactical vehicle accident. Capt. Sanchez, a medical service officer and social worker with the 326th Medical Detachment in Miami, Florida, was deployed in support of Operation Spartan Shield.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580788/us-army-reserve-soldier-killed-accident-jordan",
+      "publishedAt": "2026-12-05T05:33:06Z"
+    },
+    {
+      "id": "f8927a324c0e1cb2d58b0873",
+      "title": "Growing U.S.-India Maritime Partnership: U.S. Naval Ship Wally Schirra Completes Visit to Kattupalli Shipyard Near Chennai",
+      "summary": "The U.S. Navy’s Military Sealift Command Lewis and Clark-class dry cargo and ammunition ship USNS Wally Schirra (T-AKE 8) departed the Larsen & Toubro (L&T) shipyard in Kattupalli near Chennai, Tamil Nadu, Dec.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580789/growing-us-india-maritime-partnership-us-naval-ship-wally-schirra-completes-visit-kattupalli-shipyard-near-chennai",
+      "publishedAt": "2026-12-05T05:24:39Z"
+    },
     {
       "id": "396f30e5bc0fe69fae9c3eb3",
       "title": "West Point modernizes Thayer Hall while preserving historic exterior",
@@ -343,24 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
       "publishedAt": "2026-12-02T14:56:23Z"
-    },
-    {
-      "id": "43e9f38afa57b51810da5769",
-      "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
-      "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
-      "publishedAt": "2026-12-02T00:58:12Z"
-    },
-    {
-      "id": "2ca11b7ed203f995ba92cb51",
-      "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
-      "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
-      "publishedAt": "2026-12-01T20:22:17Z"
     }
   ],
   "nextPage": "pages/page-2.json"

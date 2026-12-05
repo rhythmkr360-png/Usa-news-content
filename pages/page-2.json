@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T22:32:03Z",
+  "generatedAt": "2026-12-05T07:54:26Z",
   "articles": [
+    {
+      "id": "43e9f38afa57b51810da5769",
+      "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
+      "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
+      "publishedAt": "2026-12-02T00:58:12Z"
+    },
+    {
+      "id": "2ca11b7ed203f995ba92cb51",
+      "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
+      "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
+      "publishedAt": "2026-12-01T20:22:17Z"
+    },
     {
       "id": "0b4c41c2b26d06addf6e83d0",
       "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580330/joint-navy-coast-guard-maritime-security-exercise-strengthens-interoperability",
       "publishedAt": "2026-11-26T03:15:41Z"
-    },
-    {
-      "id": "f848ca659d944ed0296a4f87",
-      "title": "JMSDF, U.S. conduct Mine Warfare Exercise 3JA",
-      "summary": "The U.S. Navy and Japan Maritime Self-Defense Force (JMSDF) conducted Mine Warfare Exercise 3JA (MINEX 3JA) 2026 in the vicinity of Hososhima, Japan, Nov. 10–26, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580325/jmsdf-us-conduct-mine-warfare-exercise-3ja",
-      "publishedAt": "2026-11-26T00:31:35Z"
-    },
-    {
-      "id": "b4267da049fee2a77b58b2b2",
-      "title": "Escape from Kabul: One Ally’s Journey to Serve the U.S.",
-      "summary": "A former Afghan interpreter and logistics specialist who narrowly escaped the 2021 fall of Kabul brought his journey of service full circle by enlisting in the U.S. Air Force Reserve. Zakaria “Zak” Bahaduri, who supported U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580322/escape-kabul-one-allys-journey-serve-us",
-      "publishedAt": "2026-11-25T23:41:00Z"
     }
   ],
   "nextPage": "page-3.json"
