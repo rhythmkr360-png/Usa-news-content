@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:40:05Z",
+  "generatedAt": "2026-12-06T17:55:41Z",
   "articles": [
+    {
+      "id": "dfe5a7f9ec336e90f0a86479",
+      "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
+      "summary": "SURABAYA, Indonesia (Nov. 29, 2026) – Sailors from U.S. 7th Fleet and Tentara Nasional Indonesia Angkatan Laut (TNI-AL) successfully concluded Cooperation Afloat Readiness and Training (CARAT) Indonesia 2026 with a closing ceremony in Surabaya, Nov. 29.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
+      "publishedAt": "2026-11-29T10:08:15Z"
+    },
     {
       "id": "de47f60327c9e6d2e2e28d11",
       "title": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and",
@@ -73,15 +82,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580342/maryland-national-guard-and-estonian-defense-force-participate-baltic-blitz-26",
       "publishedAt": "2026-11-27T13:31:11Z"
-    },
-    {
-      "id": "050a0815c6eb73f314383af8",
-      "title": "GAO on How the Defense Department can Address Munitions Shortages",
-      "summary": "The following is the Nov. 19, 2026, Government Accountability Office report, DOD Munitions: Planning and Leadership Needed to Address Persistent Shortages. The report was submitted to the House of Representative’s Committee on Armed Services.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages",
-      "publishedAt": "2026-11-26T14:48:32Z"
     }
   ]
 }

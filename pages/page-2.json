@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:40:05Z",
+  "generatedAt": "2026-12-06T17:55:41Z",
   "articles": [
+    {
+      "id": "c7f5dfa9fa4a760e2ece1cc1",
+      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
+      "publishedAt": "2026-12-03T17:51:13Z"
+    },
     {
       "id": "d7a840e87780f533d85eb0b1",
       "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
       "publishedAt": "2026-11-29T20:22:58Z"
-    },
-    {
-      "id": "dfe5a7f9ec336e90f0a86479",
-      "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
-      "summary": "SURABAYA, Indonesia (Nov. 29, 2026) – Sailors from U.S. 7th Fleet and Tentara Nasional Indonesia Angkatan Laut (TNI-AL) successfully concluded Cooperation Afloat Readiness and Training (CARAT) Indonesia 2026 with a closing ceremony in Surabaya, Nov. 29.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
-      "publishedAt": "2026-11-29T10:08:15Z"
     }
   ],
   "nextPage": "page-3.json"

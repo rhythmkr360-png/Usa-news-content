@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:40:05Z",
+  "generatedAt": "2026-12-06T17:55:41Z",
   "articles": [
+    {
+      "id": "1c55c8fa60b7f2e27fe84f28",
+      "title": "171st Airmen Help Forge New Tradition on Ice",
+      "summary": "Four Airmen from the 171st Air Refueling Wing helped the Pennsylvania Air National Guard capture the inaugural PNGAS Cup with an 8-0 shutout over the Pennsylvania Army National Guard during the Frozen Clash hockey game Nov. 14 at Klick Lewis Arena.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580808/171st-airmen-help-forge-new-tradition-ice",
+      "publishedAt": "2026-12-06T13:17:56Z"
+    },
     {
       "id": "bc409d8b0688762db1124aec",
       "title": "WHY I SERVE: From Retail to Medical Readiness: Air Force NCO Supports LRMC Patients Behind the Scenes",
@@ -352,15 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
       "publishedAt": "2026-12-03T20:28:11Z"
-    },
-    {
-      "id": "c7f5dfa9fa4a760e2ece1cc1",
-      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-      "publishedAt": "2026-12-03T17:51:13Z"
     }
   ],
   "nextPage": "pages/page-2.json"
