@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T18:03:37Z",
+  "generatedAt": "2026-12-06T00:09:45Z",
   "articles": [
+    {
+      "id": "59c319e40ddbc7b7c811557a",
+      "title": "Carrying More Than Toys: D.C. National Guard and Partners March to Bring Holiday Hope to Hospitalized Children",
+      "summary": "On a crisp Saturday morning in the nation's capital, service members, law enforcement officers and community volunteers strapped on rucksacks loaded with holiday gifts. Before stepping off on the annual Toy Ruck on Dec.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580800/carrying-more-than-toys-dc-national-guard-and-partners-march-bring-holiday-hope-hospitalized-children",
+      "publishedAt": "2026-12-05T21:50:49Z"
+    },
+    {
+      "id": "0473ed5d6fa0c47cf2219a54",
+      "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+      "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "publishedAt": "2026-12-05T21:18:11Z"
+    },
+    {
+      "id": "c733339810cb86bb628391a1",
+      "title": "NY Air Guard Commander Honors Nation's 8th President on HIs Birthday",
+      "summary": "KINDERHOOK, New York—New York Air National Guard Major General Gary Charlton II paid tribute to Martin Van Buren--the eighth president of the United States— on his 244th birthday in his hometown of Kinderhook, New York on Dec. 5, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580795/ny-air-guard-commander-honors-nations-8th-president-his-birthday",
+      "publishedAt": "2026-12-05T19:16:12Z"
+    },
+    {
+      "id": "46c7f3aa3ed64ccf0f741b4f",
+      "title": "Paratrooper Killed in Non-combatant Accident in Jordan",
+      "summary": "Capt. Aqeel Mooring, a U.S. Army Paratrooper, died on Dec. 3, 2026, following a non-tactical vehicle accident while deployed to Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580796/paratrooper-killed-non-combatant-accident-jordan",
+      "publishedAt": "2026-12-05T19:14:07Z"
+    },
     {
       "id": "4215de631beb7195e89c799b",
       "title": "Maine National Guard cyber and communications experts strengthen NATO security in Hungary",
@@ -325,42 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
       "publishedAt": "2026-12-03T15:01:31Z"
-    },
-    {
-      "id": "e93827856dbf86a2773b59aa",
-      "title": "US Army to test robots for hauling supplies in the Arctic",
-      "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-      "publishedAt": "2026-12-03T00:07:45Z"
-    },
-    {
-      "id": "fe98ea2a2fdddacd735bacc4",
-      "title": "San Luis High School students explore Army, law enforcement careers at U.S. Army Yuma Proving Ground",
-      "summary": "Nearly 40 students from San Luis High School’s law and public safety program visited U.S. Army Yuma Proving Ground (YPG) on December 2, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580595/san-luis-high-school-students-explore-army-law-enforcement-careers-us-army-yuma-proving-ground",
-      "publishedAt": "2026-12-02T23:22:20Z"
-    },
-    {
-      "id": "8544bba4436b6e7237ac0454",
-      "title": "La. Guard recognizes returning Soldiers during post-mobilization awards ceremony",
-      "summary": "BATON ROUGE, La. – The Louisiana National Guard recognized Soldiers returning from overseas deployments and domestic activations during the 204th Theater Aviation Operations Group and Security Missions Post-Mobilization Awards Ceremony at the Crowne Plaza Hotel in Baton Rouge, Nov. 21.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580593/la-guard-recognizes-returning-soldiers-during-post-mobilization-awards-ceremony",
-      "publishedAt": "2026-12-02T23:05:49Z"
-    },
-    {
-      "id": "0b202613b4071fb016d11bef",
-      "title": "U.S. Army Corps of Engineers concludes emergency flood-fighting mission in Ocean Shores",
-      "summary": "The U.S. Army Corps of Engineers (USACE), Seattle District, concluded emergency flood-fighting work in Ocean Shores, Washington, Nov. 27, after the city requested assistance during severe coastal weather and exceptionally high tides, commonly known as king tides.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
-      "publishedAt": "2026-12-02T22:38:50Z"
     }
   ],
   "nextPage": "pages/page-2.json"
