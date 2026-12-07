@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T17:55:41Z",
+  "generatedAt": "2026-12-07T00:18:04Z",
   "articles": [
+    {
+      "id": "d5176f6c345ca6b3388e4c46",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+      "publishedAt": "2026-12-06T19:50:21Z"
+    },
+    {
+      "id": "697e70c49815f8fd089d6197",
+      "title": "157th Air Refueling Wing recognizes outstanding performers at annual awards ceremony",
+      "summary": "The 157th Air Refueling Wing recognized its outstanding Airmen and civilian personnel during its annual awards ceremony at Pease Air National Guard Base, New Hampshire, Dec. 6, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580823/157th-air-refueling-wing-recognizes-outstanding-performers-annual-awards-ceremony",
+      "publishedAt": "2026-12-06T19:25:20Z"
+    },
+    {
+      "id": "d15a05177460cfb334210b5e",
+      "title": "Iowa Air National Guard activates 270th Contingency Response Squadron",
+      "summary": "The Iowa Air National Guard activated the 270th Contingency Response Squadron June 27, 2026, at the 185th Air Refueling Wing in Sioux City, Iowa. The squadron gives the wing the ability to rapidly open and operate airfields in support of military operations, humanitarian assistance and disaster relief.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580822/iowa-air-national-guard-activates-270th-contingency-response-squadron",
+      "publishedAt": "2026-12-06T18:50:05Z"
+    },
+    {
+      "id": "edda94ecebea0760901e5358",
+      "title": "From Idaho to the Netherlands: Building partnerships, strengthening readiness",
+      "summary": "Building on more than a decade of international cooperation, Airmen assigned to the Idaho Air National Guard’s 124th Air Support Operations Squadron traveled to Marnewaard, Netherlands, Nov 30-Dec 4 to observe exercise Purple Windmill, a Dutch national joint terminal attack controllers exercise emphasizing realistic training scenarios, air-ground…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580817/idaho-netherlands-building-partnerships-strengthening-readiness",
+      "publishedAt": "2026-12-06T18:39:38Z"
+    },
+    {
+      "id": "8dacc3dac67bf4a31b754cc2",
+      "title": "212th Engineering Installation Squadron Airmen complete Team Chief Academy",
+      "summary": "Members of the 212th Engineering Installation Squadron, Massachusetts Air National Guard, completed the nine-day Lightning Force Academy’s Team Chief Academy course at Otis Air National Guard Base, Massachusetts, Nov. 9-19, 2026.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580813/212th-engineering-installation-squadron-airmen-complete-team-chief-academy",
+      "publishedAt": "2026-12-06T18:05:52Z"
+    },
     {
       "id": "1c55c8fa60b7f2e27fe84f28",
       "title": "171st Airmen Help Forge New Tradition on Ice",
@@ -316,51 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
       "publishedAt": "2026-12-03T22:22:04Z"
-    },
-    {
-      "id": "f1366b2402b451a9796a4394",
-      "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
-      "summary": "The annual Fort Wainwright Thanksgiving Dinner brought together 350 Soldiers, families and community members in 2026, a 75% increase from the previous year. Organized by the U.S. Army Garrison Alaska Religious Support Office, the event offered fellowship and support to those spending the holiday far from home.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580684/fort-wainwright-thanksgiving-dinner-builds-connection-arctic",
-      "publishedAt": "2026-12-03T21:43:06Z"
-    },
-    {
-      "id": "6dbd6ead67ba7fde31252696",
-      "title": "US general discusses peacekeeping force in southern Gaza",
-      "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
-      "publishedAt": "2026-12-03T21:05:45Z"
-    },
-    {
-      "id": "1d22c7b0da4db70949c15042",
-      "title": "US-led military coalition is deploying to Gaza, Army general says",
-      "summary": "500 troops are expected to deploy to Rafah by February, although the U.S. has said previously that no American forces will cross into Gaza. The post US-led military coalition is deploying to Gaza, Army general says appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/us-led-force-gaza-deployment/",
-      "publishedAt": "2026-12-03T20:50:09Z"
-    },
-    {
-      "id": "15c1c2eb95dc88e8ceab6342",
-      "title": "US Army looks to transform commercial bulldozers for combat",
-      "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
-      "publishedAt": "2026-12-03T20:40:48Z"
-    },
-    {
-      "id": "ac92fc5964dd78f4339676ed",
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "publishedAt": "2026-12-03T20:28:11Z"
     }
   ],
   "nextPage": "pages/page-2.json"

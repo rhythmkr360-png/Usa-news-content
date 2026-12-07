@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T17:55:41Z",
+  "generatedAt": "2026-12-07T00:18:04Z",
   "articles": [
+    {
+      "id": "4c709313af4fd9a0cefce5d9",
+      "title": "DAF advances space medicine force development, designates first specialty consultant",
+      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
+      "publishedAt": "2026-11-30T11:56:26Z"
+    },
+    {
+      "id": "b1e47831f21b623e2138da26",
+      "title": "CFAO strengthens readiness and morale ahead of holidays",
+      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
+      "publishedAt": "2026-11-30T06:20:25Z"
+    },
+    {
+      "id": "163772feb2e5152d7686a2b6",
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
+      "publishedAt": "2026-11-30T02:06:27Z"
+    },
+    {
+      "id": "280ca966b89cf4e0f11d887e",
+      "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
+      "summary": "A Georgia Army National Guard HH-60M MEDEVAC crew assigned to Joint Task Force–Southern Border rescued a stranded hiker near Emory Peak in Big Bend National Park on Thanksgiving Day. The crew conducted a complex hoist recovery in steep, windy terrain and transported the hiker for further medical care.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
+      "publishedAt": "2026-11-29T21:34:04Z"
+    },
+    {
+      "id": "3b658724839256a562d4574f",
+      "title": "WHY I SERVE: LRMC Chaplain Answers the Call to Serve Soldiers and Their Families",
+      "summary": "In 2008, the evening news reports carried a steady drumbeat of tension in the middle east. The U.S. military was in the midst of a troop surge, deploying tens of thousands of service members into volatile combat zones. While many Americans watched with concern for their loved serving overseas, Chaplain Randy Croel saw an opportunity to serve.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
+      "publishedAt": "2026-11-29T20:22:58Z"
+    },
     {
       "id": "dfe5a7f9ec336e90f0a86479",
       "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",

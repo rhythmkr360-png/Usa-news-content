@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T17:55:41Z",
+  "generatedAt": "2026-12-07T00:18:04Z",
   "articles": [
+    {
+      "id": "f1366b2402b451a9796a4394",
+      "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
+      "summary": "The annual Fort Wainwright Thanksgiving Dinner brought together 350 Soldiers, families and community members in 2026, a 75% increase from the previous year. Organized by the U.S. Army Garrison Alaska Religious Support Office, the event offered fellowship and support to those spending the holiday far from home.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580684/fort-wainwright-thanksgiving-dinner-builds-connection-arctic",
+      "publishedAt": "2026-12-03T21:43:06Z"
+    },
+    {
+      "id": "6dbd6ead67ba7fde31252696",
+      "title": "US general discusses peacekeeping force in southern Gaza",
+      "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+      "publishedAt": "2026-12-03T21:05:45Z"
+    },
+    {
+      "id": "1d22c7b0da4db70949c15042",
+      "title": "US-led military coalition is deploying to Gaza, Army general says",
+      "summary": "500 troops are expected to deploy to Rafah by February, although the U.S. has said previously that no American forces will cross into Gaza. The post US-led military coalition is deploying to Gaza, Army general says appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/us-led-force-gaza-deployment/",
+      "publishedAt": "2026-12-03T20:50:09Z"
+    },
+    {
+      "id": "15c1c2eb95dc88e8ceab6342",
+      "title": "US Army looks to transform commercial bulldozers for combat",
+      "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
+      "publishedAt": "2026-12-03T20:40:48Z"
+    },
+    {
+      "id": "ac92fc5964dd78f4339676ed",
+      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+      "publishedAt": "2026-12-03T20:28:11Z"
+    },
     {
       "id": "c7f5dfa9fa4a760e2ece1cc1",
       "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
@@ -316,51 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
       "publishedAt": "2026-11-30T14:47:21Z"
-    },
-    {
-      "id": "4c709313af4fd9a0cefce5d9",
-      "title": "DAF advances space medicine force development, designates first specialty consultant",
-      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
-      "publishedAt": "2026-11-30T11:56:26Z"
-    },
-    {
-      "id": "b1e47831f21b623e2138da26",
-      "title": "CFAO strengthens readiness and morale ahead of holidays",
-      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
-      "publishedAt": "2026-11-30T06:20:25Z"
-    },
-    {
-      "id": "163772feb2e5152d7686a2b6",
-      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
-      "publishedAt": "2026-11-30T02:06:27Z"
-    },
-    {
-      "id": "280ca966b89cf4e0f11d887e",
-      "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
-      "summary": "A Georgia Army National Guard HH-60M MEDEVAC crew assigned to Joint Task Force–Southern Border rescued a stranded hiker near Emory Peak in Big Bend National Park on Thanksgiving Day. The crew conducted a complex hoist recovery in steep, windy terrain and transported the hiker for further medical care.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
-      "publishedAt": "2026-11-29T21:34:04Z"
-    },
-    {
-      "id": "3b658724839256a562d4574f",
-      "title": "WHY I SERVE: LRMC Chaplain Answers the Call to Serve Soldiers and Their Families",
-      "summary": "In 2008, the evening news reports carried a steady drumbeat of tension in the middle east. The U.S. military was in the midst of a troop surge, deploying tens of thousands of service members into volatile combat zones. While many Americans watched with concern for their loved serving overseas, Chaplain Randy Croel saw an opportunity to serve.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
-      "publishedAt": "2026-11-29T20:22:58Z"
     }
   ],
   "nextPage": "page-3.json"
