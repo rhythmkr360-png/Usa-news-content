@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T00:18:04Z",
+  "generatedAt": "2026-12-07T08:34:52Z",
   "articles": [
+    {
+      "id": "0626f940fd043b416a5530d1",
+      "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
+      "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
+      "publishedAt": "2026-11-30T17:46:34Z"
+    },
+    {
+      "id": "7273a831212766ef0087d700",
+      "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+      "publishedAt": "2026-11-30T17:22:45Z"
+    },
+    {
+      "id": "a46ce62533c5a9939f379b3b",
+      "title": "George Washington Carrier Strike Group Now in the South China Sea",
+      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+      "publishedAt": "2026-11-30T16:48:12Z"
+    },
+    {
+      "id": "60e6c725b221fd168a03ccaa",
+      "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
+      "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
+      "publishedAt": "2026-11-30T14:47:21Z"
+    },
     {
       "id": "4c709313af4fd9a0cefce5d9",
       "title": "DAF advances space medicine force development, designates first specialty consultant",

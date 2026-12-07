@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T00:18:04Z",
+  "generatedAt": "2026-12-07T08:34:52Z",
   "articles": [
+    {
+      "id": "e1100b929a1abcf19a39a505",
+      "title": "Pride of the Pack: Senior Airman Don Flowers",
+      "summary": "U.S. Air Force Senior Airman Don Flowers, an 8th Civil Engineer Squadron water and fuels systems maintenance journeyman and Houston native, was recognized as the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 30 - Dec. 4, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580701/pride-pack-senior-airman-don-flowers",
+      "publishedAt": "2026-12-04T03:50:39Z"
+    },
+    {
+      "id": "ec54d5b6db4f042d8fe7f91d",
+      "title": "A legacy of vigilance at Clear Space Force Station",
+      "summary": "CLEAR SPACE FORCE STATION, Alaska – Airmen and Guardians gathered at Clear Space Force Station, Alaska, Sept. 30, 2026, for a mission transfer ceremony recognizing a significant chapter in the installation’s history and honoring the Alaska Air National Guard Airmen who supported the nation’s missile warning mission for decades.",
+      "category": "Space Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580700/legacy-vigilance-clear-space-force-station",
+      "publishedAt": "2026-12-04T02:48:04Z"
+    },
+    {
+      "id": "5c1bb78dc44bc88b5bc8f20f",
+      "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
+      "summary": "A clean-sheet American warship design and a German export frigate have gone public with concepts for the Navy’s follow-on program to the cancelled Constellation-class frigate.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
+      "publishedAt": "2026-12-03T22:25:45Z"
+    },
+    {
+      "id": "da4784d6b8b7fda88705dc5e",
+      "title": "Davis-Monthan breaks ground on pararescue memorial",
+      "summary": "U.S. Air Force Col. Jose Cabrera, 355th Wing commander, and Air Force rescue leaders broke ground on the future site of an Air Force pararescue memorial at Heritage Park at Davis-Monthan Air Force Base, Arizona, Dec. 2, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
+      "publishedAt": "2026-12-03T22:22:04Z"
+    },
     {
       "id": "f1366b2402b451a9796a4394",
       "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
@@ -325,42 +361,6 @@
       "sourceName": "Task & Purpose",
       "sourceUrl": "https://taskandpurpose.com/history/black-soldiers-netherlands-memorial-margraten/",
       "publishedAt": "2026-11-30T19:55:09Z"
-    },
-    {
-      "id": "0626f940fd043b416a5530d1",
-      "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
-      "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
-      "publishedAt": "2026-11-30T17:46:34Z"
-    },
-    {
-      "id": "7273a831212766ef0087d700",
-      "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
-      "publishedAt": "2026-11-30T17:22:45Z"
-    },
-    {
-      "id": "a46ce62533c5a9939f379b3b",
-      "title": "George Washington Carrier Strike Group Now in the South China Sea",
-      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-      "publishedAt": "2026-11-30T16:48:12Z"
-    },
-    {
-      "id": "60e6c725b221fd168a03ccaa",
-      "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
-      "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
-      "publishedAt": "2026-11-30T14:47:21Z"
     }
   ],
   "nextPage": "page-3.json"
