@@ -1,7 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T10:58:19Z",
+  "generatedAt": "2026-12-08T23:35:39Z",
   "articles": [
+    {
+      "id": "826f21473d92343ec43027cd",
+      "title": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2",
+      "summary": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2026. It was the first time since World War II that an execution in the US had been carried out by a firing squad.",
+      "category": "Army",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPREo5MXl5ZEdEMkVpQ2FyX3o1aUdldzhldDgxZWh6RnBoSElWY2hRMm14MnctSDdKOEVfTmFMSG14M1pzQ0NoenFFTjVDZXpLZlJLV1BwSURLTVNRcEFxNzdKalhVRW5HcUJ3empjazNMMDA3WlZaQndtYVNjRERtN01tYk83c2MwUFRyMEswaEExR3pWRjBlbl9SWEZSZ3F1eDE1YVZFbXEtN3R2VnFzUDM2cW9hMDc3QXYteTZ4QXdoemtsSlBzN1lvNzQ2b01YZnlUb1RhN0NaT1B0RUk1Zmt3?oc=5",
+      "publishedAt": "2026-12-06T16:30:14Z"
+    },
+    {
+      "id": "1c55c8fa60b7f2e27fe84f28",
+      "title": "171st Airmen Help Forge New Tradition on Ice",
+      "summary": "Four Airmen from the 171st Air Refueling Wing helped the Pennsylvania Air National Guard capture the inaugural PNGAS Cup with an 8-0 shutout over the Pennsylvania Army National Guard during the Frozen Clash hockey game Nov. 14 at Klick Lewis Arena.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580808/171st-airmen-help-forge-new-tradition-ice",
+      "publishedAt": "2026-12-06T13:17:56Z"
+    },
+    {
+      "id": "bc409d8b0688762db1124aec",
+      "title": "WHY I SERVE: From Retail to Medical Readiness: Air Force NCO Supports LRMC Patients Behind the Scenes",
+      "summary": "Before becoming a U.S. Air Force technical sergeant and leading a team responsible for medical records at Landstuhl Regional Medical Center, Christopher Quental spent his days helping customers navigate the lumber and hardware aisles of The Home Depot.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580807/why-serve-retail-medical-readiness-air-force-nco-supports-lrmc-patients-behind-scenes",
+      "publishedAt": "2026-12-06T07:01:59Z"
+    },
+    {
+      "id": "809a48a362faa0d08b819ded",
+      "title": "Nidal Hasan executed by firing squad at Fort Hood",
+      "summary": "Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/",
+      "publishedAt": "2026-12-06T04:39:32Z"
+    },
+    {
+      "id": "b32630df75e9889e760d03c1",
+      "title": "U.S., Philippine service members strengthen partnerships through community engagement during Exercise Sama Sama 26",
+      "summary": "U.S. and Philippine forces strengthened partnerships during a community engagement at St. Francis Learning Center Foundation Inc., as part of Exercise Sama Sama 2026 in Subic Bay, Philippines, Dec. 3, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580802/us-philippine-service-members-strengthen-partnerships-through-community-engagement-during-exercise-sama-sama-26",
+      "publishedAt": "2026-12-06T03:28:58Z"
+    },
+    {
+      "id": "c07e08cdfb97033b497f2245",
+      "title": "Delivering Christmas: Sailors bring a piece of home overseas",
+      "summary": "American Sailors and South Korean teammates work together to deliver holiday mail, strengthen morale and sustain fleet readiness........",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580803/delivering-christmas-sailors-bring-piece-home-overseas",
+      "publishedAt": "2026-12-06T02:07:48Z"
+    },
+    {
+      "id": "59c319e40ddbc7b7c811557a",
+      "title": "Carrying More Than Toys: D.C. National Guard and Partners March to Bring Holiday Hope to Hospitalized Children",
+      "summary": "On a crisp Saturday morning in the nation's capital, service members, law enforcement officers and community volunteers strapped on rucksacks loaded with holiday gifts. Before stepping off on the annual Toy Ruck on Dec.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580800/carrying-more-than-toys-dc-national-guard-and-partners-march-bring-holiday-hope-hospitalized-children",
+      "publishedAt": "2026-12-05T21:50:49Z"
+    },
+    {
+      "id": "0473ed5d6fa0c47cf2219a54",
+      "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+      "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "publishedAt": "2026-12-05T21:18:11Z"
+    },
+    {
+      "id": "c733339810cb86bb628391a1",
+      "title": "NY Air Guard Commander Honors Nation's 8th President on HIs Birthday",
+      "summary": "KINDERHOOK, New York—New York Air National Guard Major General Gary Charlton II paid tribute to Martin Van Buren--the eighth president of the United States— on his 244th birthday in his hometown of Kinderhook, New York on Dec. 5, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580795/ny-air-guard-commander-honors-nations-8th-president-his-birthday",
+      "publishedAt": "2026-12-05T19:16:12Z"
+    },
+    {
+      "id": "46c7f3aa3ed64ccf0f741b4f",
+      "title": "Paratrooper Killed in Non-combatant Accident in Jordan",
+      "summary": "Capt. Aqeel Mooring, a U.S. Army Paratrooper, died on Dec. 3, 2026, following a non-tactical vehicle accident while deployed to Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580796/paratrooper-killed-non-combatant-accident-jordan",
+      "publishedAt": "2026-12-05T19:14:07Z"
+    },
+    {
+      "id": "4215de631beb7195e89c799b",
+      "title": "Maine National Guard cyber and communications experts strengthen NATO security in Hungary",
+      "summary": "A specialized joint team from the Maine National Guard recently completed an intensive technical training mission to Pápa Air Base in Hungary, providing high-level communication expertise to international partners operating under the NATO Strategic Airlift Capability.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580793/maine-national-guard-cyber-and-communications-experts-strengthen-nato-security-hungary",
+      "publishedAt": "2026-12-05T17:58:39Z"
+    },
+    {
+      "id": "702469228a68db105fc5fcba",
+      "title": "Behind the Mobilization: Yearlong Preparation Drives Readiness for Deploying Army Sustainment Command",
+      "summary": "Long before a deploying U.S. Army unit sets foot in an overseas theater, a complex network of planners, trainers and evaluators spends nearly a year building the high-stakes training environment designed to validate its combat readiness.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580791/behind-mobilization-yearlong-preparation-drives-readiness-deploying-army-sustainment-command",
+      "publishedAt": "2026-12-05T17:03:00Z"
+    },
+    {
+      "id": "e9ad40f1296c78d098c94732",
+      "title": "128th ARW Chief Kuspa Reflects on 35 Years of Service, Leadership and Family Legacy",
+      "summary": "Chief Master Sgt. Matthew Kuspa, the 128th Air Refueling Wing Maintenance Group Equipment Maintenance Flight senior enlisted leader, reflects on a 35-year Air National Guard career defined by mentorship, technical discipline and a commitment to mission-ready aircraft.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580790/128th-arw-chief-kuspa-reflects-35-years-service-leadership-and-family-legacy",
+      "publishedAt": "2026-12-05T16:41:56Z"
+    },
     {
       "id": "9a5e37b76b070d62fd7d6a12",
       "title": "U.S. Army Reserve Soldier Killed in Accident in Jordan",
@@ -244,123 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
       "publishedAt": "2026-12-03T20:40:48Z"
-    },
-    {
-      "id": "ac92fc5964dd78f4339676ed",
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "publishedAt": "2026-12-03T20:28:11Z"
-    },
-    {
-      "id": "c7f5dfa9fa4a760e2ece1cc1",
-      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-      "publishedAt": "2026-12-03T17:51:13Z"
-    },
-    {
-      "id": "d7a840e87780f533d85eb0b1",
-      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-      "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-      "publishedAt": "2026-12-03T17:26:22Z"
-    },
-    {
-      "id": "2f76f9d1f5b5c6c89fa210b7",
-      "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
-      "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts say.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
-      "publishedAt": "2026-12-03T16:36:58Z"
-    },
-    {
-      "id": "f6d1628a34f50f7eb9b1b293",
-      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
-      "summary": "“And we’re not the Russians who, quite frankly, are losing 30,000 soldiers every single month” in Ukraine, said U.S. Army Brig. Gen. Steven Carpenter.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
-      "publishedAt": "2026-12-03T16:10:12Z"
-    },
-    {
-      "id": "6e2cd3af7cd809c5e1f5f846",
-      "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
-      "summary": "“We’re using some very advanced tools now to speed our targeting,” said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
-      "publishedAt": "2026-12-03T15:55:01Z"
-    },
-    {
-      "id": "a6dbb6a7470798ffa6a2cc89",
-      "title": "US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs",
-      "summary": "The current \"hottest\" MOSs include precision fires, unmanned systems and air defense artillery systems specialists, along with cyber and electronic jobs and other technology specialties.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
-      "publishedAt": "2026-12-03T15:01:31Z"
-    },
-    {
-      "id": "e93827856dbf86a2773b59aa",
-      "title": "US Army to test robots for hauling supplies in the Arctic",
-      "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-      "publishedAt": "2026-12-03T00:07:45Z"
-    },
-    {
-      "id": "fe98ea2a2fdddacd735bacc4",
-      "title": "San Luis High School students explore Army, law enforcement careers at U.S. Army Yuma Proving Ground",
-      "summary": "Nearly 40 students from San Luis High School’s law and public safety program visited U.S. Army Yuma Proving Ground (YPG) on December 2, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580595/san-luis-high-school-students-explore-army-law-enforcement-careers-us-army-yuma-proving-ground",
-      "publishedAt": "2026-12-02T23:22:20Z"
-    },
-    {
-      "id": "8544bba4436b6e7237ac0454",
-      "title": "La. Guard recognizes returning Soldiers during post-mobilization awards ceremony",
-      "summary": "BATON ROUGE, La. – The Louisiana National Guard recognized Soldiers returning from overseas deployments and domestic activations during the 204th Theater Aviation Operations Group and Security Missions Post-Mobilization Awards Ceremony at the Crowne Plaza Hotel in Baton Rouge, Nov. 21.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580593/la-guard-recognizes-returning-soldiers-during-post-mobilization-awards-ceremony",
-      "publishedAt": "2026-12-02T23:05:49Z"
-    },
-    {
-      "id": "0b202613b4071fb016d11bef",
-      "title": "U.S. Army Corps of Engineers concludes emergency flood-fighting mission in Ocean Shores",
-      "summary": "The U.S. Army Corps of Engineers (USACE), Seattle District, concluded emergency flood-fighting work in Ocean Shores, Washington, Nov. 27, after the city requested assistance during severe coastal weather and exceptionally high tides, commonly known as king tides.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
-      "publishedAt": "2026-12-02T22:38:50Z"
-    },
-    {
-      "id": "d0212810f68acd4642d837ec",
-      "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
-      "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
-      "publishedAt": "2026-12-02T20:42:30Z"
-    },
-    {
-      "id": "557f542070894f0caf99b27b",
-      "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
-      "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
-      "publishedAt": "2026-12-02T19:24:00Z"
     }
   ],
   "nextPage": "page-3.json"

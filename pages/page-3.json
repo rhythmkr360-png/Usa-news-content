@@ -1,7 +1,124 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T10:58:19Z",
+  "generatedAt": "2026-12-08T23:35:39Z",
   "articles": [
+    {
+      "id": "ac92fc5964dd78f4339676ed",
+      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+      "publishedAt": "2026-12-03T20:28:11Z"
+    },
+    {
+      "id": "c7f5dfa9fa4a760e2ece1cc1",
+      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
+      "publishedAt": "2026-12-03T17:51:13Z"
+    },
+    {
+      "id": "d7a840e87780f533d85eb0b1",
+      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+      "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+      "publishedAt": "2026-12-03T17:26:22Z"
+    },
+    {
+      "id": "2f76f9d1f5b5c6c89fa210b7",
+      "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
+      "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts say.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+      "publishedAt": "2026-12-03T16:36:58Z"
+    },
+    {
+      "id": "f6d1628a34f50f7eb9b1b293",
+      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
+      "summary": "“And we’re not the Russians who, quite frankly, are losing 30,000 soldiers every single month” in Ukraine, said U.S. Army Brig. Gen. Steven Carpenter.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
+      "publishedAt": "2026-12-03T16:10:12Z"
+    },
+    {
+      "id": "6e2cd3af7cd809c5e1f5f846",
+      "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
+      "summary": "“We’re using some very advanced tools now to speed our targeting,” said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
+      "publishedAt": "2026-12-03T15:55:01Z"
+    },
+    {
+      "id": "a6dbb6a7470798ffa6a2cc89",
+      "title": "US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs",
+      "summary": "The current \"hottest\" MOSs include precision fires, unmanned systems and air defense artillery systems specialists, along with cyber and electronic jobs and other technology specialties.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
+      "publishedAt": "2026-12-03T15:01:31Z"
+    },
+    {
+      "id": "e93827856dbf86a2773b59aa",
+      "title": "US Army to test robots for hauling supplies in the Arctic",
+      "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
+      "publishedAt": "2026-12-03T00:07:45Z"
+    },
+    {
+      "id": "fe98ea2a2fdddacd735bacc4",
+      "title": "San Luis High School students explore Army, law enforcement careers at U.S. Army Yuma Proving Ground",
+      "summary": "Nearly 40 students from San Luis High School’s law and public safety program visited U.S. Army Yuma Proving Ground (YPG) on December 2, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580595/san-luis-high-school-students-explore-army-law-enforcement-careers-us-army-yuma-proving-ground",
+      "publishedAt": "2026-12-02T23:22:20Z"
+    },
+    {
+      "id": "8544bba4436b6e7237ac0454",
+      "title": "La. Guard recognizes returning Soldiers during post-mobilization awards ceremony",
+      "summary": "BATON ROUGE, La. – The Louisiana National Guard recognized Soldiers returning from overseas deployments and domestic activations during the 204th Theater Aviation Operations Group and Security Missions Post-Mobilization Awards Ceremony at the Crowne Plaza Hotel in Baton Rouge, Nov. 21.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580593/la-guard-recognizes-returning-soldiers-during-post-mobilization-awards-ceremony",
+      "publishedAt": "2026-12-02T23:05:49Z"
+    },
+    {
+      "id": "0b202613b4071fb016d11bef",
+      "title": "U.S. Army Corps of Engineers concludes emergency flood-fighting mission in Ocean Shores",
+      "summary": "The U.S. Army Corps of Engineers (USACE), Seattle District, concluded emergency flood-fighting work in Ocean Shores, Washington, Nov. 27, after the city requested assistance during severe coastal weather and exceptionally high tides, commonly known as king tides.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
+      "publishedAt": "2026-12-02T22:38:50Z"
+    },
+    {
+      "id": "d0212810f68acd4642d837ec",
+      "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
+      "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
+      "publishedAt": "2026-12-02T20:42:30Z"
+    },
+    {
+      "id": "557f542070894f0caf99b27b",
+      "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
+      "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
+      "publishedAt": "2026-12-02T19:24:00Z"
+    },
     {
       "id": "5cfd0115cc2f8e8d789ae2a5",
       "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
@@ -244,33 +361,7 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
       "publishedAt": "2026-11-29T21:34:04Z"
-    },
-    {
-      "id": "3b658724839256a562d4574f",
-      "title": "WHY I SERVE: LRMC Chaplain Answers the Call to Serve Soldiers and Their Families",
-      "summary": "In 2008, the evening news reports carried a steady drumbeat of tension in the middle east. The U.S. military was in the midst of a troop surge, deploying tens of thousands of service members into volatile combat zones. While many Americans watched with concern for their loved serving overseas, Chaplain Randy Croel saw an opportunity to serve.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
-      "publishedAt": "2026-11-29T20:22:58Z"
-    },
-    {
-      "id": "dfe5a7f9ec336e90f0a86479",
-      "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
-      "summary": "SURABAYA, Indonesia (Nov. 29, 2026) – Sailors from U.S. 7th Fleet and Tentara Nasional Indonesia Angkatan Laut (TNI-AL) successfully concluded Cooperation Afloat Readiness and Training (CARAT) Indonesia 2026 with a closing ceremony in Surabaya, Nov. 29.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
-      "publishedAt": "2026-11-29T10:08:15Z"
-    },
-    {
-      "id": "de47f60327c9e6d2e2e28d11",
-      "title": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and",
-      "summary": "The Pentagon is in preliminary talks with General Motors, Ford, and Magna International to mass-produce surveillance and strike drones, The Wall Street Journal reported, with potential deals covering motors, sensors, and lidar systems. Full details in the com Facebook",
-      "category": "Defense",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGVna1J1RnF1TzByQmNodXUtTFNMOXEtZzRVb1dmc2dFS0tiNTZKaktKWXl0R3ZGbFN6eHNjS3pKcnQzbWRLWVNaWnJJTHdqR2hBSXJXTVFhel9uNUV6Y3M5VnBKeUpuTVMtNG02VGRndldzZ0dqUnhDVUJWVlpPV0lDVF9abHRQZHRPck1GZjAzRVR1eW1aSkF2UDFCZGZsY2dvQ3Y4RXN5cmlnai1CdlBBRl90Q2kydzNJZThLRkFMSEt5cmNYNFlPRi04X3pWTGFGWU1UdUdCOTdQSU5WZWN5UQ?oc=5",
-      "publishedAt": "2026-11-28T16:30:00Z"
     }
-  ]
+  ],
+  "nextPage": "page-4.json"
 }
