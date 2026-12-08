@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T22:55:54Z",
+  "generatedAt": "2026-12-08T10:58:19Z",
   "articles": [
+    {
+      "id": "a0e581c524e428880af1013d",
+      "title": "U.S. and Philippine Navy bands perform in Subic Bay, Philippines for Exercise Sama Sama 2026",
+      "summary": "U.S. Navy Musician 1st Class talks about a cultural exchange performance during Exercise Sama Sama 2026.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-philippines-exercise-sama-sama-2026",
+      "publishedAt": "2026-12-08T04:45:00Z"
+    },
+    {
+      "id": "ac34a8b7bfc1e72ab55488cc",
+      "title": "USACE Little Rock District conducts emergency drought response for Paris, Arkansas",
+      "summary": "The U.S. Army Corps of Engineers Little Rock District is conducting an emergency pumping operation to help protect the municipal water supply serving approximately 10,000 residents of Paris and surrounding Logan County communities.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580915/usace-little-rock-district-conducts-emergency-drought-response-paris-arkansas",
+      "publishedAt": "2026-12-08T02:43:08Z"
+    },
+    {
+      "id": "3e8d5fda48d12bb5608d3376",
+      "title": "The Randy Oler Memorial Operation Toy Drop",
+      "summary": "FORT BRAGG, N.C. – Operation Toy Drop (officially the Randy Oler Memorial Operation Toy Drop) is an annual, readiness-building Multi-National Force Interoperability (MFI) operation organized by the U.S. Army Civil Affairs and Psychological Operations Command (Airborne) (USACAPOC(A)), a major subordinate command of the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580908/randy-oler-memorial-operation-toy-drop",
+      "publishedAt": "2026-12-08T02:14:40Z"
+    },
+    {
+      "id": "ac8f3364eb328244fcf4e210",
+      "title": "MARFORPAC Band hosts holiday concerts across Oahu",
+      "summary": "The U.S. Marine Corps Forces, Pacific Band launched its annual holiday concert series, Dec. 2, 2026, beginning a month of public performances and community outreach across Oahu, Hawaii.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580913/marforpac-band-hosts-holiday-concerts-across-oahu",
+      "publishedAt": "2026-12-08T01:50:12Z"
+    },
+    {
+      "id": "f07acb6473a4284c97fd5bb3",
+      "title": "Yokosuka corpsman earns achievement medal for off-duty emergency response",
+      "summary": "YOKOSUKA, Japan — Hospital Corpsman 3rd Class Amyla L. Stevenson received the Navy and Marine Corps Achievement Medal during an awards ceremony Nov. 20 at U.S. Naval Hospital Yokosuka (USNH Yokosuka) for responding to two off-duty medical emergencies earlier in 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580914/yokosuka-corpsman-earns-achievement-medal-off-duty-emergency-response",
+      "publishedAt": "2026-12-08T01:43:50Z"
+    },
     {
       "id": "26755cc7de32aef30491971b",
       "title": "Hash retires after 32 years, Carreño takes the reins",
@@ -145,6 +190,15 @@
       "sourceName": "Facebook",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
       "publishedAt": "2026-12-07T04:42:22Z"
+    },
+    {
+      "id": "be43768460cb8f66091ac8e5",
+      "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changi",
+      "summary": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changing the Way We Will Fight — and NewsBreak: Local News & Alerts",
+      "category": "Defense",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNZ2lxTVZxY3FDYUtLQ3Z3WVJuZ2x5UThJRm15WWctV2RULU1GUW42dDF1NzVoTldidWRvNVEyTk9PWWNkQlNRN2dhVHlNaU5mcVhZajM2cFBseVVldzVlVDZWSEI1d0h5WWs4blhvTU5xQ3RlOFBrV1N6YXhBTHNkSlZaaG85X25xSlZNaGpsWGhrUTBoNTJVRDZBX1d0SzhDLXJuWjhrZ0R3WDd6VjlvbUEzWkNUX19CT3lYbUtBdUtGZXBYTXpqdG9Lb1hDMEpvSTFrb1NaN0pfejZTU0g5NGpOZk9qUXhBLXpPamRMd3Z5S0JhdTdWclZZaC04c1BGRmp5eTJncVFKajg1Z3JFeFdqT3JLSnc2YTBjVHJqY0VaYkF2RWNZVUlXV2trRl80bThnS0FYU3EydzdtelZTR2NwTTBsQnRsRWJ1WmI1TVpuV0JsTlk3N3VVM3FqbVc0Z0NZR0JFd01PM1F1UHlSdHVQODA3QUZTSDRvczk2M3lLb3Q4ZmJYVGpxVmk4aHdXNUlZNVE3a3NjSzhrT1JkZi1NeldtaFhaV0FSVWZicTdBMmJhZVNNQ1p2MVk?oc=5",
+      "publishedAt": "2026-12-07T02:00:51Z"
     },
     {
       "id": "d5176f6c345ca6b3388e4c46",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580790/128th-arw-chief-kuspa-reflects-35-years-service-leadership-and-family-legacy",
       "publishedAt": "2026-12-05T16:41:56Z"
-    },
-    {
-      "id": "9a5e37b76b070d62fd7d6a12",
-      "title": "U.S. Army Reserve Soldier Killed in Accident in Jordan",
-      "summary": "FOREST PARK, Ga. – Capt. Farrah Sanchez, a U.S. Army Reserve Soldier deployed to Jordan, died Dec. 3, 2026, following a non-tactical vehicle accident. Capt. Sanchez, a medical service officer and social worker with the 326th Medical Detachment in Miami, Florida, was deployed in support of Operation Spartan Shield.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580788/us-army-reserve-soldier-killed-accident-jordan",
-      "publishedAt": "2026-12-05T05:33:06Z"
-    },
-    {
-      "id": "f8927a324c0e1cb2d58b0873",
-      "title": "Growing U.S.-India Maritime Partnership: U.S. Naval Ship Wally Schirra Completes Visit to Kattupalli Shipyard Near Chennai",
-      "summary": "The U.S. Navy’s Military Sealift Command Lewis and Clark-class dry cargo and ammunition ship USNS Wally Schirra (T-AKE 8) departed the Larsen & Toubro (L&T) shipyard in Kattupalli near Chennai, Tamil Nadu, Dec.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580789/growing-us-india-maritime-partnership-us-naval-ship-wally-schirra-completes-visit-kattupalli-shipyard-near-chennai",
-      "publishedAt": "2026-12-05T05:24:39Z"
-    },
-    {
-      "id": "bfeabcaffd984edfe01496de",
-      "title": "US F-16 jet goes down near Strait of Hormuz, Trump says pilot fine Washington: US President Donald Trump said that a US Air Force F-16 pilot whose jet went down near the Strait of Hormuz was “fine” and in “great shape”,",
-      "summary": "US F-16 jet goes down near Strait of Hormuz, Trump says pilot fine Washington: US President Donald Trump said that a US Air Force F-16 pilot whose jet went down near the Strait of Hormuz was “fine” and in “great shape”, but that it was not yet clear whether t OrissaPOST",
-      "category": "Air Force",
-      "sourceName": "OrissaPOST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZ051b25VSG81YmVjbE9keWduVG9yRlJJZmhDZnY1SUhuSzl4QU56V0JneWJfUFVkbjRvT2dsb2FFY1oyMXQ4VXFaeFVYamNXTEI5LXFLYkVJQTl2NmxPVURCN0Roc0xMUXJNbVIwNVVIUG9waGJ4eG82d2xOdk5JVDJDM09hYzVWUUFPbG1XYjBjMTdId3Nya3U3d2xkSnhNMU83R3pTcnJBcHQ3SThyTDQtN3VoNE9uZHVPWGlmR09rXzlqQ1F0SVBiTmg1RGNNRWRPVWpRdVBGMTFkX1MxdlM3XzRGUUFfVmlVRlZjY0ZIMUlzdVFJX2ZEREw2MjhQWFFNUE1md0I0Sk03UnRNdFBmUldQMHJpdndvV1o3X21ub2J6S1F1anJ5aWRmanVzLUNrakZqSTE3aGM5dkRRZGtrQdIBwwJBVV95cUxOZ051b25VSG81YmVjbE9keWduVG9yRlJJZmhDZnY1SUhuSzl4QU56V0JneWJfUFVkbjRvT2dsb2FFY1oyMXQ4VXFaeFVYamNXTEI5LXFLYkVJQTl2NmxPVURCN0Roc0xMUXJNbVIwNVVIUG9waGJ4eG82d2xOdk5JVDJDM09hYzVWUUFPbG1XYjBjMTdId3Nya3U3d2xkSnhNMU83R3pTcnJBcHQ3SThyTDQtN3VoNE9uZHVPWGlmR09rXzlqQ1F0SVBiTmg1RGNNRWRPVWpRdVBGMTFkX1MxdlM3XzRGUUFfVmlVRlZjY0ZIMUlzdVFJX2ZEREw2MjhQWFFNUE1md0I0Sk03UnRNdFBmUldQMHJpdndvV1o3X21ub2J6S1F1anJ5aWRmanVzLUNrakZqSTE3aGM5dkRRZGtrQQ?oc=5",
-      "publishedAt": "2026-12-05T04:52:37Z"
-    },
-    {
-      "id": "396f30e5bc0fe69fae9c3eb3",
-      "title": "West Point modernizes Thayer Hall while preserving historic exterior",
-      "summary": "The U.S. Military Academy will reconstruct and modernize Thayer Hall as part of its Academic Building Upgrade Program, while preserving historic exterior stonework. The project supports the Academy’s long-term modernization priorities and its mission to prepare future Army leaders for the demands of 21st-century military service.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580780/west-point-modernizes-thayer-hall-while-preserving-historic-exterior",
-      "publishedAt": "2026-12-04T21:12:41Z"
-    },
-    {
-      "id": "ad6f331012295360cecd0312",
-      "title": "551st Infantry Regiment Highlights Strategic Return on Investment of Jungle Operations in Panama",
-      "summary": "551st Infantry Regiment leaders discussed how the Army is building readiness by converting trusted partner relationships into tangible joint operational capability in Panama during their Army Current Operation Engagement Tour.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580765/551st-infantry-regiment-highlights-strategic-return-investment-jungle-operations-panama",
-      "publishedAt": "2026-12-04T20:15:29Z"
-    },
-    {
-      "id": "d4a18e6af9291ab609c54ba1",
-      "title": "China tested a space-based interceptor: Report",
-      "summary": "A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-      "publishedAt": "2026-12-04T20:06:30Z"
     }
   ],
   "nextPage": "pages/page-2.json"

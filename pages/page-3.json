@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T22:55:54Z",
+  "generatedAt": "2026-12-08T10:58:19Z",
   "articles": [
+    {
+      "id": "5cfd0115cc2f8e8d789ae2a5",
+      "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
+      "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)?",
+      "category": "Army",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
+      "publishedAt": "2026-12-02T14:56:23Z"
+    },
+    {
+      "id": "43e9f38afa57b51810da5769",
+      "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
+      "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
+      "publishedAt": "2026-12-02T00:58:12Z"
+    },
+    {
+      "id": "2ca11b7ed203f995ba92cb51",
+      "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
+      "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
+      "publishedAt": "2026-12-01T20:22:17Z"
+    },
+    {
+      "id": "0b4c41c2b26d06addf6e83d0",
+      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+      "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "publishedAt": "2026-12-01T20:10:07Z"
+    },
+    {
+      "id": "d1fa005782eee54ee57adf2d",
+      "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
+      "summary": "The U.S. Navy is careening towards crisis-level retention troubles, particularly among pilots and flight officers, according to Rear Adm. Christopher “Chowdah” Hill.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+      "publishedAt": "2026-12-01T18:38:13Z"
+    },
+    {
+      "id": "96c577f817f4cc283977aca4",
+      "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
+      "summary": "Fast attack submarine USS Colorado (SSN-788) departed Monday from HMAS Stirling, Western Australia, following completion of a 37-day maintenance and repair period at the Royal Australian Navy base.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
+      "publishedAt": "2026-12-01T18:02:44Z"
+    },
     {
       "id": "41df108e4deeec8fe0cedeb9",
       "title": "Production delays snag the US Army’s new 120mm tank shell",
