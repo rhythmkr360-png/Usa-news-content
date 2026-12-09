@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T23:35:39Z",
+  "generatedAt": "2026-12-09T11:31:51Z",
   "articles": [
+    {
+      "id": "5c1bb78dc44bc88b5bc8f20f",
+      "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
+      "summary": "A clean-sheet American warship design and a German export frigate have gone public with concepts for the Navy’s follow-on program to the cancelled Constellation-class frigate.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
+      "publishedAt": "2026-12-03T22:25:45Z"
+    },
+    {
+      "id": "da4784d6b8b7fda88705dc5e",
+      "title": "Davis-Monthan breaks ground on pararescue memorial",
+      "summary": "U.S. Air Force Col. Jose Cabrera, 355th Wing commander, and Air Force rescue leaders broke ground on the future site of an Air Force pararescue memorial at Heritage Park at Davis-Monthan Air Force Base, Arizona, Dec. 2, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
+      "publishedAt": "2026-12-03T22:22:04Z"
+    },
+    {
+      "id": "f1366b2402b451a9796a4394",
+      "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
+      "summary": "The annual Fort Wainwright Thanksgiving Dinner brought together 350 Soldiers, families and community members in 2026, a 75% increase from the previous year. Organized by the U.S. Army Garrison Alaska Religious Support Office, the event offered fellowship and support to those spending the holiday far from home.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580684/fort-wainwright-thanksgiving-dinner-builds-connection-arctic",
+      "publishedAt": "2026-12-03T21:43:06Z"
+    },
+    {
+      "id": "6dbd6ead67ba7fde31252696",
+      "title": "US general discusses peacekeeping force in southern Gaza",
+      "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+      "publishedAt": "2026-12-03T21:05:45Z"
+    },
+    {
+      "id": "1d22c7b0da4db70949c15042",
+      "title": "US-led military coalition is deploying to Gaza, Army general says",
+      "summary": "500 troops are expected to deploy to Rafah by February, although the U.S. has said previously that no American forces will cross into Gaza. The post US-led military coalition is deploying to Gaza, Army general says appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/us-led-force-gaza-deployment/",
+      "publishedAt": "2026-12-03T20:50:09Z"
+    },
+    {
+      "id": "15c1c2eb95dc88e8ceab6342",
+      "title": "US Army looks to transform commercial bulldozers for combat",
+      "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
+      "publishedAt": "2026-12-03T20:40:48Z"
+    },
     {
       "id": "ac92fc5964dd78f4339676ed",
       "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
@@ -307,60 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
       "publishedAt": "2026-11-30T17:22:45Z"
-    },
-    {
-      "id": "a46ce62533c5a9939f379b3b",
-      "title": "George Washington Carrier Strike Group Now in the South China Sea",
-      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-      "publishedAt": "2026-11-30T16:48:12Z"
-    },
-    {
-      "id": "60e6c725b221fd168a03ccaa",
-      "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
-      "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
-      "publishedAt": "2026-11-30T14:47:21Z"
-    },
-    {
-      "id": "4c709313af4fd9a0cefce5d9",
-      "title": "DAF advances space medicine force development, designates first specialty consultant",
-      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
-      "publishedAt": "2026-11-30T11:56:26Z"
-    },
-    {
-      "id": "b1e47831f21b623e2138da26",
-      "title": "CFAO strengthens readiness and morale ahead of holidays",
-      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
-      "publishedAt": "2026-11-30T06:20:25Z"
-    },
-    {
-      "id": "163772feb2e5152d7686a2b6",
-      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
-      "publishedAt": "2026-11-30T02:06:27Z"
-    },
-    {
-      "id": "280ca966b89cf4e0f11d887e",
-      "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
-      "summary": "A Georgia Army National Guard HH-60M MEDEVAC crew assigned to Joint Task Force–Southern Border rescued a stranded hiker near Emory Peak in Big Bend National Park on Thanksgiving Day. The crew conducted a complex hoist recovery in steep, windy terrain and transported the hiker for further medical care.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
-      "publishedAt": "2026-11-29T21:34:04Z"
     }
   ],
   "nextPage": "page-4.json"

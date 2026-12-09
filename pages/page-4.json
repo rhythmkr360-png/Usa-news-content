@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T23:35:39Z",
+  "generatedAt": "2026-12-09T11:31:51Z",
   "articles": [
+    {
+      "id": "a46ce62533c5a9939f379b3b",
+      "title": "George Washington Carrier Strike Group Now in the South China Sea",
+      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+      "publishedAt": "2026-11-30T16:48:12Z"
+    },
+    {
+      "id": "60e6c725b221fd168a03ccaa",
+      "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
+      "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
+      "publishedAt": "2026-11-30T14:47:21Z"
+    },
+    {
+      "id": "4c709313af4fd9a0cefce5d9",
+      "title": "DAF advances space medicine force development, designates first specialty consultant",
+      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
+      "publishedAt": "2026-11-30T11:56:26Z"
+    },
+    {
+      "id": "b1e47831f21b623e2138da26",
+      "title": "CFAO strengthens readiness and morale ahead of holidays",
+      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
+      "publishedAt": "2026-11-30T06:20:25Z"
+    },
+    {
+      "id": "163772feb2e5152d7686a2b6",
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
+      "publishedAt": "2026-11-30T02:06:27Z"
+    },
+    {
+      "id": "280ca966b89cf4e0f11d887e",
+      "title": "Army helicopter crew rescues stranded hiker near Emory Peak on Thanksgiving Day",
+      "summary": "A Georgia Army National Guard HH-60M MEDEVAC crew assigned to Joint Task Force–Southern Border rescued a stranded hiker near Emory Peak in Big Bend National Park on Thanksgiving Day. The crew conducted a complex hoist recovery in steep, windy terrain and transported the hiker for further medical care.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580358/army-helicopter-crew-rescues-stranded-hiker-near-emory-peak-thanksgiving-day",
+      "publishedAt": "2026-11-29T21:34:04Z"
+    },
     {
       "id": "3b658724839256a562d4574f",
       "title": "WHY I SERVE: LRMC Chaplain Answers the Call to Serve Soldiers and Their Families",
@@ -10,15 +64,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580357/why-serve-lrmc-chaplain-answers-call-serve-soldiers-and-their-families",
       "publishedAt": "2026-11-29T20:22:58Z"
-    },
-    {
-      "id": "dfe5a7f9ec336e90f0a86479",
-      "title": "U.S. 7th Fleet, Tentara Nasional Indonesia Angkatan Laut successfully conclude CARAT Indonesia 2026",
-      "summary": "SURABAYA, Indonesia (Nov. 29, 2026) – Sailors from U.S. 7th Fleet and Tentara Nasional Indonesia Angkatan Laut (TNI-AL) successfully concluded Cooperation Afloat Readiness and Training (CARAT) Indonesia 2026 with a closing ceremony in Surabaya, Nov. 29.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
-      "publishedAt": "2026-11-29T10:08:15Z"
     }
   ]
 }
