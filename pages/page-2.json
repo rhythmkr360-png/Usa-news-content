@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T03:10:46Z",
+  "generatedAt": "2026-12-10T18:21:52Z",
   "articles": [
+    {
+      "id": "f4995d529c181bd2b78a7271",
+      "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+      "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+      "publishedAt": "2026-12-08T18:55:00Z"
+    },
+    {
+      "id": "44ad167bb417fe7c62bcc31e",
+      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+      "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that U.S. carriers use, analysts say.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+      "publishedAt": "2026-12-08T17:09:06Z"
+    },
+    {
+      "id": "aa5da51d1e9bfd47ce05e8d7",
+      "title": "GAO Report on Weapon Systems Acquisition",
+      "summary": "The following is the Dec. 3, 2026, Government Accountability Office report, Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals. From the Report The Department of Defense wants to have the most advanced weapon systems—such as aircraft and satellites—in the world.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition",
+      "publishedAt": "2026-12-08T14:58:52Z"
+    },
+    {
+      "id": "a0e581c524e428880af1013d",
+      "title": "U.S. and Philippine Navy bands perform in Subic Bay, Philippines for Exercise Sama Sama 2026",
+      "summary": "U.S. Navy Musician 1st Class talks about a cultural exchange performance during Exercise Sama Sama 2026.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-philippines-exercise-sama-sama-2026",
+      "publishedAt": "2026-12-08T04:45:00Z"
+    },
+    {
+      "id": "ac34a8b7bfc1e72ab55488cc",
+      "title": "USACE Little Rock District conducts emergency drought response for Paris, Arkansas",
+      "summary": "The U.S. Army Corps of Engineers Little Rock District is conducting an emergency pumping operation to help protect the municipal water supply serving approximately 10,000 residents of Paris and surrounding Logan County communities.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580915/usace-little-rock-district-conducts-emergency-drought-response-paris-arkansas",
+      "publishedAt": "2026-12-08T02:43:08Z"
+    },
+    {
+      "id": "3e8d5fda48d12bb5608d3376",
+      "title": "The Randy Oler Memorial Operation Toy Drop",
+      "summary": "FORT BRAGG, N.C. – Operation Toy Drop (officially the Randy Oler Memorial Operation Toy Drop) is an annual, readiness-building Multi-National Force Interoperability (MFI) operation organized by the U.S. Army Civil Affairs and Psychological Operations Command (Airborne) (USACAPOC(A)), a major subordinate command of the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580908/randy-oler-memorial-operation-toy-drop",
+      "publishedAt": "2026-12-08T02:14:40Z"
+    },
+    {
+      "id": "ac8f3364eb328244fcf4e210",
+      "title": "MARFORPAC Band hosts holiday concerts across Oahu",
+      "summary": "The U.S. Marine Corps Forces, Pacific Band launched its annual holiday concert series, Dec. 2, 2026, beginning a month of public performances and community outreach across Oahu, Hawaii.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580913/marforpac-band-hosts-holiday-concerts-across-oahu",
+      "publishedAt": "2026-12-08T01:50:12Z"
+    },
+    {
+      "id": "f07acb6473a4284c97fd5bb3",
+      "title": "Yokosuka corpsman earns achievement medal for off-duty emergency response",
+      "summary": "YOKOSUKA, Japan — Hospital Corpsman 3rd Class Amyla L. Stevenson received the Navy and Marine Corps Achievement Medal during an awards ceremony Nov. 20 at U.S. Naval Hospital Yokosuka (USNH Yokosuka) for responding to two off-duty medical emergencies earlier in 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580914/yokosuka-corpsman-earns-achievement-medal-off-duty-emergency-response",
+      "publishedAt": "2026-12-08T01:43:50Z"
+    },
     {
       "id": "26755cc7de32aef30491971b",
       "title": "Hash retires after 32 years, Carreño takes the reins",
@@ -289,78 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580796/paratrooper-killed-non-combatant-accident-jordan",
       "publishedAt": "2026-12-05T19:14:07Z"
-    },
-    {
-      "id": "4215de631beb7195e89c799b",
-      "title": "Maine National Guard cyber and communications experts strengthen NATO security in Hungary",
-      "summary": "A specialized joint team from the Maine National Guard recently completed an intensive technical training mission to Pápa Air Base in Hungary, providing high-level communication expertise to international partners operating under the NATO Strategic Airlift Capability.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580793/maine-national-guard-cyber-and-communications-experts-strengthen-nato-security-hungary",
-      "publishedAt": "2026-12-05T17:58:39Z"
-    },
-    {
-      "id": "702469228a68db105fc5fcba",
-      "title": "Behind the Mobilization: Yearlong Preparation Drives Readiness for Deploying Army Sustainment Command",
-      "summary": "Long before a deploying U.S. Army unit sets foot in an overseas theater, a complex network of planners, trainers and evaluators spends nearly a year building the high-stakes training environment designed to validate its combat readiness.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580791/behind-mobilization-yearlong-preparation-drives-readiness-deploying-army-sustainment-command",
-      "publishedAt": "2026-12-05T17:03:00Z"
-    },
-    {
-      "id": "e9ad40f1296c78d098c94732",
-      "title": "128th ARW Chief Kuspa Reflects on 35 Years of Service, Leadership and Family Legacy",
-      "summary": "Chief Master Sgt. Matthew Kuspa, the 128th Air Refueling Wing Maintenance Group Equipment Maintenance Flight senior enlisted leader, reflects on a 35-year Air National Guard career defined by mentorship, technical discipline and a commitment to mission-ready aircraft.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580790/128th-arw-chief-kuspa-reflects-35-years-service-leadership-and-family-legacy",
-      "publishedAt": "2026-12-05T16:41:56Z"
-    },
-    {
-      "id": "9a5e37b76b070d62fd7d6a12",
-      "title": "U.S. Army Reserve Soldier Killed in Accident in Jordan",
-      "summary": "FOREST PARK, Ga. – Capt. Farrah Sanchez, a U.S. Army Reserve Soldier deployed to Jordan, died Dec. 3, 2026, following a non-tactical vehicle accident. Capt. Sanchez, a medical service officer and social worker with the 326th Medical Detachment in Miami, Florida, was deployed in support of Operation Spartan Shield.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580788/us-army-reserve-soldier-killed-accident-jordan",
-      "publishedAt": "2026-12-05T05:33:06Z"
-    },
-    {
-      "id": "f8927a324c0e1cb2d58b0873",
-      "title": "Growing U.S.-India Maritime Partnership: U.S. Naval Ship Wally Schirra Completes Visit to Kattupalli Shipyard Near Chennai",
-      "summary": "The U.S. Navy’s Military Sealift Command Lewis and Clark-class dry cargo and ammunition ship USNS Wally Schirra (T-AKE 8) departed the Larsen & Toubro (L&T) shipyard in Kattupalli near Chennai, Tamil Nadu, Dec.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580789/growing-us-india-maritime-partnership-us-naval-ship-wally-schirra-completes-visit-kattupalli-shipyard-near-chennai",
-      "publishedAt": "2026-12-05T05:24:39Z"
-    },
-    {
-      "id": "bfeabcaffd984edfe01496de",
-      "title": "US F-16 jet goes down near Strait of Hormuz, Trump says pilot fine Washington: US President Donald Trump said that a US Air Force F-16 pilot whose jet went down near the Strait of Hormuz was “fine” and in “great shape”,",
-      "summary": "US F-16 jet goes down near Strait of Hormuz, Trump says pilot fine Washington: US President Donald Trump said that a US Air Force F-16 pilot whose jet went down near the Strait of Hormuz was “fine” and in “great shape”, but that it was not yet clear whether t OrissaPOST",
-      "category": "Air Force",
-      "sourceName": "OrissaPOST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZ051b25VSG81YmVjbE9keWduVG9yRlJJZmhDZnY1SUhuSzl4QU56V0JneWJfUFVkbjRvT2dsb2FFY1oyMXQ4VXFaeFVYamNXTEI5LXFLYkVJQTl2NmxPVURCN0Roc0xMUXJNbVIwNVVIUG9waGJ4eG82d2xOdk5JVDJDM09hYzVWUUFPbG1XYjBjMTdId3Nya3U3d2xkSnhNMU83R3pTcnJBcHQ3SThyTDQtN3VoNE9uZHVPWGlmR09rXzlqQ1F0SVBiTmg1RGNNRWRPVWpRdVBGMTFkX1MxdlM3XzRGUUFfVmlVRlZjY0ZIMUlzdVFJX2ZEREw2MjhQWFFNUE1md0I0Sk03UnRNdFBmUldQMHJpdndvV1o3X21ub2J6S1F1anJ5aWRmanVzLUNrakZqSTE3aGM5dkRRZGtrQdIBwwJBVV95cUxOZ051b25VSG81YmVjbE9keWduVG9yRlJJZmhDZnY1SUhuSzl4QU56V0JneWJfUFVkbjRvT2dsb2FFY1oyMXQ4VXFaeFVYamNXTEI5LXFLYkVJQTl2NmxPVURCN0Roc0xMUXJNbVIwNVVIUG9waGJ4eG82d2xOdk5JVDJDM09hYzVWUUFPbG1XYjBjMTdId3Nya3U3d2xkSnhNMU83R3pTcnJBcHQ3SThyTDQtN3VoNE9uZHVPWGlmR09rXzlqQ1F0SVBiTmg1RGNNRWRPVWpRdVBGMTFkX1MxdlM3XzRGUUFfVmlVRlZjY0ZIMUlzdVFJX2ZEREw2MjhQWFFNUE1md0I0Sk03UnRNdFBmUldQMHJpdndvV1o3X21ub2J6S1F1anJ5aWRmanVzLUNrakZqSTE3aGM5dkRRZGtrQQ?oc=5",
-      "publishedAt": "2026-12-05T04:52:37Z"
-    },
-    {
-      "id": "396f30e5bc0fe69fae9c3eb3",
-      "title": "West Point modernizes Thayer Hall while preserving historic exterior",
-      "summary": "The U.S. Military Academy will reconstruct and modernize Thayer Hall as part of its Academic Building Upgrade Program, while preserving historic exterior stonework. The project supports the Academy’s long-term modernization priorities and its mission to prepare future Army leaders for the demands of 21st-century military service.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580780/west-point-modernizes-thayer-hall-while-preserving-historic-exterior",
-      "publishedAt": "2026-12-04T21:12:41Z"
-    },
-    {
-      "id": "ad6f331012295360cecd0312",
-      "title": "551st Infantry Regiment Highlights Strategic Return on Investment of Jungle Operations in Panama",
-      "summary": "551st Infantry Regiment leaders discussed how the Army is building readiness by converting trusted partner relationships into tangible joint operational capability in Panama during their Army Current Operation Engagement Tour.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580765/551st-infantry-regiment-highlights-strategic-return-investment-jungle-operations-panama",
-      "publishedAt": "2026-12-04T20:15:29Z"
     }
   ],
   "nextPage": "page-3.json"

@@ -1,5 +1,68 @@
 [
   {
+    "id": "a505fcb4fdc97b1e9d7efe65",
+    "title": "Markland Locks and Dam auxiliary chamber returns to service following maintenance work",
+    "summary": "The U.S. Army Corps of Engineers Louisville District has completed maintenance work at Markland Locks and Dam, and the auxiliary chamber returned to service Dec. 10.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581183/markland-locks-and-dam-auxiliary-chamber-returns-service-following-maintenance-work",
+    "publishedAt": "2026-12-10T18:03:57Z"
+  },
+  {
+    "id": "768d108ce48128e190af6239",
+    "title": "CASCOM G1 hosts HR University",
+    "summary": "The Adjutant General Corps’ 42A Human Resources Specialists from across the U.S. Army Combined Arms Support Command sharpened their technical skills and built unit cohesion during a quarterly Human Resources University training event Nov. 19.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581186/cascom-g1-hosts-hr-university",
+    "publishedAt": "2026-12-10T17:55:36Z"
+  },
+  {
+    "id": "8bbce72d2104e743e4a9e5c9",
+    "title": "New Black Hawks extend Rainier Dustoff’s rescue reach across Washington",
+    "summary": "The Washington Army National Guard received three HH-60M Black Hawk helicopters to replace its older UH-60L medical evacuation aircraft.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581180/new-black-hawks-extend-rainier-dustoffs-rescue-reach-across-washington",
+    "publishedAt": "2026-12-10T17:41:40Z"
+  },
+  {
+    "id": "8b9ed32d48ecd8d92ad8b92e",
+    "title": "Michigan Army National Guard, USTRANSCOM J2 Formalize Intelligence Partnership",
+    "summary": "The Michigan Army National Guard and U.S. Transportation Command’s Directorate of Intelligence (J2) formalized a new partnership Oct. 26, 2026, under the Federated Intelligence Program.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581176/michigan-army-national-guard-ustranscom-j2-formalize-intelligence-partnership",
+    "publishedAt": "2026-12-10T17:09:24Z"
+  },
+  {
+    "id": "f5bb257468bc0082131f75c5",
+    "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
+    "summary": "Chief of Naval Operations Adm. Daryl Caudle announced Thursday that the Navy would stand up a new numbered fleet. U.S. 9th Fleet, announced in a video released Thursday, will take over the mission of Task Force 114, which includes the tactical control of the Atlantic Ohio-class ballistic missile submarines.",
+    "category": "Navy",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
+    "publishedAt": "2026-12-10T17:00:40Z"
+  },
+  {
+    "id": "522ae324be53f4ac07868b2c",
+    "title": "US, German Navy strengthen readiness through joint aviation life support systems training",
+    "summary": "The Naval Aircrew Systems program office (PMA-202), in coordination with the Maritime Patrol and Reconnaissance Aircraft program office (PMA-290), recently completed a three-day aviation life support systems training event for German Navy personnel stationed at Nordholz Naval Airbase, in Lower Saxony, Germany. Led by the joint U.S.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581165/us-german-navy-strengthen-readiness-through-joint-aviation-life-support-systems-training",
+    "publishedAt": "2026-12-10T15:36:00Z"
+  },
+  {
+    "id": "01e0706b4fa74e0737215ec4",
+    "title": "Report to Congress on U.S. Nuclear Weapons Tests",
+    "summary": "The following is the Dec. 8, 2026, Congressional Research Service report, U.S. Nuclear Weapons Tests. From the Report The United States has observed a voluntary moratorium on nuclear explosive testing since 1992. At the same time, it has maintained the ability to resume such tests at the Nevada National Security Site (NNSS).",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2",
+    "publishedAt": "2026-12-10T14:13:57Z"
+  },
+  {
     "id": "281c093fd9983dcaedc4d6b5",
     "title": "Military leaders share leadership lessons with students at St. Benedict’s Preparatory School during Army–Navy week",
     "summary": "NEWARK, N.J. — Military officers representing the U.S. Army, U.S. Marine Corps and U.S. Navy participated in a leadership panel at St. Benedict’s Preparatory School in Newark, New Jersey, Dec. 8, sharing their military experiences, leadership perspectives and life lessons with approximately 500 students.",
@@ -178,6 +241,15 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/581009/mission-delta-3-tops-record-field-40-teams-win-guardian-arena-iv",
     "publishedAt": "2026-12-09T03:40:51Z"
+  },
+  {
+    "id": "81e9d76b07157ab803ec7769",
+    "title": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of",
+    "summary": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of U.S. troops during the war with Iran. Read more: https://nyti.ms/4lBzT2P Facebook",
+    "category": "Navy",
+    "sourceName": "Facebook",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVE2LTNTWWx5V3RZSGZuUGNvdkFudk50a3laNDlHdWhWLXAzSkNPVXV4ZTRBeEFLQldMcGR0Y05hUHJCNy1halJqVlZheTRhSHlkYzBCa3BXenR6NG5CVUtZRmczamdLb3VUNUFHZzJyU1ZhUGlfRGJMdDAtczRHaUFNMUdKOFJtWUZsTVg1anRGRW1acWV0UERhQk1faUhMREtmbU14Y1g5RXZ1eXJicU13SzZwU1ZXak5tUlFEN1N5N1lnX09CamI5TG5XTGhlQTdRNQ?oc=5",
+    "publishedAt": "2026-12-09T02:02:04Z"
   },
   {
     "id": "8d1d3f7595d34c7729f98758",
@@ -1204,59 +1276,5 @@
     "sourceName": "Task & Purpose",
     "sourceUrl": "https://taskandpurpose.com/history/black-soldiers-netherlands-memorial-margraten/",
     "publishedAt": "2026-11-30T19:55:09Z"
-  },
-  {
-    "id": "0626f940fd043b416a5530d1",
-    "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
-    "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
-    "publishedAt": "2026-11-30T17:46:34Z"
-  },
-  {
-    "id": "7273a831212766ef0087d700",
-    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-    "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-    "category": "Navy",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
-    "publishedAt": "2026-11-30T17:22:45Z"
-  },
-  {
-    "id": "a46ce62533c5a9939f379b3b",
-    "title": "George Washington Carrier Strike Group Now in the South China Sea",
-    "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
-    "category": "Navy",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-    "publishedAt": "2026-11-30T16:48:12Z"
-  },
-  {
-    "id": "60e6c725b221fd168a03ccaa",
-    "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
-    "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
-    "category": "Army",
-    "sourceName": "Breaking Defense",
-    "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
-    "publishedAt": "2026-11-30T14:47:21Z"
-  },
-  {
-    "id": "4c709313af4fd9a0cefce5d9",
-    "title": "DAF advances space medicine force development, designates first specialty consultant",
-    "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
-    "publishedAt": "2026-11-30T11:56:26Z"
-  },
-  {
-    "id": "b1e47831f21b623e2138da26",
-    "title": "CFAO strengthens readiness and morale ahead of holidays",
-    "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
-    "publishedAt": "2026-11-30T06:20:25Z"
   }
 ]

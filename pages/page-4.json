@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T03:10:46Z",
+  "generatedAt": "2026-12-10T18:21:52Z",
   "articles": [
+    {
+      "id": "0b202613b4071fb016d11bef",
+      "title": "U.S. Army Corps of Engineers concludes emergency flood-fighting mission in Ocean Shores",
+      "summary": "The U.S. Army Corps of Engineers (USACE), Seattle District, concluded emergency flood-fighting work in Ocean Shores, Washington, Nov. 27, after the city requested assistance during severe coastal weather and exceptionally high tides, commonly known as king tides.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
+      "publishedAt": "2026-12-02T22:38:50Z"
+    },
+    {
+      "id": "d0212810f68acd4642d837ec",
+      "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
+      "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
+      "publishedAt": "2026-12-02T20:42:30Z"
+    },
+    {
+      "id": "557f542070894f0caf99b27b",
+      "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
+      "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
+      "publishedAt": "2026-12-02T19:24:00Z"
+    },
+    {
+      "id": "5cfd0115cc2f8e8d789ae2a5",
+      "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
+      "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)?",
+      "category": "Army",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
+      "publishedAt": "2026-12-02T14:56:23Z"
+    },
+    {
+      "id": "43e9f38afa57b51810da5769",
+      "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
+      "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
+      "publishedAt": "2026-12-02T00:58:12Z"
+    },
+    {
+      "id": "2ca11b7ed203f995ba92cb51",
+      "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
+      "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
+      "publishedAt": "2026-12-01T20:22:17Z"
+    },
+    {
+      "id": "0b4c41c2b26d06addf6e83d0",
+      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+      "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "publishedAt": "2026-12-01T20:10:07Z"
+    },
+    {
+      "id": "d1fa005782eee54ee57adf2d",
+      "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
+      "summary": "The U.S. Navy is careening towards crisis-level retention troubles, particularly among pilots and flight officers, according to Rear Adm. Christopher “Chowdah” Hill.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+      "publishedAt": "2026-12-01T18:38:13Z"
+    },
     {
       "id": "96c577f817f4cc283977aca4",
       "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
@@ -127,60 +199,6 @@
       "sourceName": "Task & Purpose",
       "sourceUrl": "https://taskandpurpose.com/history/black-soldiers-netherlands-memorial-margraten/",
       "publishedAt": "2026-11-30T19:55:09Z"
-    },
-    {
-      "id": "0626f940fd043b416a5530d1",
-      "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
-      "summary": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
-      "publishedAt": "2026-11-30T17:46:34Z"
-    },
-    {
-      "id": "7273a831212766ef0087d700",
-      "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
-      "publishedAt": "2026-11-30T17:22:45Z"
-    },
-    {
-      "id": "a46ce62533c5a9939f379b3b",
-      "title": "George Washington Carrier Strike Group Now in the South China Sea",
-      "summary": "The George Washington Carrier Strike Group is in the South China Sea following operations in the Middle East, USNI News has learned. USS George Washington (CVN-73) and destroyer escorts USS John Finn (DDG-113), USS Milius (DDG-69) and USS Higgins (DDG-76) were in the South China Sea as of Monday, a Navy official confirmed.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-      "publishedAt": "2026-11-30T16:48:12Z"
-    },
-    {
-      "id": "60e6c725b221fd168a03ccaa",
-      "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
-      "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
-      "publishedAt": "2026-11-30T14:47:21Z"
-    },
-    {
-      "id": "4c709313af4fd9a0cefce5d9",
-      "title": "DAF advances space medicine force development, designates first specialty consultant",
-      "summary": "The Office of the Assistant Surgeon General, U.S. Space Force Medicine is expanding space medicine force development through education opportunities and establishing the first space medicine consultant position to oversee mission support to the Space Force.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580347/daf-advances-space-medicine-force-development-designates-first-specialty-consultant",
-      "publishedAt": "2026-11-30T11:56:26Z"
-    },
-    {
-      "id": "b1e47831f21b623e2138da26",
-      "title": "CFAO strengthens readiness and morale ahead of holidays",
-      "summary": "U.S. Navy story by Mass Communication Specialist 2nd Class John A. Miller",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580365/cfao-strengthens-readiness-and-morale-ahead-holidays",
-      "publishedAt": "2026-11-30T06:20:25Z"
     }
   ]
 }
