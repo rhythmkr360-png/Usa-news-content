@@ -1,7 +1,151 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:31:51Z",
+  "generatedAt": "2026-12-10T03:10:46Z",
   "articles": [
+    {
+      "id": "26755cc7de32aef30491971b",
+      "title": "Hash retires after 32 years, Carreño takes the reins",
+      "summary": "Rear Adm. Keith Hash relinquished command of Naval Air Warfare Center Weapons Division and retired after more than 32 years of active U.S. Navy service in a ceremony Dec. 3 in China Lake, California.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580907/hash-retires-after-32-years-carreno-takes-reins",
+      "publishedAt": "2026-12-07T22:29:23Z"
+    },
+    {
+      "id": "f1ae076784df417c6474a6ce",
+      "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
+      "summary": "When a planned three-ship B-1B Lancer combat lineup abruptly shifted to a four-ship on short notice, the seamless Total Force Integration (TFI) between the 345th Bomb Squadron (AFRC) and active-duty partners proved critical.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
+      "publishedAt": "2026-12-07T21:56:57Z"
+    },
+    {
+      "id": "695fae2c1c8372b502d99192",
+      "title": "Puerto Rico National Guard service members train to respond to hazardous materials incidents",
+      "summary": "Airmen and Soldiers assigned to the 22nd Chemical Biological Radiological Nuclear Enhanced Response Force Package, Puerto Rico National Guard, trained to recognize and respond to hazardous materials incidents during a 36-hour course at Cayey, Puerto Rico, Nov. 13 - 16, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580902/puerto-rico-national-guard-service-members-train-respond-hazardous-materials-incidents",
+      "publishedAt": "2026-12-07T21:22:38Z"
+    },
+    {
+      "id": "16312f76b12635740cea60b9",
+      "title": "Illinois Army National Guard's 6th Battalion, 54th SFAB Built Partner Capability Throughout the World",
+      "summary": "Story and photos by Sgt. Maria Tapia, 139th Mobile Public Affairs Detachment The Illinois Army National Guard's 6th Battalion, 54th Security Force Assistances Brigade cased its colors at the Rock Island Arsenal Museum on Dec.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580887/illinois-army-national-guards-6th-battalion-54th-sfab-built-partner-capability-throughout-world",
+      "publishedAt": "2026-12-07T20:59:45Z"
+    },
+    {
+      "id": "7e32fe50fc47ae07516f9ec2",
+      "title": "Navajo Code Talker Museum Groundbreaking Ceremony",
+      "summary": "FARMINGTON, N.M. — U.S. Marines joined Navajo Nation leaders, New Mexico state officials, veterans and code talker descendants on Dec.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580886/navajo-code-talker-museum-groundbreaking-ceremony",
+      "publishedAt": "2026-12-07T20:07:49Z"
+    },
+    {
+      "id": "4c559cd208bea69b01d789c8",
+      "title": "U.S. Army Yuma Proving Ground commander keynotes Pearl Harbor remembrance ceremony",
+      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry keynoted an annual Pearl Harbor remembrance ceremony held at Yuma’s American Legion Post 19 on December 7, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580883/us-army-yuma-proving-ground-commander-keynotes-pearl-harbor-remembrance-ceremony",
+      "publishedAt": "2026-12-07T19:23:55Z"
+    },
+    {
+      "id": "d578011a30d8fabd3d9f48f8",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 7, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
+      "publishedAt": "2026-12-07T18:20:03Z"
+    },
+    {
+      "id": "721b817dbfe5c742bba4fbd7",
+      "title": "Beyond humanoids: China’s military robotics ambitions",
+      "summary": "A review of Chinese military procurement requests reveals where Beijing is placing its robotics bets, and where the Pentagon should take notice.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+      "publishedAt": "2026-12-07T17:29:32Z"
+    },
+    {
+      "id": "f25a68ba08d1d61ab4f259bf",
+      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+      "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/07/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "publishedAt": "2026-12-07T15:50:23Z"
+    },
+    {
+      "id": "46c4ca8bd5777946b212465f",
+      "title": "How the Marines wound up with the oldest continuously serving weapon in the US arsenal",
+      "summary": "How a stripped-down Army sword became a symbol of Marine Corps leadership and the oldest weapon in continuous use in the U.S. military. The post How the Marines wound up with the oldest continuously serving weapon in the US arsenal appeared first on Task & Purpose .",
+      "category": "Marine Corps",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/culture/marine-nco-sword-history/",
+      "publishedAt": "2026-12-07T15:44:57Z"
+    },
+    {
+      "id": "2b6046275b74d2b8448de1ee",
+      "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+      "summary": "With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data while retaining control of their operations.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+      "publishedAt": "2026-12-07T13:06:22Z"
+    },
+    {
+      "id": "6efe838ebc57c48233bfa45a",
+      "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
+      "summary": "Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
+      "publishedAt": "2026-12-07T12:35:52Z"
+    },
+    {
+      "id": "3c50647a410393a3da63a1f3",
+      "title": "German, American children unite in holiday tradition",
+      "summary": "ANSBACH, Germany — U.S. Army Garrison Ansbach kicked off the holiday season Dec. 4 bringing a sleigh-full of holiday cheer to Katterbach Kaserne during its annual tree lighting ceremony. For the third consecutive year, the garrison welcomed children from the Kinderbildungszentrum (KiBiZ) from the neighboring community of Sachsen bei Ansbach.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580849/german-american-children-unite-holiday-tradition",
+      "publishedAt": "2026-12-07T08:20:55Z"
+    },
+    {
+      "id": "6f86ef6153a161580532b904",
+      "title": "USFK, ROK officials strengthen civil-military cooperation at 2026 SOFA meeting",
+      "summary": "CAMP HUMPHREYS, Republic of Korea — The 2026 ROK-U.S. Status of Forces Agreement Civil-Military Relations Subcommittee Meeting was held Tuesday, Dec. 1, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580845/usfk-rok-officials-strengthen-civil-military-cooperation-2026-sofa-meeting",
+      "publishedAt": "2026-12-07T06:38:33Z"
+    },
+    {
+      "id": "f364f75c919c348354ec1cdc",
+      "title": "51st MXS Avoids Two $60K Kit Purchases With In-House Solution",
+      "summary": "OSAN AIR BASE, Republic of Korea — U.S. Air Force Tech. Sgt. Travis Ryan, 51st Maintenance Squadron aircraft metals technology journeyman, used local innovation to manufacture two sets of specialized tools for the 51st Munitions Squadron, saving the Air Force an estimated $70,000 to $80,000.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580844/51st-mxs-avoids-two-60k-kit-purchases-with-house-solution",
+      "publishedAt": "2026-12-07T05:37:11Z"
+    },
+    {
+      "id": "4fe510760629b5bac7c4b66d",
+      "title": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who",
+      "summary": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in hi Facebook",
+      "category": "Defense",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
+      "publishedAt": "2026-12-07T04:42:22Z"
+    },
     {
       "id": "be43768460cb8f66091ac8e5",
       "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changi",
@@ -217,150 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580765/551st-infantry-regiment-highlights-strategic-return-investment-jungle-operations-panama",
       "publishedAt": "2026-12-04T20:15:29Z"
-    },
-    {
-      "id": "d4a18e6af9291ab609c54ba1",
-      "title": "China tested a space-based interceptor: Report",
-      "summary": "A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-      "publishedAt": "2026-12-04T20:06:30Z"
-    },
-    {
-      "id": "3fd62791987790cbd8d4fd2c",
-      "title": "185th ARW's 2026 Airmen of the Year",
-      "summary": "The Iowa Air National Guard’s 185th Air Refueling Wing announced the selection of the 2026 Airmen of the Year.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580759/185th-arws-2026-airmen-year",
-      "publishedAt": "2026-12-04T19:32:38Z"
-    },
-    {
-      "id": "8d40b6c16b6026e5bc6924a8",
-      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
-      "summary": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
-      "publishedAt": "2026-12-04T19:10:10Z"
-    },
-    {
-      "id": "3f9aef52807a315d5ed88b6f",
-      "title": "U.S., Japan, and Australia Advance Maritime Information Warfare Cooperation",
-      "summary": "Representatives from Royal Australian Navy (RAN), Japan Maritime Self-Defense Force (JMSDF) and the U.S. Navy assembled at U.S. Pacific Fleet headquarters for the fourth convening of the Trilateral Maritime Information Warfare Working Group.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580755/us-japan-and-australia-advance-maritime-information-warfare-cooperation",
-      "publishedAt": "2026-12-04T18:52:44Z"
-    },
-    {
-      "id": "3026739bad0bf8dd4fbb10d2",
-      "title": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumes responsibility for Camp Smith Training Site",
-      "summary": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumed responsibility as the senior enlisted leader of Camp Smith Training Site during an Oct. 24 ceremony in Cortlandt Manor.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580752/new-york-army-national-guard-command-sgt-maj-alfonso-villacres-valley-stream-resident-assumes-responsibility-camp-smith-training",
-      "publishedAt": "2026-12-04T18:28:46Z"
-    },
-    {
-      "id": "4a4ee61987ea8faee0dd1c0d",
-      "title": "Rising waters: Brookville Lake",
-      "summary": "Following significant rainfall across southeastern Indiana in August 2026, the U.S. Army Corps of Engineers Louisville District managed floodwater at Brookville Lake to reduce downstream flood risk and protect lives and property.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580751/rising-waters-brookville-lake",
-      "publishedAt": "2026-12-04T18:20:50Z"
-    },
-    {
-      "id": "f9cff927022bb7646a8b3286",
-      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
-      "publishedAt": "2026-12-04T17:57:44Z"
-    },
-    {
-      "id": "b753d3bf9068712f93334712",
-      "title": "VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim",
-      "summary": "A previous version of this story has been updated to correct that Vice Adm. Michael Wosje will handle some of the VCNO duties in the interim. Vice Chief of Naval Operations Adm. James Kilby retired on Friday, vacating the sea service’s second-highest officer position.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
-      "publishedAt": "2026-12-04T17:07:59Z"
-    },
-    {
-      "id": "7bfd196a9729bbd63cdc2fc7",
-      "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
-      "summary": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts.",
-      "category": "Space Force",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
-      "publishedAt": "2026-12-04T16:42:29Z"
-    },
-    {
-      "id": "92289e26c75535884180b3aa",
-      "title": "Army medical maintenance leaders focus on quality, customer support during management review",
-      "summary": "FORT DETRICK, Md. – Leaders from across the U.S. Army Medical Logistics Command’s medical maintenance enterprise gathered at command headquarters Nov. 17-19 to align quality management standards and sharpen operational readiness for the joint force.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580720/army-medical-maintenance-leaders-focus-quality-customer-support-during-management-review",
-      "publishedAt": "2026-12-04T14:39:48Z"
-    },
-    {
-      "id": "18428e7c71c3e5813e3d5663",
-      "title": "U.S. Army air defenders highlight interoperability by design at LANDEURO 2026",
-      "summary": "WIESBADEN, Germany – As aerial threats continue to evolve in scale and complexity, the 10th Army Air and Missile Defense Command is strengthening interoperability with Allies and partners through three interconnected dimensions: human, procedural and technical. This was the focus of the command’s Warrior’s Corner at LANDEURO, Dec. 4.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580719/us-army-air-defenders-highlight-interoperability-design-landeuro-2026",
-      "publishedAt": "2026-12-04T14:32:37Z"
-    },
-    {
-      "id": "2a7928a6eabeea5615043c14",
-      "title": "Disciplined, lethal, relentless: LANDEURO panel underscores NCO role in building ready and resilient teams",
-      "summary": "Senior enlisted leaders from U.S. Army Europe and Africa, NATO Allied Land Command, U.S. Army V Corps, and U.S. Army 7th Army Training Command convened during LANDEURO 2026 to discuss the role that noncommissioned officers play on the modern battlefield.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580716/disciplined-lethal-relentless-landeuro-panel-underscores-nco-role-building-ready-and-resilient-teams",
-      "publishedAt": "2026-12-04T14:04:22Z"
-    },
-    {
-      "id": "98e998991601af0ed1b4ef9a",
-      "title": "I Keep the Warfighter in the Fight: Hospital Corpsman Third Class Johania Gomez",
-      "summary": "A Sailor serving aboard Navy Medicine Readiness and Training Command Cherry Point joined the U.S. Navy to expand her opportunities beyond her hometown and to achieve a goal of helping others by serving in healthcare.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580710/keep-warfighter-fight-hospital-corpsman-third-class-johania-gomez",
-      "publishedAt": "2026-12-04T12:20:39Z"
-    },
-    {
-      "id": "11c31b6c5348bc11487532a7",
-      "title": "75th U.S. Army Reserve Innovation Command supports U.S. CENTCOM’s JTF Talon Synapse Super Intelligence initiative with regional partners",
-      "summary": "The 75th U.S. Army Reserve Innovation Command provided critical super intelligence and machine learning expertise to accelerate the mission of the newly established Joint Task Force Talon Synapse at U.S. Central Command, Oct. 18-31, 2026, enhancing decision-making speed and operational capabilities for partners in the region.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580706/75th-us-army-reserve-innovation-command-supports-us-centcoms-jtf-talon-synapse-super-intelligence-initiative-with-regional-partners",
-      "publishedAt": "2026-12-04T08:08:04Z"
-    },
-    {
-      "id": "e1100b929a1abcf19a39a505",
-      "title": "Pride of the Pack: Senior Airman Don Flowers",
-      "summary": "U.S. Air Force Senior Airman Don Flowers, an 8th Civil Engineer Squadron water and fuels systems maintenance journeyman and Houston native, was recognized as the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 30 - Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580701/pride-pack-senior-airman-don-flowers",
-      "publishedAt": "2026-12-04T03:50:39Z"
-    },
-    {
-      "id": "ec54d5b6db4f042d8fe7f91d",
-      "title": "A legacy of vigilance at Clear Space Force Station",
-      "summary": "CLEAR SPACE FORCE STATION, Alaska – Airmen and Guardians gathered at Clear Space Force Station, Alaska, Sept. 30, 2026, for a mission transfer ceremony recognizing a significant chapter in the installation’s history and honoring the Alaska Air National Guard Airmen who supported the nation’s missile warning mission for decades.",
-      "category": "Space Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580700/legacy-vigilance-clear-space-force-station",
-      "publishedAt": "2026-12-04T02:48:04Z"
     }
   ],
   "nextPage": "page-3.json"
