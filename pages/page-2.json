@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T18:21:52Z",
+  "generatedAt": "2026-12-11T10:55:35Z",
   "articles": [
+    {
+      "id": "a32d52897d8ad24fb2f08658",
+      "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
+      "summary": "The U.S. Space Force named Mission Delta 3’s Team B the Guardian Arena IV champion Dec. 8 at the Space Force Association’s Spacepower Conference in Orlando. Capt. Maxwell Kleinhenz, 1st Lt. Cristian Montelongo and 1st Lt. William Yates finished first in a record field of 40 teams.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581009/mission-delta-3-tops-record-field-40-teams-win-guardian-arena-iv",
+      "publishedAt": "2026-12-09T03:40:51Z"
+    },
+    {
+      "id": "81e9d76b07157ab803ec7769",
+      "title": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of",
+      "summary": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of U.S. troops during the war with Iran. Read more: https://nyti.ms/4lBzT2P Facebook",
+      "category": "Navy",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVE2LTNTWWx5V3RZSGZuUGNvdkFudk50a3laNDlHdWhWLXAzSkNPVXV4ZTRBeEFLQldMcGR0Y05hUHJCNy1halJqVlZheTRhSHlkYzBCa3BXenR6NG5CVUtZRmczamdLb3VUNUFHZzJyU1ZhUGlfRGJMdDAtczRHaUFNMUdKOFJtWUZsTVg1anRGRW1acWV0UERhQk1faUhMREtmbU14Y1g5RXZ1eXJicU13SzZwU1ZXak5tUlFEN1N5N1lnX09CamI5TG5XTGhlQTdRNQ?oc=5",
+      "publishedAt": "2026-12-09T02:02:04Z"
+    },
+    {
+      "id": "8d1d3f7595d34c7729f98758",
+      "title": "CA Air Guard’s 195th Wing exercise lifts the veil on virtual and distributed command and control",
+      "summary": "The scenario is dire: After the nation of Veyran invaded Rook Island, trapping thousands of civilians, the nation of Asteria launched a high-stakes rescue mission amidst collapsing infrastructure.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581004/ca-air-guards-195th-wing-exercise-lifts-veil-virtual-and-distributed-command-and-control",
+      "publishedAt": "2026-12-09T01:34:42Z"
+    },
+    {
+      "id": "e57c1dcde7778404221e34ab",
+      "title": "U.S., Japanese EOD Teams Strengthen Mine Countermeasure Integration During 3JA",
+      "summary": "U.S. Marines, Sailors and members of the Japan Maritime Self-Defense Force conducted bilateral explosive ordnance disposal training during 3JA EODEX from Nov. 13 to 26, 2026 strengthening their ability to integrate during underwater mine countermeasure operations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581000/us-japanese-eod-teams-strengthen-mine-countermeasure-integration-during-3ja",
+      "publishedAt": "2026-12-08T23:54:15Z"
+    },
+    {
+      "id": "4be07394ee272acc1e682a6d",
+      "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
+      "summary": "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+      "publishedAt": "2026-12-08T22:29:40Z"
+    },
+    {
+      "id": "a196c272db4b68c71add9d53",
+      "title": "Fort McCoy’s $55.76 million Officers Quarters Project reaches 90 percent completion in December",
+      "summary": "Construction of two new Collective Training Officers Quarters buildings at Fort McCoy has surpassed 90 percent completion, with work continuing on interior finishes, mechanical systems, and final construction activities, according to a Dec. 4 update from the U.S. Army Corps of Engineers.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580995/fort-mccoys-5576-million-officers-quarters-project-reaches-90-percent-completion-december",
+      "publishedAt": "2026-12-08T22:09:58Z"
+    },
+    {
+      "id": "966c5c8d4f3bc61cd4c91bdd",
+      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+      "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "publishedAt": "2026-12-08T21:50:00Z"
+    },
+    {
+      "id": "253158014ceac8a282d6f887",
+      "title": "Airmen, employees awarded for 2026 honors",
+      "summary": "Leaders, Airmen, civilian employees and family members and community supporters of the 127th Wing, Michigan Air National Guard, gathered Dec. 6, 2026, to recognize the organization’s top performers for 2026.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580994/airmen-employees-awarded-2026-honors",
+      "publishedAt": "2026-12-08T21:30:53Z"
+    },
+    {
+      "id": "5f6d1ce68145e1d575a54df5",
+      "title": "Community Volunteers Inspire Montana’s Next Generation of STEAM Leaders Through STARBASE Advanced",
+      "summary": "HELENA, Mont. – Across Helena and Great Falls, 45 community volunteers are helping middle school students explore new possibilities through science, technology, engineering, art and design, and mathematics (STEAM) as part of Montana’s STARBASE Advanced program.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580985/community-volunteers-inspire-montanas-next-generation-steam-leaders-through-starbase-advanced",
+      "publishedAt": "2026-12-08T20:49:54Z"
+    },
+    {
+      "id": "da446b9adcd3a2bba8e62e64",
+      "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
+      "summary": "An ongoing transformation for Pentagon acquisitions still “risks perpetuating traditional, program-centric weapon systems acquisition under a new label,” according to a report from the Government Accountability Office.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+      "publishedAt": "2026-12-08T20:33:00Z"
+    },
+    {
+      "id": "3dced6a19787ea09001982d9",
+      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
+      "summary": "Aircraft carrier USS George Washington (CVN-73) is now operating in the Pacific Ocean off Japan as the carrier makes its way home to Yokosuka following a Middle East deployment.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
+      "publishedAt": "2026-12-08T19:54:27Z"
+    },
+    {
+      "id": "c30509d621b780c5bd24bdf8",
+      "title": "Utah Guard Welcomes Leaders from US Northern Command and NORAD",
+      "summary": "On Nov. 9, 2026, USNORTHCOM and NORAD leaders visited Roland Wright Air Base to meet with Utah National Guard leadership and discuss the Guard’s capabilities, priorities, and support for homeland defense.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580974/utah-guard-welcomes-leaders-us-northern-command-and-norad",
+      "publishedAt": "2026-12-08T19:39:16Z"
+    },
+    {
+      "id": "4bcc8f9b4ce2beb408bb4889",
+      "title": "New York preparing up to 300 more National Guard members to patrol NYC subways",
+      "summary": "500 National Guard members are already deployed to New York City subways. 300 more will be trained if they are needed, the governor said. The post New York preparing up to 300 more National Guard members to patrol NYC subways appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/new-york-national-guard-subway-2026/",
+      "publishedAt": "2026-12-08T19:32:48Z"
+    },
+    {
+      "id": "d913cbd835a7a99ed761dd0b",
+      "title": "U.S. Service Academies, Office of Naval Research To Host Inaugural Drone Competition in New York City",
+      "summary": "The U.S. Naval Academy, U.S. Military Academy, U.S. Air Force Academy, U.S. Coast Guard Academy and U.S Merchant Marine Academy announced today the inaugural Service Academy Drone Competition will take place on Dec. 11 in New York City ahead of the Army-Navy Game on Dec. 12.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580973/us-service-academies-office-naval-research-host-inaugural-drone-competition-new-york-city",
+      "publishedAt": "2026-12-08T19:14:34Z"
+    },
     {
       "id": "f4995d529c181bd2b78a7271",
       "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
@@ -235,132 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
       "publishedAt": "2026-12-06T19:50:21Z"
-    },
-    {
-      "id": "697e70c49815f8fd089d6197",
-      "title": "157th Air Refueling Wing recognizes outstanding performers at annual awards ceremony",
-      "summary": "The 157th Air Refueling Wing recognized its outstanding Airmen and civilian personnel during its annual awards ceremony at Pease Air National Guard Base, New Hampshire, Dec. 6, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580823/157th-air-refueling-wing-recognizes-outstanding-performers-annual-awards-ceremony",
-      "publishedAt": "2026-12-06T19:25:20Z"
-    },
-    {
-      "id": "d15a05177460cfb334210b5e",
-      "title": "Iowa Air National Guard activates 270th Contingency Response Squadron",
-      "summary": "The Iowa Air National Guard activated the 270th Contingency Response Squadron June 27, 2026, at the 185th Air Refueling Wing in Sioux City, Iowa. The squadron gives the wing the ability to rapidly open and operate airfields in support of military operations, humanitarian assistance and disaster relief.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580822/iowa-air-national-guard-activates-270th-contingency-response-squadron",
-      "publishedAt": "2026-12-06T18:50:05Z"
-    },
-    {
-      "id": "edda94ecebea0760901e5358",
-      "title": "From Idaho to the Netherlands: Building partnerships, strengthening readiness",
-      "summary": "Building on more than a decade of international cooperation, Airmen assigned to the Idaho Air National Guard’s 124th Air Support Operations Squadron traveled to Marnewaard, Netherlands, Nov 30-Dec 4 to observe exercise Purple Windmill, a Dutch national joint terminal attack controllers exercise emphasizing realistic training scenarios, air-ground…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580817/idaho-netherlands-building-partnerships-strengthening-readiness",
-      "publishedAt": "2026-12-06T18:39:38Z"
-    },
-    {
-      "id": "8dacc3dac67bf4a31b754cc2",
-      "title": "212th Engineering Installation Squadron Airmen complete Team Chief Academy",
-      "summary": "Members of the 212th Engineering Installation Squadron, Massachusetts Air National Guard, completed the nine-day Lightning Force Academy’s Team Chief Academy course at Otis Air National Guard Base, Massachusetts, Nov. 9-19, 2026.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580813/212th-engineering-installation-squadron-airmen-complete-team-chief-academy",
-      "publishedAt": "2026-12-06T18:05:52Z"
-    },
-    {
-      "id": "826f21473d92343ec43027cd",
-      "title": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2",
-      "summary": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2026. It was the first time since World War II that an execution in the US had been carried out by a firing squad.",
-      "category": "Army",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPREo5MXl5ZEdEMkVpQ2FyX3o1aUdldzhldDgxZWh6RnBoSElWY2hRMm14MnctSDdKOEVfTmFMSG14M1pzQ0NoenFFTjVDZXpLZlJLV1BwSURLTVNRcEFxNzdKalhVRW5HcUJ3empjazNMMDA3WlZaQndtYVNjRERtN01tYk83c2MwUFRyMEswaEExR3pWRjBlbl9SWEZSZ3F1eDE1YVZFbXEtN3R2VnFzUDM2cW9hMDc3QXYteTZ4QXdoemtsSlBzN1lvNzQ2b01YZnlUb1RhN0NaT1B0RUk1Zmt3?oc=5",
-      "publishedAt": "2026-12-06T16:30:14Z"
-    },
-    {
-      "id": "1c55c8fa60b7f2e27fe84f28",
-      "title": "171st Airmen Help Forge New Tradition on Ice",
-      "summary": "Four Airmen from the 171st Air Refueling Wing helped the Pennsylvania Air National Guard capture the inaugural PNGAS Cup with an 8-0 shutout over the Pennsylvania Army National Guard during the Frozen Clash hockey game Nov. 14 at Klick Lewis Arena.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580808/171st-airmen-help-forge-new-tradition-ice",
-      "publishedAt": "2026-12-06T13:17:56Z"
-    },
-    {
-      "id": "bc409d8b0688762db1124aec",
-      "title": "WHY I SERVE: From Retail to Medical Readiness: Air Force NCO Supports LRMC Patients Behind the Scenes",
-      "summary": "Before becoming a U.S. Air Force technical sergeant and leading a team responsible for medical records at Landstuhl Regional Medical Center, Christopher Quental spent his days helping customers navigate the lumber and hardware aisles of The Home Depot.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580807/why-serve-retail-medical-readiness-air-force-nco-supports-lrmc-patients-behind-scenes",
-      "publishedAt": "2026-12-06T07:01:59Z"
-    },
-    {
-      "id": "809a48a362faa0d08b819ded",
-      "title": "Nidal Hasan executed by firing squad at Fort Hood",
-      "summary": "Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/",
-      "publishedAt": "2026-12-06T04:39:32Z"
-    },
-    {
-      "id": "b32630df75e9889e760d03c1",
-      "title": "U.S., Philippine service members strengthen partnerships through community engagement during Exercise Sama Sama 26",
-      "summary": "U.S. and Philippine forces strengthened partnerships during a community engagement at St. Francis Learning Center Foundation Inc., as part of Exercise Sama Sama 2026 in Subic Bay, Philippines, Dec. 3, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580802/us-philippine-service-members-strengthen-partnerships-through-community-engagement-during-exercise-sama-sama-26",
-      "publishedAt": "2026-12-06T03:28:58Z"
-    },
-    {
-      "id": "c07e08cdfb97033b497f2245",
-      "title": "Delivering Christmas: Sailors bring a piece of home overseas",
-      "summary": "American Sailors and South Korean teammates work together to deliver holiday mail, strengthen morale and sustain fleet readiness........",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580803/delivering-christmas-sailors-bring-piece-home-overseas",
-      "publishedAt": "2026-12-06T02:07:48Z"
-    },
-    {
-      "id": "59c319e40ddbc7b7c811557a",
-      "title": "Carrying More Than Toys: D.C. National Guard and Partners March to Bring Holiday Hope to Hospitalized Children",
-      "summary": "On a crisp Saturday morning in the nation's capital, service members, law enforcement officers and community volunteers strapped on rucksacks loaded with holiday gifts. Before stepping off on the annual Toy Ruck on Dec.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580800/carrying-more-than-toys-dc-national-guard-and-partners-march-bring-holiday-hope-hospitalized-children",
-      "publishedAt": "2026-12-05T21:50:49Z"
-    },
-    {
-      "id": "0473ed5d6fa0c47cf2219a54",
-      "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
-      "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
-      "publishedAt": "2026-12-05T21:18:11Z"
-    },
-    {
-      "id": "c733339810cb86bb628391a1",
-      "title": "NY Air Guard Commander Honors Nation's 8th President on HIs Birthday",
-      "summary": "KINDERHOOK, New York—New York Air National Guard Major General Gary Charlton II paid tribute to Martin Van Buren--the eighth president of the United States— on his 244th birthday in his hometown of Kinderhook, New York on Dec. 5, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580795/ny-air-guard-commander-honors-nations-8th-president-his-birthday",
-      "publishedAt": "2026-12-05T19:16:12Z"
-    },
-    {
-      "id": "46c7f3aa3ed64ccf0f741b4f",
-      "title": "Paratrooper Killed in Non-combatant Accident in Jordan",
-      "summary": "Capt. Aqeel Mooring, a U.S. Army Paratrooper, died on Dec. 3, 2026, following a non-tactical vehicle accident while deployed to Jordan.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580796/paratrooper-killed-non-combatant-accident-jordan",
-      "publishedAt": "2026-12-05T19:14:07Z"
     }
   ],
   "nextPage": "page-3.json"

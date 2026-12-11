@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T18:21:52Z",
+  "generatedAt": "2026-12-11T10:55:35Z",
   "articles": [
+    {
+      "id": "153a21620ede571652144253",
+      "title": "U.S., German Health Officials Strengthen Cooperation on Infectious Disease Response",
+      "summary": "U.S. military personnel and German public health officials met Dec. 9, 2026, at the Frankfurt Public Health Office to discuss cooperation and emergency response procedures for high-consequence infectious diseases and other public health threats.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581250/us-german-health-officials-strengthen-cooperation-infectious-disease-response",
+      "publishedAt": "2026-12-11T10:15:09Z"
+    },
+    {
+      "id": "19d7a7d29f631ba5bc991aba",
+      "title": "Project Valkyrie: The walking blood bank",
+      "summary": "U.S. Airmen assigned to the 35th Medical Group participated in the first Joint Trauma System Valkyrie Prehospital Course at Misawa Air Base, Japan, Dec. 10-11.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581251/project-valkyrie-walking-blood-bank",
+      "publishedAt": "2026-12-11T07:14:30Z"
+    },
+    {
+      "id": "28f7880ba7e62e7700281349",
+      "title": "USS Milius returns to Yokosuka concluding 305-Day operational deployment supporting Operation Epic Fury",
+      "summary": "Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 11, 2026, following a 10-month patrol in support of multiple Carrier Strike Groups (CSG), including CSG 3 and CSG 5, to the U.S. 5th Fleet and U.S. 7th Fleet areas of operation.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581249/uss-milius-returns-yokosuka-concluding-305-day-operational-deployment-supporting-operation-epic-fury",
+      "publishedAt": "2026-12-11T06:23:27Z"
+    },
+    {
+      "id": "d9e1eb59d9316482e4f5aa42",
+      "title": "U.S. Forces Korea Commander Returns Home to Help Induct Three Trailblazers into North Carolina Military Hall of Firsts",
+      "summary": "Gen. Xavier T. Brunson, commander of United Nations Command, ROK-U.S. Combined Forces Command and U.S. Forces Korea, returned to his home state Dec. 10, 2026, to help induct three military trailblazers into the North Carolina Military Hall of Firsts during a ceremony at the State Archives of North Carolina.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581247/us-forces-korea-commander-returns-home-help-induct-three-trailblazers-into-north-carolina-military-hall-firsts",
+      "publishedAt": "2026-12-11T05:32:49Z"
+    },
+    {
+      "id": "691d26952717deea4e13a217",
+      "title": "OSI, Korean National Police strengthen investigative partnership at Osan",
+      "summary": "U.S. Air Force Office of Special Investigations personnel and Korean National Police investigators took part in a forensic subject matter expert exchange at Osan Air Base, Republic of Korea, Dec. 9, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581246/osi-korean-national-police-strengthen-investigative-partnership-osan",
+      "publishedAt": "2026-12-11T05:27:31Z"
+    },
+    {
+      "id": "0de5209844f9bbf660ab75b1",
+      "title": "Reconnaissance in The Age of Drone Warfare",
+      "summary": "A six day joint reconnaissance and surveillance exercise between New Jersey Army National Guard Soldiers and Marine Corps reservists explores the evolving role of reconnaissance and precision fires in the age of drone warfare.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581243/reconnaissance-age-drone-warfare",
+      "publishedAt": "2026-12-11T03:15:47Z"
+    },
+    {
+      "id": "bee28019038f8792109eff43",
+      "title": "USACE Far East District Concrete Batch Plant: Commitment to Quality and Speed",
+      "summary": "In January. 2026, the concrete batch plant at Camp Humphreys, South Korea became operational. The plant was certified by the U.S. Army Corps of Engineers – Far East District (USACE FED) following a three-day inspection conducted February 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581237/usace-far-east-district-concrete-batch-plant-commitment-quality-and-speed",
+      "publishedAt": "2026-12-11T01:00:13Z"
+    },
+    {
+      "id": "27e93a69f8b90ec68a3e589f",
+      "title": "Blount Island connects Florida’s Atlantic Coast to U.S.-Indonesia defense partnership",
+      "summary": "U.S. and Indonesian Marines marked the planned transfer of assault amphibious vehicles to Indonesia during a Dec. 10 ceremony at Marine Corps Support Facility Blount Island on Florida’s Atlantic Coast.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581236/blount-island-connects-floridas-atlantic-coast-us-indonesia-defense-partnership",
+      "publishedAt": "2026-12-11T00:27:39Z"
+    },
+    {
+      "id": "886d99f5334fdb11bc8d4da6",
+      "title": "TEMPORARY FLIGHT RESTRICTION AIRSPACE ANNOUNCED OVER WEST PALM BEACH, FLORIDA",
+      "summary": "Fighter jets from the North American Aerospace Defense Command (NORAD) will enforce the Federal Aviation Administration-established VIP Temporary Flight Restriction (TFR) area over the holiday weekend, Dec. 12, 2026 - Jan. 3, 2027, over West Palm Beach, Florida.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581233/temporary-flight-restriction-airspace-announced-over-west-palm-beach-florida",
+      "publishedAt": "2026-12-10T23:39:57Z"
+    },
+    {
+      "id": "02de3e70eb49e47c1e1bb6f4",
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+      "summary": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of communication with the nuclear fleet.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "publishedAt": "2026-12-10T19:41:56Z"
+    },
+    {
+      "id": "44fe88a0440e1f038cbe08ba",
+      "title": "Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney",
+      "summary": "The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/",
+      "publishedAt": "2026-12-10T19:24:41Z"
+    },
+    {
+      "id": "ca180a264ad01a5be00d77cf",
+      "title": "Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
+      "summary": "Senators pressed the U.S. deputy in the Middle East over why an official investigation into a deadly Kuwait attack “contradicts” soldiers who were there. The post Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/kuwait-attack-report-contradict-soldier-testimony/",
+      "publishedAt": "2026-12-10T18:46:30Z"
+    },
+    {
+      "id": "40b370bd1effb5a01f7352f9",
+      "title": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
+      "summary": "Mark Esper, Christine Fox and Kenneth Braithwaite write in this new op-ed that there are key ways the US needs to improve its shipbuilding plans.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
+      "publishedAt": "2026-12-10T18:24:25Z"
+    },
+    {
+      "id": "dfed25afd71b99ad08f09b53",
+      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+      "summary": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "publishedAt": "2026-12-10T18:24:15Z"
+    },
     {
       "id": "a505fcb4fdc97b1e9d7efe65",
       "title": "Markland Locks and Dam auxiliary chamber returns to service following maintenance work",
@@ -235,132 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581008/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
       "publishedAt": "2026-12-09T04:08:22Z"
-    },
-    {
-      "id": "a32d52897d8ad24fb2f08658",
-      "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
-      "summary": "The U.S. Space Force named Mission Delta 3’s Team B the Guardian Arena IV champion Dec. 8 at the Space Force Association’s Spacepower Conference in Orlando. Capt. Maxwell Kleinhenz, 1st Lt. Cristian Montelongo and 1st Lt. William Yates finished first in a record field of 40 teams.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581009/mission-delta-3-tops-record-field-40-teams-win-guardian-arena-iv",
-      "publishedAt": "2026-12-09T03:40:51Z"
-    },
-    {
-      "id": "81e9d76b07157ab803ec7769",
-      "title": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of",
-      "summary": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of U.S. troops during the war with Iran. Read more: https://nyti.ms/4lBzT2P Facebook",
-      "category": "Navy",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVE2LTNTWWx5V3RZSGZuUGNvdkFudk50a3laNDlHdWhWLXAzSkNPVXV4ZTRBeEFLQldMcGR0Y05hUHJCNy1halJqVlZheTRhSHlkYzBCa3BXenR6NG5CVUtZRmczamdLb3VUNUFHZzJyU1ZhUGlfRGJMdDAtczRHaUFNMUdKOFJtWUZsTVg1anRGRW1acWV0UERhQk1faUhMREtmbU14Y1g5RXZ1eXJicU13SzZwU1ZXak5tUlFEN1N5N1lnX09CamI5TG5XTGhlQTdRNQ?oc=5",
-      "publishedAt": "2026-12-09T02:02:04Z"
-    },
-    {
-      "id": "8d1d3f7595d34c7729f98758",
-      "title": "CA Air Guard’s 195th Wing exercise lifts the veil on virtual and distributed command and control",
-      "summary": "The scenario is dire: After the nation of Veyran invaded Rook Island, trapping thousands of civilians, the nation of Asteria launched a high-stakes rescue mission amidst collapsing infrastructure.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581004/ca-air-guards-195th-wing-exercise-lifts-veil-virtual-and-distributed-command-and-control",
-      "publishedAt": "2026-12-09T01:34:42Z"
-    },
-    {
-      "id": "e57c1dcde7778404221e34ab",
-      "title": "U.S., Japanese EOD Teams Strengthen Mine Countermeasure Integration During 3JA",
-      "summary": "U.S. Marines, Sailors and members of the Japan Maritime Self-Defense Force conducted bilateral explosive ordnance disposal training during 3JA EODEX from Nov. 13 to 26, 2026 strengthening their ability to integrate during underwater mine countermeasure operations.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581000/us-japanese-eod-teams-strengthen-mine-countermeasure-integration-during-3ja",
-      "publishedAt": "2026-12-08T23:54:15Z"
-    },
-    {
-      "id": "4be07394ee272acc1e682a6d",
-      "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
-      "summary": "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-      "publishedAt": "2026-12-08T22:29:40Z"
-    },
-    {
-      "id": "a196c272db4b68c71add9d53",
-      "title": "Fort McCoy’s $55.76 million Officers Quarters Project reaches 90 percent completion in December",
-      "summary": "Construction of two new Collective Training Officers Quarters buildings at Fort McCoy has surpassed 90 percent completion, with work continuing on interior finishes, mechanical systems, and final construction activities, according to a Dec. 4 update from the U.S. Army Corps of Engineers.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580995/fort-mccoys-5576-million-officers-quarters-project-reaches-90-percent-completion-december",
-      "publishedAt": "2026-12-08T22:09:58Z"
-    },
-    {
-      "id": "966c5c8d4f3bc61cd4c91bdd",
-      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-      "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
-      "publishedAt": "2026-12-08T21:50:00Z"
-    },
-    {
-      "id": "253158014ceac8a282d6f887",
-      "title": "Airmen, employees awarded for 2026 honors",
-      "summary": "Leaders, Airmen, civilian employees and family members and community supporters of the 127th Wing, Michigan Air National Guard, gathered Dec. 6, 2026, to recognize the organization’s top performers for 2026.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580994/airmen-employees-awarded-2026-honors",
-      "publishedAt": "2026-12-08T21:30:53Z"
-    },
-    {
-      "id": "5f6d1ce68145e1d575a54df5",
-      "title": "Community Volunteers Inspire Montana’s Next Generation of STEAM Leaders Through STARBASE Advanced",
-      "summary": "HELENA, Mont. – Across Helena and Great Falls, 45 community volunteers are helping middle school students explore new possibilities through science, technology, engineering, art and design, and mathematics (STEAM) as part of Montana’s STARBASE Advanced program.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580985/community-volunteers-inspire-montanas-next-generation-steam-leaders-through-starbase-advanced",
-      "publishedAt": "2026-12-08T20:49:54Z"
-    },
-    {
-      "id": "da446b9adcd3a2bba8e62e64",
-      "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
-      "summary": "An ongoing transformation for Pentagon acquisitions still “risks perpetuating traditional, program-centric weapon systems acquisition under a new label,” according to a report from the Government Accountability Office.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
-      "publishedAt": "2026-12-08T20:33:00Z"
-    },
-    {
-      "id": "3dced6a19787ea09001982d9",
-      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
-      "summary": "Aircraft carrier USS George Washington (CVN-73) is now operating in the Pacific Ocean off Japan as the carrier makes its way home to Yokosuka following a Middle East deployment.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
-      "publishedAt": "2026-12-08T19:54:27Z"
-    },
-    {
-      "id": "c30509d621b780c5bd24bdf8",
-      "title": "Utah Guard Welcomes Leaders from US Northern Command and NORAD",
-      "summary": "On Nov. 9, 2026, USNORTHCOM and NORAD leaders visited Roland Wright Air Base to meet with Utah National Guard leadership and discuss the Guard’s capabilities, priorities, and support for homeland defense.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580974/utah-guard-welcomes-leaders-us-northern-command-and-norad",
-      "publishedAt": "2026-12-08T19:39:16Z"
-    },
-    {
-      "id": "4bcc8f9b4ce2beb408bb4889",
-      "title": "New York preparing up to 300 more National Guard members to patrol NYC subways",
-      "summary": "500 National Guard members are already deployed to New York City subways. 300 more will be trained if they are needed, the governor said. The post New York preparing up to 300 more National Guard members to patrol NYC subways appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/new-york-national-guard-subway-2026/",
-      "publishedAt": "2026-12-08T19:32:48Z"
-    },
-    {
-      "id": "d913cbd835a7a99ed761dd0b",
-      "title": "U.S. Service Academies, Office of Naval Research To Host Inaugural Drone Competition in New York City",
-      "summary": "The U.S. Naval Academy, U.S. Military Academy, U.S. Air Force Academy, U.S. Coast Guard Academy and U.S Merchant Marine Academy announced today the inaugural Service Academy Drone Competition will take place on Dec. 11 in New York City ahead of the Army-Navy Game on Dec. 12.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580973/us-service-academies-office-naval-research-host-inaugural-drone-competition-new-york-city",
-      "publishedAt": "2026-12-08T19:14:34Z"
     }
   ],
   "nextPage": "pages/page-2.json"

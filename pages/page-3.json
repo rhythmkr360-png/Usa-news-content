@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T18:21:52Z",
+  "generatedAt": "2026-12-11T10:55:35Z",
   "articles": [
+    {
+      "id": "697e70c49815f8fd089d6197",
+      "title": "157th Air Refueling Wing recognizes outstanding performers at annual awards ceremony",
+      "summary": "The 157th Air Refueling Wing recognized its outstanding Airmen and civilian personnel during its annual awards ceremony at Pease Air National Guard Base, New Hampshire, Dec. 6, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580823/157th-air-refueling-wing-recognizes-outstanding-performers-annual-awards-ceremony",
+      "publishedAt": "2026-12-06T19:25:20Z"
+    },
+    {
+      "id": "d15a05177460cfb334210b5e",
+      "title": "Iowa Air National Guard activates 270th Contingency Response Squadron",
+      "summary": "The Iowa Air National Guard activated the 270th Contingency Response Squadron June 27, 2026, at the 185th Air Refueling Wing in Sioux City, Iowa. The squadron gives the wing the ability to rapidly open and operate airfields in support of military operations, humanitarian assistance and disaster relief.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580822/iowa-air-national-guard-activates-270th-contingency-response-squadron",
+      "publishedAt": "2026-12-06T18:50:05Z"
+    },
+    {
+      "id": "edda94ecebea0760901e5358",
+      "title": "From Idaho to the Netherlands: Building partnerships, strengthening readiness",
+      "summary": "Building on more than a decade of international cooperation, Airmen assigned to the Idaho Air National Guard’s 124th Air Support Operations Squadron traveled to Marnewaard, Netherlands, Nov 30-Dec 4 to observe exercise Purple Windmill, a Dutch national joint terminal attack controllers exercise emphasizing realistic training scenarios, air-ground…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580817/idaho-netherlands-building-partnerships-strengthening-readiness",
+      "publishedAt": "2026-12-06T18:39:38Z"
+    },
+    {
+      "id": "8dacc3dac67bf4a31b754cc2",
+      "title": "212th Engineering Installation Squadron Airmen complete Team Chief Academy",
+      "summary": "Members of the 212th Engineering Installation Squadron, Massachusetts Air National Guard, completed the nine-day Lightning Force Academy’s Team Chief Academy course at Otis Air National Guard Base, Massachusetts, Nov. 9-19, 2026.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580813/212th-engineering-installation-squadron-airmen-complete-team-chief-academy",
+      "publishedAt": "2026-12-06T18:05:52Z"
+    },
+    {
+      "id": "826f21473d92343ec43027cd",
+      "title": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2",
+      "summary": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2026. It was the first time since World War II that an execution in the US had been carried out by a firing squad.",
+      "category": "Army",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPREo5MXl5ZEdEMkVpQ2FyX3o1aUdldzhldDgxZWh6RnBoSElWY2hRMm14MnctSDdKOEVfTmFMSG14M1pzQ0NoenFFTjVDZXpLZlJLV1BwSURLTVNRcEFxNzdKalhVRW5HcUJ3empjazNMMDA3WlZaQndtYVNjRERtN01tYk83c2MwUFRyMEswaEExR3pWRjBlbl9SWEZSZ3F1eDE1YVZFbXEtN3R2VnFzUDM2cW9hMDc3QXYteTZ4QXdoemtsSlBzN1lvNzQ2b01YZnlUb1RhN0NaT1B0RUk1Zmt3?oc=5",
+      "publishedAt": "2026-12-06T16:30:14Z"
+    },
+    {
+      "id": "1c55c8fa60b7f2e27fe84f28",
+      "title": "171st Airmen Help Forge New Tradition on Ice",
+      "summary": "Four Airmen from the 171st Air Refueling Wing helped the Pennsylvania Air National Guard capture the inaugural PNGAS Cup with an 8-0 shutout over the Pennsylvania Army National Guard during the Frozen Clash hockey game Nov. 14 at Klick Lewis Arena.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580808/171st-airmen-help-forge-new-tradition-ice",
+      "publishedAt": "2026-12-06T13:17:56Z"
+    },
+    {
+      "id": "bc409d8b0688762db1124aec",
+      "title": "WHY I SERVE: From Retail to Medical Readiness: Air Force NCO Supports LRMC Patients Behind the Scenes",
+      "summary": "Before becoming a U.S. Air Force technical sergeant and leading a team responsible for medical records at Landstuhl Regional Medical Center, Christopher Quental spent his days helping customers navigate the lumber and hardware aisles of The Home Depot.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580807/why-serve-retail-medical-readiness-air-force-nco-supports-lrmc-patients-behind-scenes",
+      "publishedAt": "2026-12-06T07:01:59Z"
+    },
+    {
+      "id": "809a48a362faa0d08b819ded",
+      "title": "Nidal Hasan executed by firing squad at Fort Hood",
+      "summary": "Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/",
+      "publishedAt": "2026-12-06T04:39:32Z"
+    },
+    {
+      "id": "b32630df75e9889e760d03c1",
+      "title": "U.S., Philippine service members strengthen partnerships through community engagement during Exercise Sama Sama 26",
+      "summary": "U.S. and Philippine forces strengthened partnerships during a community engagement at St. Francis Learning Center Foundation Inc., as part of Exercise Sama Sama 2026 in Subic Bay, Philippines, Dec. 3, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580802/us-philippine-service-members-strengthen-partnerships-through-community-engagement-during-exercise-sama-sama-26",
+      "publishedAt": "2026-12-06T03:28:58Z"
+    },
+    {
+      "id": "c07e08cdfb97033b497f2245",
+      "title": "Delivering Christmas: Sailors bring a piece of home overseas",
+      "summary": "American Sailors and South Korean teammates work together to deliver holiday mail, strengthen morale and sustain fleet readiness........",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580803/delivering-christmas-sailors-bring-piece-home-overseas",
+      "publishedAt": "2026-12-06T02:07:48Z"
+    },
+    {
+      "id": "59c319e40ddbc7b7c811557a",
+      "title": "Carrying More Than Toys: D.C. National Guard and Partners March to Bring Holiday Hope to Hospitalized Children",
+      "summary": "On a crisp Saturday morning in the nation's capital, service members, law enforcement officers and community volunteers strapped on rucksacks loaded with holiday gifts. Before stepping off on the annual Toy Ruck on Dec.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580800/carrying-more-than-toys-dc-national-guard-and-partners-march-bring-holiday-hope-hospitalized-children",
+      "publishedAt": "2026-12-05T21:50:49Z"
+    },
+    {
+      "id": "0473ed5d6fa0c47cf2219a54",
+      "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+      "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "publishedAt": "2026-12-05T21:18:11Z"
+    },
+    {
+      "id": "c733339810cb86bb628391a1",
+      "title": "NY Air Guard Commander Honors Nation's 8th President on HIs Birthday",
+      "summary": "KINDERHOOK, New York—New York Air National Guard Major General Gary Charlton II paid tribute to Martin Van Buren--the eighth president of the United States— on his 244th birthday in his hometown of Kinderhook, New York on Dec. 5, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580795/ny-air-guard-commander-honors-nations-8th-president-his-birthday",
+      "publishedAt": "2026-12-05T19:16:12Z"
+    },
+    {
+      "id": "46c7f3aa3ed64ccf0f741b4f",
+      "title": "Paratrooper Killed in Non-combatant Accident in Jordan",
+      "summary": "Capt. Aqeel Mooring, a U.S. Army Paratrooper, died on Dec. 3, 2026, following a non-tactical vehicle accident while deployed to Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580796/paratrooper-killed-non-combatant-accident-jordan",
+      "publishedAt": "2026-12-05T19:14:07Z"
+    },
     {
       "id": "4215de631beb7195e89c799b",
       "title": "Maine National Guard cyber and communications experts strengthen NATO security in Hungary",
@@ -235,132 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
       "publishedAt": "2026-12-03T22:22:04Z"
-    },
-    {
-      "id": "f1366b2402b451a9796a4394",
-      "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
-      "summary": "The annual Fort Wainwright Thanksgiving Dinner brought together 350 Soldiers, families and community members in 2026, a 75% increase from the previous year. Organized by the U.S. Army Garrison Alaska Religious Support Office, the event offered fellowship and support to those spending the holiday far from home.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580684/fort-wainwright-thanksgiving-dinner-builds-connection-arctic",
-      "publishedAt": "2026-12-03T21:43:06Z"
-    },
-    {
-      "id": "6dbd6ead67ba7fde31252696",
-      "title": "US general discusses peacekeeping force in southern Gaza",
-      "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
-      "publishedAt": "2026-12-03T21:05:45Z"
-    },
-    {
-      "id": "1d22c7b0da4db70949c15042",
-      "title": "US-led military coalition is deploying to Gaza, Army general says",
-      "summary": "500 troops are expected to deploy to Rafah by February, although the U.S. has said previously that no American forces will cross into Gaza. The post US-led military coalition is deploying to Gaza, Army general says appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/us-led-force-gaza-deployment/",
-      "publishedAt": "2026-12-03T20:50:09Z"
-    },
-    {
-      "id": "15c1c2eb95dc88e8ceab6342",
-      "title": "US Army looks to transform commercial bulldozers for combat",
-      "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
-      "publishedAt": "2026-12-03T20:40:48Z"
-    },
-    {
-      "id": "ac92fc5964dd78f4339676ed",
-      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
-      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
-      "publishedAt": "2026-12-03T20:28:11Z"
-    },
-    {
-      "id": "c7f5dfa9fa4a760e2ece1cc1",
-      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
-      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
-      "publishedAt": "2026-12-03T17:51:13Z"
-    },
-    {
-      "id": "d7a840e87780f533d85eb0b1",
-      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-      "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-      "publishedAt": "2026-12-03T17:26:22Z"
-    },
-    {
-      "id": "2f76f9d1f5b5c6c89fa210b7",
-      "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
-      "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts say.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
-      "publishedAt": "2026-12-03T16:36:58Z"
-    },
-    {
-      "id": "f6d1628a34f50f7eb9b1b293",
-      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
-      "summary": "“And we’re not the Russians who, quite frankly, are losing 30,000 soldiers every single month” in Ukraine, said U.S. Army Brig. Gen. Steven Carpenter.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
-      "publishedAt": "2026-12-03T16:10:12Z"
-    },
-    {
-      "id": "6e2cd3af7cd809c5e1f5f846",
-      "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
-      "summary": "“We’re using some very advanced tools now to speed our targeting,” said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
-      "publishedAt": "2026-12-03T15:55:01Z"
-    },
-    {
-      "id": "a6dbb6a7470798ffa6a2cc89",
-      "title": "US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs",
-      "summary": "The current \"hottest\" MOSs include precision fires, unmanned systems and air defense artillery systems specialists, along with cyber and electronic jobs and other technology specialties.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
-      "publishedAt": "2026-12-03T15:01:31Z"
-    },
-    {
-      "id": "e93827856dbf86a2773b59aa",
-      "title": "US Army to test robots for hauling supplies in the Arctic",
-      "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-      "publishedAt": "2026-12-03T00:07:45Z"
-    },
-    {
-      "id": "fe98ea2a2fdddacd735bacc4",
-      "title": "San Luis High School students explore Army, law enforcement careers at U.S. Army Yuma Proving Ground",
-      "summary": "Nearly 40 students from San Luis High School’s law and public safety program visited U.S. Army Yuma Proving Ground (YPG) on December 2, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580595/san-luis-high-school-students-explore-army-law-enforcement-careers-us-army-yuma-proving-ground",
-      "publishedAt": "2026-12-02T23:22:20Z"
-    },
-    {
-      "id": "8544bba4436b6e7237ac0454",
-      "title": "La. Guard recognizes returning Soldiers during post-mobilization awards ceremony",
-      "summary": "BATON ROUGE, La. – The Louisiana National Guard recognized Soldiers returning from overseas deployments and domestic activations during the 204th Theater Aviation Operations Group and Security Missions Post-Mobilization Awards Ceremony at the Crowne Plaza Hotel in Baton Rouge, Nov. 21.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580593/la-guard-recognizes-returning-soldiers-during-post-mobilization-awards-ceremony",
-      "publishedAt": "2026-12-02T23:05:49Z"
     }
   ],
   "nextPage": "page-4.json"
