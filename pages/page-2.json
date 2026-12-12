@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T10:55:35Z",
+  "generatedAt": "2026-12-12T05:54:27Z",
   "articles": [
+    {
+      "id": "0c5f8a5587aab190c4215b29",
+      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
+      "summary": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
+      "publishedAt": "2026-12-09T14:35:14Z"
+    },
+    {
+      "id": "43a0195fdbe14b8952323985",
+      "title": "The Pentagon needs $45B in new missile money, comptroller says",
+      "summary": "Comptroller Jules Hurst recently laid out what he thinks the Pentagon needs when it comes to munitions funding.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagon-needs-45b-in-new-missile-money-comptroller-says/",
+      "publishedAt": "2026-12-09T14:34:19Z"
+    },
+    {
+      "id": "81c580133a37b33fcf593019",
+      "title": "US-Israel integration measures dropped from defense bill, sources say",
+      "summary": "Provisions to more tightly integrate the U.S. and Israeli militaries and increase intelligence sharing between the two countries have been dropped from the annual defense policy bill.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
+      "publishedAt": "2026-12-09T13:33:30Z"
+    },
+    {
+      "id": "4021eeffb93b993aa5472a33",
+      "title": "More than 2,460 troops were relocated from barracks with health and safety risks",
+      "summary": "The relocations were done to comply with new Pentagon instructions to move service members out of barracks where immediate repairs were not possible. The post More than 2,460 troops were relocated from barracks with health and safety risks appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/troops-relocated-barracks-services/",
+      "publishedAt": "2026-12-09T13:00:00Z"
+    },
+    {
+      "id": "539cf97d78ea33879407eba1",
+      "title": "Delivering Christmas: U.S. Navy Connects Deployed Sailors To Home Through Special Assignment Airlift Mission",
+      "summary": "U.S. Sailors and Japanese civilian teammates work to deliver holiday mail to deployed service members and sustain fleet readiness. SAAM Mission...is............",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581024/delivering-christmas-us-navy-connects-deployed-sailors-home-through-special-assignment-airlift-mission",
+      "publishedAt": "2026-12-09T10:10:56Z"
+    },
+    {
+      "id": "eee086767319a99a604b5c16",
+      "title": "CNFK, ROK Fleet, and Busan Leaders Strengthen Maritime Readiness and Defense Cooperation",
+      "summary": "U.S. Navy Rear Adm. Sharif Calfee, commander, U.S. Naval Forces Korea, joined Republic of Korea (ROK) Navy Vice Adm. Kwak Kwang-seop, commander, ROK Fleet, and Jeon Jae-soo, mayor of Busan Metropolitan City, for an office call aboard the ROK Navy Aegis-equipped guided-missile destroyer ROKS Seoae Ryu Seong-ryong at Busan Naval Base, Dec. 9.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581022/cnfk-rok-fleet-and-busan-leaders-strengthen-maritime-readiness-and-defense-cooperation",
+      "publishedAt": "2026-12-09T07:41:34Z"
+    },
+    {
+      "id": "639d142615d85f5121d153ff",
+      "title": "Army, Navy volunteers package meals for New Jersey families during Army–Navy Week",
+      "summary": "HILLSIDE, N.J. — U.S. Army Soldiers and U.S. Navy Sailors joined forces Dec. 8 to package meals and prepare boxes for shipment to people in need while volunteering at the Community FoodBank of New Jersey in Hillside.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581008/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
+      "publishedAt": "2026-12-09T04:08:22Z"
+    },
     {
       "id": "a32d52897d8ad24fb2f08658",
       "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
@@ -298,69 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
       "publishedAt": "2026-12-07T13:06:22Z"
-    },
-    {
-      "id": "6efe838ebc57c48233bfa45a",
-      "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
-      "summary": "Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
-      "publishedAt": "2026-12-07T12:35:52Z"
-    },
-    {
-      "id": "3c50647a410393a3da63a1f3",
-      "title": "German, American children unite in holiday tradition",
-      "summary": "ANSBACH, Germany — U.S. Army Garrison Ansbach kicked off the holiday season Dec. 4 bringing a sleigh-full of holiday cheer to Katterbach Kaserne during its annual tree lighting ceremony. For the third consecutive year, the garrison welcomed children from the Kinderbildungszentrum (KiBiZ) from the neighboring community of Sachsen bei Ansbach.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580849/german-american-children-unite-holiday-tradition",
-      "publishedAt": "2026-12-07T08:20:55Z"
-    },
-    {
-      "id": "6f86ef6153a161580532b904",
-      "title": "USFK, ROK officials strengthen civil-military cooperation at 2026 SOFA meeting",
-      "summary": "CAMP HUMPHREYS, Republic of Korea — The 2026 ROK-U.S. Status of Forces Agreement Civil-Military Relations Subcommittee Meeting was held Tuesday, Dec. 1, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580845/usfk-rok-officials-strengthen-civil-military-cooperation-2026-sofa-meeting",
-      "publishedAt": "2026-12-07T06:38:33Z"
-    },
-    {
-      "id": "f364f75c919c348354ec1cdc",
-      "title": "51st MXS Avoids Two $60K Kit Purchases With In-House Solution",
-      "summary": "OSAN AIR BASE, Republic of Korea — U.S. Air Force Tech. Sgt. Travis Ryan, 51st Maintenance Squadron aircraft metals technology journeyman, used local innovation to manufacture two sets of specialized tools for the 51st Munitions Squadron, saving the Air Force an estimated $70,000 to $80,000.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580844/51st-mxs-avoids-two-60k-kit-purchases-with-house-solution",
-      "publishedAt": "2026-12-07T05:37:11Z"
-    },
-    {
-      "id": "4fe510760629b5bac7c4b66d",
-      "title": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who",
-      "summary": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in hi Facebook",
-      "category": "Defense",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
-      "publishedAt": "2026-12-07T04:42:22Z"
-    },
-    {
-      "id": "be43768460cb8f66091ac8e5",
-      "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changi",
-      "summary": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changing the Way We Will Fight — and NewsBreak: Local News & Alerts",
-      "category": "Defense",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNZ2lxTVZxY3FDYUtLQ3Z3WVJuZ2x5UThJRm15WWctV2RULU1GUW42dDF1NzVoTldidWRvNVEyTk9PWWNkQlNRN2dhVHlNaU5mcVhZajM2cFBseVVldzVlVDZWSEI1d0h5WWs4blhvTU5xQ3RlOFBrV1N6YXhBTHNkSlZaaG85X25xSlZNaGpsWGhrUTBoNTJVRDZBX1d0SzhDLXJuWjhrZ0R3WDd6VjlvbUEzWkNUX19CT3lYbUtBdUtGZXBYTXpqdG9Lb1hDMEpvSTFrb1NaN0pfejZTU0g5NGpOZk9qUXhBLXpPamRMd3Z5S0JhdTdWclZZaC04c1BGRmp5eTJncVFKajg1Z3JFeFdqT3JLSnc2YTBjVHJqY0VaYkF2RWNZVUlXV2trRl80bThnS0FYU3EydzdtelZTR2NwTTBsQnRsRWJ1WmI1TVpuV0JsTlk3N3VVM3FqbVc0Z0NZR0JFd01PM1F1UHlSdHVQODA3QUZTSDRvczk2M3lLb3Q4ZmJYVGpxVmk4aHdXNUlZNVE3a3NjSzhrT1JkZi1NeldtaFhaV0FSVWZicTdBMmJhZVNNQ1p2MVk?oc=5",
-      "publishedAt": "2026-12-07T02:00:51Z"
-    },
-    {
-      "id": "d5176f6c345ca6b3388e4c46",
-      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
-      "publishedAt": "2026-12-06T19:50:21Z"
     }
   ],
   "nextPage": "page-3.json"

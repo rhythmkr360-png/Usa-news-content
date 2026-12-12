@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T10:55:35Z",
+  "generatedAt": "2026-12-12T05:54:27Z",
   "articles": [
+    {
+      "id": "2a7928a6eabeea5615043c14",
+      "title": "Disciplined, lethal, relentless: LANDEURO panel underscores NCO role in building ready and resilient teams",
+      "summary": "Senior enlisted leaders from U.S. Army Europe and Africa, NATO Allied Land Command, U.S. Army V Corps, and U.S. Army 7th Army Training Command convened during LANDEURO 2026 to discuss the role that noncommissioned officers play on the modern battlefield.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580716/disciplined-lethal-relentless-landeuro-panel-underscores-nco-role-building-ready-and-resilient-teams",
+      "publishedAt": "2026-12-04T14:04:22Z"
+    },
+    {
+      "id": "98e998991601af0ed1b4ef9a",
+      "title": "I Keep the Warfighter in the Fight: Hospital Corpsman Third Class Johania Gomez",
+      "summary": "A Sailor serving aboard Navy Medicine Readiness and Training Command Cherry Point joined the U.S. Navy to expand her opportunities beyond her hometown and to achieve a goal of helping others by serving in healthcare.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580710/keep-warfighter-fight-hospital-corpsman-third-class-johania-gomez",
+      "publishedAt": "2026-12-04T12:20:39Z"
+    },
+    {
+      "id": "11c31b6c5348bc11487532a7",
+      "title": "75th U.S. Army Reserve Innovation Command supports U.S. CENTCOM’s JTF Talon Synapse Super Intelligence initiative with regional partners",
+      "summary": "The 75th U.S. Army Reserve Innovation Command provided critical super intelligence and machine learning expertise to accelerate the mission of the newly established Joint Task Force Talon Synapse at U.S. Central Command, Oct. 18-31, 2026, enhancing decision-making speed and operational capabilities for partners in the region.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580706/75th-us-army-reserve-innovation-command-supports-us-centcoms-jtf-talon-synapse-super-intelligence-initiative-with-regional-partners",
+      "publishedAt": "2026-12-04T08:08:04Z"
+    },
+    {
+      "id": "e1100b929a1abcf19a39a505",
+      "title": "Pride of the Pack: Senior Airman Don Flowers",
+      "summary": "U.S. Air Force Senior Airman Don Flowers, an 8th Civil Engineer Squadron water and fuels systems maintenance journeyman and Houston native, was recognized as the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 30 - Dec. 4, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580701/pride-pack-senior-airman-don-flowers",
+      "publishedAt": "2026-12-04T03:50:39Z"
+    },
+    {
+      "id": "ec54d5b6db4f042d8fe7f91d",
+      "title": "A legacy of vigilance at Clear Space Force Station",
+      "summary": "CLEAR SPACE FORCE STATION, Alaska – Airmen and Guardians gathered at Clear Space Force Station, Alaska, Sept. 30, 2026, for a mission transfer ceremony recognizing a significant chapter in the installation’s history and honoring the Alaska Air National Guard Airmen who supported the nation’s missile warning mission for decades.",
+      "category": "Space Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580700/legacy-vigilance-clear-space-force-station",
+      "publishedAt": "2026-12-04T02:48:04Z"
+    },
+    {
+      "id": "5c1bb78dc44bc88b5bc8f20f",
+      "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
+      "summary": "A clean-sheet American warship design and a German export frigate have gone public with concepts for the Navy’s follow-on program to the cancelled Constellation-class frigate.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
+      "publishedAt": "2026-12-03T22:25:45Z"
+    },
+    {
+      "id": "da4784d6b8b7fda88705dc5e",
+      "title": "Davis-Monthan breaks ground on pararescue memorial",
+      "summary": "U.S. Air Force Col. Jose Cabrera, 355th Wing commander, and Air Force rescue leaders broke ground on the future site of an Air Force pararescue memorial at Heritage Park at Davis-Monthan Air Force Base, Arizona, Dec. 2, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
+      "publishedAt": "2026-12-03T22:22:04Z"
+    },
     {
       "id": "f1366b2402b451a9796a4394",
       "title": "Fort Wainwright Thanksgiving dinner builds connection in the Arctic",
@@ -163,60 +226,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
       "publishedAt": "2026-12-02T14:56:23Z"
-    },
-    {
-      "id": "43e9f38afa57b51810da5769",
-      "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
-      "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
-      "publishedAt": "2026-12-02T00:58:12Z"
-    },
-    {
-      "id": "2ca11b7ed203f995ba92cb51",
-      "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
-      "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
-      "publishedAt": "2026-12-01T20:22:17Z"
-    },
-    {
-      "id": "0b4c41c2b26d06addf6e83d0",
-      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
-      "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
-      "publishedAt": "2026-12-01T20:10:07Z"
-    },
-    {
-      "id": "d1fa005782eee54ee57adf2d",
-      "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
-      "summary": "The U.S. Navy is careening towards crisis-level retention troubles, particularly among pilots and flight officers, according to Rear Adm. Christopher “Chowdah” Hill.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
-      "publishedAt": "2026-12-01T18:38:13Z"
-    },
-    {
-      "id": "96c577f817f4cc283977aca4",
-      "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
-      "summary": "Fast attack submarine USS Colorado (SSN-788) departed Monday from HMAS Stirling, Western Australia, following completion of a 37-day maintenance and repair period at the Royal Australian Navy base.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
-      "publishedAt": "2026-12-01T18:02:44Z"
-    },
-    {
-      "id": "41df108e4deeec8fe0cedeb9",
-      "title": "Production delays snag the US Army’s new 120mm tank shell",
-      "summary": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
-      "publishedAt": "2026-12-01T17:26:57Z"
     }
   ]
 }

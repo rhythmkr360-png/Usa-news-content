@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T10:55:35Z",
+  "generatedAt": "2026-12-12T05:54:27Z",
   "articles": [
+    {
+      "id": "7fe18456b5659527da3c0893",
+      "title": "Sustaining the future fight across the Indo-Pacific",
+      "summary": "The principle of endurance served as a central focus of the inaugural fiscal year 2027 Theater Scheme of Sustainment Conference, hosted by U.S. Army Pacific, Dec. 7-11, 2026, to synchronize theater-wide sustainment efforts and strengthen operational readiness across the Indo-Pacific.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581346/sustaining-future-fight-across-indo-pacific",
+      "publishedAt": "2026-12-12T01:53:51Z"
+    },
+    {
+      "id": "8a981916646032df8bdcaf0f",
+      "title": "USACE breaks ground on historic Prado Dam upgrades",
+      "summary": "The U.S. Army Corps of Engineers marked the groundbreaking of the Prado Dam Spillway Modifications Project during a Dec. 2 ceremony, advancing a historic safety and flood-risk management effort that protects more than 1.4 million Southern California residents.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581344/usace-breaks-ground-historic-prado-dam-upgrades",
+      "publishedAt": "2026-12-12T00:37:33Z"
+    },
+    {
+      "id": "9c436d36c64de00997f98a5c",
+      "title": "One Final Salute: U.S. Pacific Fleet Band honors Pearl Harbor survivor Ira “Ike” Schab",
+      "summary": "Ten years to the day after Ira “Ike” Schab Jr. stepped onto a podium at Pearl Harbor as an honorary bandmaster of the U.S. Pacific Fleet Band, Navy musicians returned to the same location to honor him.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581339/one-final-salute-us-pacific-fleet-band-honors-pearl-harbor-survivor-ira-ike-schab",
+      "publishedAt": "2026-12-11T22:36:42Z"
+    },
+    {
+      "id": "71a995c171416e277ef443c7",
+      "title": "TEMPORARY FLIGHT RESTRICTION AIRSPACE ANNOUNCED OVER DORAL, FLORIDA FOR 2026 G20 SUMMIT",
+      "summary": "In support of comprehensive interagency security operations for the 2026 G20 Summit, NORAD fighter aircraft from the Continental U.S. NORAD Region (CONR) will enforce Federal Aviation Administration (FAA) flight restrictions over Doral, Florida, Dec. 13–14, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581337/temporary-flight-restriction-airspace-announced-over-doral-florida-2026-g20-summit",
+      "publishedAt": "2026-12-11T21:57:34Z"
+    },
+    {
+      "id": "3cc948e08c65f6a2e83d302a",
+      "title": "Oregon National Guard marks 390 years of service with cake-cutting ceremony",
+      "summary": "Oregon National Guard Soldiers, Airmen and state and federal employees gathered Dec. 11, 2026, at the Maj. Gen. George White building in Salem, Ore., to celebrate the National Guard's 390th birthday with a traditional cake-cutting ceremony. Col.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581336/oregon-national-guard-marks-390-years-service-with-cake-cutting-ceremony",
+      "publishedAt": "2026-12-11T21:47:55Z"
+    },
+    {
+      "id": "389bfdbbf4c2e3c62fadcffe",
+      "title": "USACE-Albuquerque District, N.M. Interstate Stream Commission sign updated Acequia Program Model Agreement",
+      "summary": "The U.S. Army Corps of Engineers-Albuquerque District and the New Mexico Interstate Stream Commission signed the updated Acequia Program Model Agreement under Section 1113 of the Water Resources Development Act (WRDA) of 1986 at the New Mexico Roundhouse in Santa Fe, N.M., Dec. 2, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581332/usace-albuquerque-district-nm-interstate-stream-commission-sign-updated-acequia-program-model-agreement",
+      "publishedAt": "2026-12-11T21:20:23Z"
+    },
+    {
+      "id": "ec58756027551e2fd41b2b9f",
+      "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+      "summary": "The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace the U.S. Army’s FIM-92 Stinger missile completing a guided flight test.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+      "publishedAt": "2026-12-11T15:37:12Z"
+    },
     {
       "id": "153a21620ede571652144253",
       "title": "U.S., German Health Officials Strengthen Cooperation on Infectious Disease Response",
@@ -298,69 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
       "publishedAt": "2026-12-09T17:08:21Z"
-    },
-    {
-      "id": "0c5f8a5587aab190c4215b29",
-      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
-      "summary": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-      "publishedAt": "2026-12-09T14:35:14Z"
-    },
-    {
-      "id": "43a0195fdbe14b8952323985",
-      "title": "The Pentagon needs $45B in new missile money, comptroller says",
-      "summary": "Comptroller Jules Hurst recently laid out what he thinks the Pentagon needs when it comes to munitions funding.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagon-needs-45b-in-new-missile-money-comptroller-says/",
-      "publishedAt": "2026-12-09T14:34:19Z"
-    },
-    {
-      "id": "81c580133a37b33fcf593019",
-      "title": "US-Israel integration measures dropped from defense bill, sources say",
-      "summary": "Provisions to more tightly integrate the U.S. and Israeli militaries and increase intelligence sharing between the two countries have been dropped from the annual defense policy bill.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
-      "publishedAt": "2026-12-09T13:33:30Z"
-    },
-    {
-      "id": "4021eeffb93b993aa5472a33",
-      "title": "More than 2,460 troops were relocated from barracks with health and safety risks",
-      "summary": "The relocations were done to comply with new Pentagon instructions to move service members out of barracks where immediate repairs were not possible. The post More than 2,460 troops were relocated from barracks with health and safety risks appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/troops-relocated-barracks-services/",
-      "publishedAt": "2026-12-09T13:00:00Z"
-    },
-    {
-      "id": "539cf97d78ea33879407eba1",
-      "title": "Delivering Christmas: U.S. Navy Connects Deployed Sailors To Home Through Special Assignment Airlift Mission",
-      "summary": "U.S. Sailors and Japanese civilian teammates work to deliver holiday mail to deployed service members and sustain fleet readiness. SAAM Mission...is............",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581024/delivering-christmas-us-navy-connects-deployed-sailors-home-through-special-assignment-airlift-mission",
-      "publishedAt": "2026-12-09T10:10:56Z"
-    },
-    {
-      "id": "eee086767319a99a604b5c16",
-      "title": "CNFK, ROK Fleet, and Busan Leaders Strengthen Maritime Readiness and Defense Cooperation",
-      "summary": "U.S. Navy Rear Adm. Sharif Calfee, commander, U.S. Naval Forces Korea, joined Republic of Korea (ROK) Navy Vice Adm. Kwak Kwang-seop, commander, ROK Fleet, and Jeon Jae-soo, mayor of Busan Metropolitan City, for an office call aboard the ROK Navy Aegis-equipped guided-missile destroyer ROKS Seoae Ryu Seong-ryong at Busan Naval Base, Dec. 9.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581022/cnfk-rok-fleet-and-busan-leaders-strengthen-maritime-readiness-and-defense-cooperation",
-      "publishedAt": "2026-12-09T07:41:34Z"
-    },
-    {
-      "id": "639d142615d85f5121d153ff",
-      "title": "Army, Navy volunteers package meals for New Jersey families during Army–Navy Week",
-      "summary": "HILLSIDE, N.J. — U.S. Army Soldiers and U.S. Navy Sailors joined forces Dec. 8 to package meals and prepare boxes for shipment to people in need while volunteering at the Community FoodBank of New Jersey in Hillside.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581008/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
-      "publishedAt": "2026-12-09T04:08:22Z"
     }
   ],
   "nextPage": "pages/page-2.json"

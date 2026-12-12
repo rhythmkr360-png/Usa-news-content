@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T10:55:35Z",
+  "generatedAt": "2026-12-12T05:54:27Z",
   "articles": [
+    {
+      "id": "6efe838ebc57c48233bfa45a",
+      "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
+      "summary": "Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
+      "publishedAt": "2026-12-07T12:35:52Z"
+    },
+    {
+      "id": "3c50647a410393a3da63a1f3",
+      "title": "German, American children unite in holiday tradition",
+      "summary": "ANSBACH, Germany — U.S. Army Garrison Ansbach kicked off the holiday season Dec. 4 bringing a sleigh-full of holiday cheer to Katterbach Kaserne during its annual tree lighting ceremony. For the third consecutive year, the garrison welcomed children from the Kinderbildungszentrum (KiBiZ) from the neighboring community of Sachsen bei Ansbach.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580849/german-american-children-unite-holiday-tradition",
+      "publishedAt": "2026-12-07T08:20:55Z"
+    },
+    {
+      "id": "6f86ef6153a161580532b904",
+      "title": "USFK, ROK officials strengthen civil-military cooperation at 2026 SOFA meeting",
+      "summary": "CAMP HUMPHREYS, Republic of Korea — The 2026 ROK-U.S. Status of Forces Agreement Civil-Military Relations Subcommittee Meeting was held Tuesday, Dec. 1, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580845/usfk-rok-officials-strengthen-civil-military-cooperation-2026-sofa-meeting",
+      "publishedAt": "2026-12-07T06:38:33Z"
+    },
+    {
+      "id": "f364f75c919c348354ec1cdc",
+      "title": "51st MXS Avoids Two $60K Kit Purchases With In-House Solution",
+      "summary": "OSAN AIR BASE, Republic of Korea — U.S. Air Force Tech. Sgt. Travis Ryan, 51st Maintenance Squadron aircraft metals technology journeyman, used local innovation to manufacture two sets of specialized tools for the 51st Munitions Squadron, saving the Air Force an estimated $70,000 to $80,000.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580844/51st-mxs-avoids-two-60k-kit-purchases-with-house-solution",
+      "publishedAt": "2026-12-07T05:37:11Z"
+    },
+    {
+      "id": "4fe510760629b5bac7c4b66d",
+      "title": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who",
+      "summary": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in hi Facebook",
+      "category": "Defense",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
+      "publishedAt": "2026-12-07T04:42:22Z"
+    },
+    {
+      "id": "be43768460cb8f66091ac8e5",
+      "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changi",
+      "summary": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changing the Way We Will Fight — and NewsBreak: Local News & Alerts",
+      "category": "Defense",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNZ2lxTVZxY3FDYUtLQ3Z3WVJuZ2x5UThJRm15WWctV2RULU1GUW42dDF1NzVoTldidWRvNVEyTk9PWWNkQlNRN2dhVHlNaU5mcVhZajM2cFBseVVldzVlVDZWSEI1d0h5WWs4blhvTU5xQ3RlOFBrV1N6YXhBTHNkSlZaaG85X25xSlZNaGpsWGhrUTBoNTJVRDZBX1d0SzhDLXJuWjhrZ0R3WDd6VjlvbUEzWkNUX19CT3lYbUtBdUtGZXBYTXpqdG9Lb1hDMEpvSTFrb1NaN0pfejZTU0g5NGpOZk9qUXhBLXpPamRMd3Z5S0JhdTdWclZZaC04c1BGRmp5eTJncVFKajg1Z3JFeFdqT3JLSnc2YTBjVHJqY0VaYkF2RWNZVUlXV2trRl80bThnS0FYU3EydzdtelZTR2NwTTBsQnRsRWJ1WmI1TVpuV0JsTlk3N3VVM3FqbVc0Z0NZR0JFd01PM1F1UHlSdHVQODA3QUZTSDRvczk2M3lLb3Q4ZmJYVGpxVmk4aHdXNUlZNVE3a3NjSzhrT1JkZi1NeldtaFhaV0FSVWZicTdBMmJhZVNNQ1p2MVk?oc=5",
+      "publishedAt": "2026-12-07T02:00:51Z"
+    },
+    {
+      "id": "d5176f6c345ca6b3388e4c46",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+      "publishedAt": "2026-12-06T19:50:21Z"
+    },
     {
       "id": "697e70c49815f8fd089d6197",
       "title": "157th Air Refueling Wing recognizes outstanding performers at annual awards ceremony",
@@ -298,69 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580719/us-army-air-defenders-highlight-interoperability-design-landeuro-2026",
       "publishedAt": "2026-12-04T14:32:37Z"
-    },
-    {
-      "id": "2a7928a6eabeea5615043c14",
-      "title": "Disciplined, lethal, relentless: LANDEURO panel underscores NCO role in building ready and resilient teams",
-      "summary": "Senior enlisted leaders from U.S. Army Europe and Africa, NATO Allied Land Command, U.S. Army V Corps, and U.S. Army 7th Army Training Command convened during LANDEURO 2026 to discuss the role that noncommissioned officers play on the modern battlefield.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580716/disciplined-lethal-relentless-landeuro-panel-underscores-nco-role-building-ready-and-resilient-teams",
-      "publishedAt": "2026-12-04T14:04:22Z"
-    },
-    {
-      "id": "98e998991601af0ed1b4ef9a",
-      "title": "I Keep the Warfighter in the Fight: Hospital Corpsman Third Class Johania Gomez",
-      "summary": "A Sailor serving aboard Navy Medicine Readiness and Training Command Cherry Point joined the U.S. Navy to expand her opportunities beyond her hometown and to achieve a goal of helping others by serving in healthcare.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580710/keep-warfighter-fight-hospital-corpsman-third-class-johania-gomez",
-      "publishedAt": "2026-12-04T12:20:39Z"
-    },
-    {
-      "id": "11c31b6c5348bc11487532a7",
-      "title": "75th U.S. Army Reserve Innovation Command supports U.S. CENTCOM’s JTF Talon Synapse Super Intelligence initiative with regional partners",
-      "summary": "The 75th U.S. Army Reserve Innovation Command provided critical super intelligence and machine learning expertise to accelerate the mission of the newly established Joint Task Force Talon Synapse at U.S. Central Command, Oct. 18-31, 2026, enhancing decision-making speed and operational capabilities for partners in the region.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580706/75th-us-army-reserve-innovation-command-supports-us-centcoms-jtf-talon-synapse-super-intelligence-initiative-with-regional-partners",
-      "publishedAt": "2026-12-04T08:08:04Z"
-    },
-    {
-      "id": "e1100b929a1abcf19a39a505",
-      "title": "Pride of the Pack: Senior Airman Don Flowers",
-      "summary": "U.S. Air Force Senior Airman Don Flowers, an 8th Civil Engineer Squadron water and fuels systems maintenance journeyman and Houston native, was recognized as the 8th Fighter Wing’s Pride of the Pack for the week of Nov. 30 - Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580701/pride-pack-senior-airman-don-flowers",
-      "publishedAt": "2026-12-04T03:50:39Z"
-    },
-    {
-      "id": "ec54d5b6db4f042d8fe7f91d",
-      "title": "A legacy of vigilance at Clear Space Force Station",
-      "summary": "CLEAR SPACE FORCE STATION, Alaska – Airmen and Guardians gathered at Clear Space Force Station, Alaska, Sept. 30, 2026, for a mission transfer ceremony recognizing a significant chapter in the installation’s history and honoring the Alaska Air National Guard Airmen who supported the nation’s missile warning mission for decades.",
-      "category": "Space Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580700/legacy-vigilance-clear-space-force-station",
-      "publishedAt": "2026-12-04T02:48:04Z"
-    },
-    {
-      "id": "5c1bb78dc44bc88b5bc8f20f",
-      "title": "American ‘Super Frigate’ Concept, German Ship Want in on Next U.S. Navy Warship Program",
-      "summary": "A clean-sheet American warship design and a German export frigate have gone public with concepts for the Navy’s follow-on program to the cancelled Constellation-class frigate.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/03/american-super-frigate-concept-german-ship-want-in-on-next-u-s-navy-warship-program",
-      "publishedAt": "2026-12-03T22:25:45Z"
-    },
-    {
-      "id": "da4784d6b8b7fda88705dc5e",
-      "title": "Davis-Monthan breaks ground on pararescue memorial",
-      "summary": "U.S. Air Force Col. Jose Cabrera, 355th Wing commander, and Air Force rescue leaders broke ground on the future site of an Air Force pararescue memorial at Heritage Park at Davis-Monthan Air Force Base, Arizona, Dec. 2, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580686/davis-monthan-breaks-ground-pararescue-memorial",
-      "publishedAt": "2026-12-03T22:22:04Z"
     }
   ],
   "nextPage": "page-4.json"

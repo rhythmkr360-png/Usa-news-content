@@ -1,5 +1,68 @@
 [
   {
+    "id": "7fe18456b5659527da3c0893",
+    "title": "Sustaining the future fight across the Indo-Pacific",
+    "summary": "The principle of endurance served as a central focus of the inaugural fiscal year 2027 Theater Scheme of Sustainment Conference, hosted by U.S. Army Pacific, Dec. 7-11, 2026, to synchronize theater-wide sustainment efforts and strengthen operational readiness across the Indo-Pacific.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581346/sustaining-future-fight-across-indo-pacific",
+    "publishedAt": "2026-12-12T01:53:51Z"
+  },
+  {
+    "id": "8a981916646032df8bdcaf0f",
+    "title": "USACE breaks ground on historic Prado Dam upgrades",
+    "summary": "The U.S. Army Corps of Engineers marked the groundbreaking of the Prado Dam Spillway Modifications Project during a Dec. 2 ceremony, advancing a historic safety and flood-risk management effort that protects more than 1.4 million Southern California residents.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581344/usace-breaks-ground-historic-prado-dam-upgrades",
+    "publishedAt": "2026-12-12T00:37:33Z"
+  },
+  {
+    "id": "9c436d36c64de00997f98a5c",
+    "title": "One Final Salute: U.S. Pacific Fleet Band honors Pearl Harbor survivor Ira “Ike” Schab",
+    "summary": "Ten years to the day after Ira “Ike” Schab Jr. stepped onto a podium at Pearl Harbor as an honorary bandmaster of the U.S. Pacific Fleet Band, Navy musicians returned to the same location to honor him.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581339/one-final-salute-us-pacific-fleet-band-honors-pearl-harbor-survivor-ira-ike-schab",
+    "publishedAt": "2026-12-11T22:36:42Z"
+  },
+  {
+    "id": "71a995c171416e277ef443c7",
+    "title": "TEMPORARY FLIGHT RESTRICTION AIRSPACE ANNOUNCED OVER DORAL, FLORIDA FOR 2026 G20 SUMMIT",
+    "summary": "In support of comprehensive interagency security operations for the 2026 G20 Summit, NORAD fighter aircraft from the Continental U.S. NORAD Region (CONR) will enforce Federal Aviation Administration (FAA) flight restrictions over Doral, Florida, Dec. 13–14, 2026.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581337/temporary-flight-restriction-airspace-announced-over-doral-florida-2026-g20-summit",
+    "publishedAt": "2026-12-11T21:57:34Z"
+  },
+  {
+    "id": "3cc948e08c65f6a2e83d302a",
+    "title": "Oregon National Guard marks 390 years of service with cake-cutting ceremony",
+    "summary": "Oregon National Guard Soldiers, Airmen and state and federal employees gathered Dec. 11, 2026, at the Maj. Gen. George White building in Salem, Ore., to celebrate the National Guard's 390th birthday with a traditional cake-cutting ceremony. Col.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581336/oregon-national-guard-marks-390-years-service-with-cake-cutting-ceremony",
+    "publishedAt": "2026-12-11T21:47:55Z"
+  },
+  {
+    "id": "389bfdbbf4c2e3c62fadcffe",
+    "title": "USACE-Albuquerque District, N.M. Interstate Stream Commission sign updated Acequia Program Model Agreement",
+    "summary": "The U.S. Army Corps of Engineers-Albuquerque District and the New Mexico Interstate Stream Commission signed the updated Acequia Program Model Agreement under Section 1113 of the Water Resources Development Act (WRDA) of 1986 at the New Mexico Roundhouse in Santa Fe, N.M., Dec. 2, 2026.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581332/usace-albuquerque-district-nm-interstate-stream-commission-sign-updated-acequia-program-model-agreement",
+    "publishedAt": "2026-12-11T21:20:23Z"
+  },
+  {
+    "id": "ec58756027551e2fd41b2b9f",
+    "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+    "summary": "The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace the U.S. Army’s FIM-92 Stinger missile completing a guided flight test.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+    "publishedAt": "2026-12-11T15:37:12Z"
+  },
+  {
     "id": "153a21620ede571652144253",
     "title": "U.S., German Health Officials Strengthen Cooperation on Infectious Disease Response",
     "summary": "U.S. military personnel and German public health officials met Dec. 9, 2026, at the Frankfurt Public Health Office to discuss cooperation and emergency response procedures for high-consequence infectious diseases and other public health threats.",
@@ -1240,59 +1303,5 @@
     "sourceName": "USNI News",
     "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
     "publishedAt": "2026-12-02T14:56:23Z"
-  },
-  {
-    "id": "43e9f38afa57b51810da5769",
-    "title": "NMRTC Pearl Harbor and Naval Health Clinic Hawaii Pharmacy Experts Strengthen Fleet Medical Readiness",
-    "summary": "Behind every successful deployment is a network of resolute personnel working to ensure service members have the resources necessary to accomplish their mission.",
-    "category": "Navy",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580520/nmrtc-pearl-harbor-and-naval-health-clinic-hawaii-pharmacy-experts-strengthen-fleet-medical-readiness",
-    "publishedAt": "2026-12-02T00:58:12Z"
-  },
-  {
-    "id": "2ca11b7ed203f995ba92cb51",
-    "title": "NRL Researchers Advance 3D Solar Eruption Modeling to Improve Space Weather Forecasting",
-    "summary": "Scientists at the U.S. Naval Research Laboratory (NRL), working with NASA’s Goddard Space Flight Center and the National Solar Observatory, have developed an innovative method for modeling the Sun’s magnetic activity in three dimensions, marking a significant advancement toward predicting solar eruptions that can disrupt military communications…",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580506/nrl-researchers-advance-3d-solar-eruption-modeling-improve-space-weather-forecasting",
-    "publishedAt": "2026-12-01T20:22:17Z"
-  },
-  {
-    "id": "0b4c41c2b26d06addf6e83d0",
-    "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
-    "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
-    "publishedAt": "2026-12-01T20:10:07Z"
-  },
-  {
-    "id": "d1fa005782eee54ee57adf2d",
-    "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
-    "summary": "The U.S. Navy is careening towards crisis-level retention troubles, particularly among pilots and flight officers, according to Rear Adm. Christopher “Chowdah” Hill.",
-    "category": "Navy",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
-    "publishedAt": "2026-12-01T18:38:13Z"
-  },
-  {
-    "id": "96c577f817f4cc283977aca4",
-    "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
-    "summary": "Fast attack submarine USS Colorado (SSN-788) departed Monday from HMAS Stirling, Western Australia, following completion of a 37-day maintenance and repair period at the Royal Australian Navy base.",
-    "category": "Navy",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
-    "publishedAt": "2026-12-01T18:02:44Z"
-  },
-  {
-    "id": "41df108e4deeec8fe0cedeb9",
-    "title": "Production delays snag the US Army’s new 120mm tank shell",
-    "summary": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
-    "category": "Army",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
-    "publishedAt": "2026-12-01T17:26:57Z"
   }
 ]
