@@ -1,5 +1,32 @@
 [
   {
+    "id": "4d43a5e6866b2960451bb7df",
+    "title": "JTF-DC Soldiers save a young life!",
+    "summary": "WASHINGTON – U.S. National Guardsmen with the Arkansas National Guard (ARNG), assigned to Joint Task Force-District of Columbia (JTF-DC) in support of the DC Safe and Beautiful mission, render medical aid to unresponsive child at the intersection of Georgia Ave NW and New Hampshire Ave NW near the Petworth Metro Station in Washington, Dec. 5, 2026.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581341/jtf-dc-soldiers-save-young-life",
+    "publishedAt": "2026-12-12T15:05:04Z"
+  },
+  {
+    "id": "141b9450f408c9110dd87586",
+    "title": "Orange High School hosts Army-Navy STEM Day, bringing science and military technology to more than 300 students",
+    "summary": "ORANGE, N.J. — More than 300 students at Orange High School explored the worlds of science, technology, engineering and mathematics (STEM) during an Army-Navy STEM Day on December 9, as the U.S. Army and U.S. Navy joined forces to provide hands-on learning experiences and showcase the science and technology behind today's military.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581351/orange-high-school-hosts-army-navy-stem-day-bringing-science-and-military-technology-more-than-300-students",
+    "publishedAt": "2026-12-12T14:30:44Z"
+  },
+  {
+    "id": "cb1d8272fa4d2ee9266aabcf",
+    "title": "USS John Finn (DDG 113) returns to Yokosuka following 11-month combat deployment supporting Operation Epic Fury",
+    "summary": "U.S. Navy Arleigh Burke-class guided missile destroyer USS John Finn (DDG 113), with embarked Helicopter Maritime Strike Squadron (HSM) 51, Detachment 5, returned to its forward-deployed homeport at Commander, Fleet Activities (CFAY) Yokosuka, Japan, Dec. 12, concluding a 337-day deployment across the U.S.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
+    "publishedAt": "2026-12-12T07:23:18Z"
+  },
+  {
     "id": "7fe18456b5659527da3c0893",
     "title": "Sustaining the future fight across the Indo-Pacific",
     "summary": "The principle of endurance served as a central focus of the inaugural fiscal year 2027 Theater Scheme of Sustainment Conference, hosted by U.S. Army Pacific, Dec. 7-11, 2026, to synchronize theater-wide sustainment efforts and strengthen operational readiness across the Indo-Pacific.",
@@ -1276,32 +1303,5 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
     "publishedAt": "2026-12-02T22:38:50Z"
-  },
-  {
-    "id": "d0212810f68acd4642d837ec",
-    "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
-    "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
-    "publishedAt": "2026-12-02T20:42:30Z"
-  },
-  {
-    "id": "557f542070894f0caf99b27b",
-    "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
-    "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
-    "publishedAt": "2026-12-02T19:24:00Z"
-  },
-  {
-    "id": "5cfd0115cc2f8e8d789ae2a5",
-    "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
-    "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)?",
-    "category": "Army",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
-    "publishedAt": "2026-12-02T14:56:23Z"
   }
 ]

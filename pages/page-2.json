@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:54:27Z",
+  "generatedAt": "2026-12-12T22:17:16Z",
   "articles": [
+    {
+      "id": "e384ae5b85e28ec447d861e5",
+      "title": "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones",
+      "summary": "Taipei’s first pair of American SkyGuardian unmanned aerial vehicles are ready to serve in crucial surveillance missions monitoring Chinese forces surrounding the island. The Republic of China Air Force officially commissioned the first MQ-9B SkyGuardians into active service on Tuesday at Hualien Air Base on the island’s east coast.",
+      "category": "Air Force",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones",
+      "publishedAt": "2026-12-09T18:03:43Z"
+    },
+    {
+      "id": "c32567723692e3edf3ed5644",
+      "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+      "summary": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exposed in the Gulf.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+      "publishedAt": "2026-12-09T17:42:57Z"
+    },
+    {
+      "id": "007a5d7fdef5b6573ae34e1b",
+      "title": "Officials from 18 states nominate sites for new US base competition",
+      "summary": "The Pentagon has received approximately three dozen proposed locations from both Republican- and Democratic-led states.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
+      "publishedAt": "2026-12-09T17:08:21Z"
+    },
     {
       "id": "0c5f8a5587aab190c4215b29",
       "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
@@ -334,33 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
       "publishedAt": "2026-12-07T17:29:32Z"
-    },
-    {
-      "id": "f25a68ba08d1d61ab4f259bf",
-      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-      "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/07/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
-      "publishedAt": "2026-12-07T15:50:23Z"
-    },
-    {
-      "id": "46c4ca8bd5777946b212465f",
-      "title": "How the Marines wound up with the oldest continuously serving weapon in the US arsenal",
-      "summary": "How a stripped-down Army sword became a symbol of Marine Corps leadership and the oldest weapon in continuous use in the U.S. military. The post How the Marines wound up with the oldest continuously serving weapon in the US arsenal appeared first on Task & Purpose .",
-      "category": "Marine Corps",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/culture/marine-nco-sword-history/",
-      "publishedAt": "2026-12-07T15:44:57Z"
-    },
-    {
-      "id": "2b6046275b74d2b8448de1ee",
-      "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
-      "summary": "With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data while retaining control of their operations.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
-      "publishedAt": "2026-12-07T13:06:22Z"
     }
   ],
   "nextPage": "page-3.json"

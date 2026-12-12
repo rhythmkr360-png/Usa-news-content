@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:54:27Z",
+  "generatedAt": "2026-12-12T22:17:16Z",
   "articles": [
+    {
+      "id": "4d43a5e6866b2960451bb7df",
+      "title": "JTF-DC Soldiers save a young life!",
+      "summary": "WASHINGTON – U.S. National Guardsmen with the Arkansas National Guard (ARNG), assigned to Joint Task Force-District of Columbia (JTF-DC) in support of the DC Safe and Beautiful mission, render medical aid to unresponsive child at the intersection of Georgia Ave NW and New Hampshire Ave NW near the Petworth Metro Station in Washington, Dec. 5, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581341/jtf-dc-soldiers-save-young-life",
+      "publishedAt": "2026-12-12T15:05:04Z"
+    },
+    {
+      "id": "141b9450f408c9110dd87586",
+      "title": "Orange High School hosts Army-Navy STEM Day, bringing science and military technology to more than 300 students",
+      "summary": "ORANGE, N.J. — More than 300 students at Orange High School explored the worlds of science, technology, engineering and mathematics (STEM) during an Army-Navy STEM Day on December 9, as the U.S. Army and U.S. Navy joined forces to provide hands-on learning experiences and showcase the science and technology behind today's military.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581351/orange-high-school-hosts-army-navy-stem-day-bringing-science-and-military-technology-more-than-300-students",
+      "publishedAt": "2026-12-12T14:30:44Z"
+    },
+    {
+      "id": "cb1d8272fa4d2ee9266aabcf",
+      "title": "USS John Finn (DDG 113) returns to Yokosuka following 11-month combat deployment supporting Operation Epic Fury",
+      "summary": "U.S. Navy Arleigh Burke-class guided missile destroyer USS John Finn (DDG 113), with embarked Helicopter Maritime Strike Squadron (HSM) 51, Detachment 5, returned to its forward-deployed homeport at Commander, Fleet Activities (CFAY) Yokosuka, Japan, Dec. 12, concluding a 337-day deployment across the U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
+      "publishedAt": "2026-12-12T07:23:18Z"
+    },
     {
       "id": "7fe18456b5659527da3c0893",
       "title": "Sustaining the future fight across the Indo-Pacific",
@@ -334,33 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
       "publishedAt": "2026-12-09T20:26:56Z"
-    },
-    {
-      "id": "e384ae5b85e28ec447d861e5",
-      "title": "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones",
-      "summary": "Taipei’s first pair of American SkyGuardian unmanned aerial vehicles are ready to serve in crucial surveillance missions monitoring Chinese forces surrounding the island. The Republic of China Air Force officially commissioned the first MQ-9B SkyGuardians into active service on Tuesday at Hualien Air Base on the island’s east coast.",
-      "category": "Air Force",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones",
-      "publishedAt": "2026-12-09T18:03:43Z"
-    },
-    {
-      "id": "c32567723692e3edf3ed5644",
-      "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
-      "summary": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exposed in the Gulf.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
-      "publishedAt": "2026-12-09T17:42:57Z"
-    },
-    {
-      "id": "007a5d7fdef5b6573ae34e1b",
-      "title": "Officials from 18 states nominate sites for new US base competition",
-      "summary": "The Pentagon has received approximately three dozen proposed locations from both Republican- and Democratic-led states.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
-      "publishedAt": "2026-12-09T17:08:21Z"
     }
   ],
   "nextPage": "pages/page-2.json"

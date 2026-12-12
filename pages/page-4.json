@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:54:27Z",
+  "generatedAt": "2026-12-12T22:17:16Z",
   "articles": [
+    {
+      "id": "7bfd196a9729bbd63cdc2fc7",
+      "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+      "summary": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts.",
+      "category": "Space Force",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+      "publishedAt": "2026-12-04T16:42:29Z"
+    },
+    {
+      "id": "92289e26c75535884180b3aa",
+      "title": "Army medical maintenance leaders focus on quality, customer support during management review",
+      "summary": "FORT DETRICK, Md. – Leaders from across the U.S. Army Medical Logistics Command’s medical maintenance enterprise gathered at command headquarters Nov. 17-19 to align quality management standards and sharpen operational readiness for the joint force.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580720/army-medical-maintenance-leaders-focus-quality-customer-support-during-management-review",
+      "publishedAt": "2026-12-04T14:39:48Z"
+    },
+    {
+      "id": "18428e7c71c3e5813e3d5663",
+      "title": "U.S. Army air defenders highlight interoperability by design at LANDEURO 2026",
+      "summary": "WIESBADEN, Germany – As aerial threats continue to evolve in scale and complexity, the 10th Army Air and Missile Defense Command is strengthening interoperability with Allies and partners through three interconnected dimensions: human, procedural and technical. This was the focus of the command’s Warrior’s Corner at LANDEURO, Dec. 4.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580719/us-army-air-defenders-highlight-interoperability-design-landeuro-2026",
+      "publishedAt": "2026-12-04T14:32:37Z"
+    },
     {
       "id": "2a7928a6eabeea5615043c14",
       "title": "Disciplined, lethal, relentless: LANDEURO panel underscores NCO role in building ready and resilient teams",
@@ -199,33 +226,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
       "publishedAt": "2026-12-02T22:38:50Z"
-    },
-    {
-      "id": "d0212810f68acd4642d837ec",
-      "title": "U.S. Army Reserve advances modernization with completion of fiscal year 2026 construction and renovation projects",
-      "summary": "FORT BELVOIR, Va. — In fiscal year 2026, the U.S. Army Reserve advanced readiness and modernization by completing infrastructure projects valued at approximately $221.7 million.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580577/us-army-reserve-advances-modernization-with-completion-fiscal-year-2026-construction-and-renovation-projects",
-      "publishedAt": "2026-12-02T20:42:30Z"
-    },
-    {
-      "id": "557f542070894f0caf99b27b",
-      "title": "From Pentagon recovery to Fort Buchanan readiness: A legacy of Army service",
-      "summary": "— Retired Army Col. Héctor Samuel “Sammy” Martínez Nieves, a Department of the Army civilian at Fort Buchanan, recently received a personal letter and a military challenge coin from Lt. Gen. Johnny K. Davis recognizing his leadership and service during recovery operations at the Pentagon following the Sept. 11, 2001, terrorist attacks.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580574/pentagon-recovery-fort-buchanan-readiness-legacy-army-service",
-      "publishedAt": "2026-12-02T19:24:00Z"
-    },
-    {
-      "id": "5cfd0115cc2f8e8d789ae2a5",
-      "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
-      "summary": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army’s Long-Range Hypersonic Weapon: Dark Eagle. From the Report What Is the Army’s Long-Range Hypersonic Weapon (LRHW)?",
-      "category": "Army",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
-      "publishedAt": "2026-12-02T14:56:23Z"
     }
   ]
 }

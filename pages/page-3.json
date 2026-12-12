@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:54:27Z",
+  "generatedAt": "2026-12-12T22:17:16Z",
   "articles": [
+    {
+      "id": "f25a68ba08d1d61ab4f259bf",
+      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+      "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/07/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "publishedAt": "2026-12-07T15:50:23Z"
+    },
+    {
+      "id": "46c4ca8bd5777946b212465f",
+      "title": "How the Marines wound up with the oldest continuously serving weapon in the US arsenal",
+      "summary": "How a stripped-down Army sword became a symbol of Marine Corps leadership and the oldest weapon in continuous use in the U.S. military. The post How the Marines wound up with the oldest continuously serving weapon in the US arsenal appeared first on Task & Purpose .",
+      "category": "Marine Corps",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/culture/marine-nco-sword-history/",
+      "publishedAt": "2026-12-07T15:44:57Z"
+    },
+    {
+      "id": "2b6046275b74d2b8448de1ee",
+      "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+      "summary": "With NATO’s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data while retaining control of their operations.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+      "publishedAt": "2026-12-07T13:06:22Z"
+    },
     {
       "id": "6efe838ebc57c48233bfa45a",
       "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
@@ -334,33 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
       "publishedAt": "2026-12-04T17:07:59Z"
-    },
-    {
-      "id": "7bfd196a9729bbd63cdc2fc7",
-      "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
-      "summary": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts.",
-      "category": "Space Force",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
-      "publishedAt": "2026-12-04T16:42:29Z"
-    },
-    {
-      "id": "92289e26c75535884180b3aa",
-      "title": "Army medical maintenance leaders focus on quality, customer support during management review",
-      "summary": "FORT DETRICK, Md. – Leaders from across the U.S. Army Medical Logistics Command’s medical maintenance enterprise gathered at command headquarters Nov. 17-19 to align quality management standards and sharpen operational readiness for the joint force.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580720/army-medical-maintenance-leaders-focus-quality-customer-support-during-management-review",
-      "publishedAt": "2026-12-04T14:39:48Z"
-    },
-    {
-      "id": "18428e7c71c3e5813e3d5663",
-      "title": "U.S. Army air defenders highlight interoperability by design at LANDEURO 2026",
-      "summary": "WIESBADEN, Germany – As aerial threats continue to evolve in scale and complexity, the 10th Army Air and Missile Defense Command is strengthening interoperability with Allies and partners through three interconnected dimensions: human, procedural and technical. This was the focus of the command’s Warrior’s Corner at LANDEURO, Dec. 4.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580719/us-army-air-defenders-highlight-interoperability-design-landeuro-2026",
-      "publishedAt": "2026-12-04T14:32:37Z"
     }
   ],
   "nextPage": "page-4.json"
