@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T22:17:16Z",
+  "generatedAt": "2026-12-13T13:31:29Z",
   "articles": [
+    {
+      "id": "438b423f5bed15f92d66a76d",
+      "title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
+      "summary": "The official said the US retains “capabilities” to support Ukraine and learn their hard-won battlefield lessons.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/",
+      "publishedAt": "2026-12-09T21:36:19Z"
+    },
+    {
+      "id": "94f83649453b23c7234025ad",
+      "title": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United Sta",
+      "summary": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United States to investigate the incident. #Cuba #Havana #Flight #Pilot #EEUU Facebook",
+      "category": "Air Force",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkp1dkx2X3JwVng1bUU5TTlsZVlrU1haSjZvaFBKT0VyMExBMnpta3FTTjdjeW5mYUJ6QjZsMWVROVpEOEw2TFFQWVZtMXdHR3doS3pVY0IxWUIxZndmNmRyLUFBbTcwTERYOGVOcmo4N3BLUXNydmtoVDZEVG9pZWtDb0piZTQwdHlUR1JjWXo0cEVwUjJ5bFZCNkJGaDlOQ1d2N3N1VGlBRHlDR2J3MDU2NWxkSXdNZUdKSW1mVzBUTFRjX3pOZU0xWFVLQlhuLWVzZ3MzQm5Za25TR0RHVQ?oc=5",
+      "publishedAt": "2026-12-09T21:34:10Z"
+    },
+    {
+      "id": "f40164f4df00b18cd101bc93",
+      "title": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+      "summary": "\"Incorrect targeting\" and the \"fog of conflict\" have been adopted by the Pentagon to describe Monday's friendly-fire incident in which a U.S. F-16 was shot down by another U.S. aircraft.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+      "publishedAt": "2026-12-09T21:26:21Z"
+    },
+    {
+      "id": "04b7f7f964fa5eec21307b4b",
+      "title": "US Navy to eliminate ‘most’ post-shakedown availability for Virginia-class subs",
+      "summary": "The U.S. Navy is “waiving” goodbye to post-shakedown availability for “most Virginias,” according to Vice Adm. Rick Seif.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/",
+      "publishedAt": "2026-12-09T20:27:11Z"
+    },
+    {
+      "id": "b3b509c3a5541c0813c35e0b",
+      "title": "US Air Force needs multiple large combat drone designs for different missions, general says",
+      "summary": "The general overseeing Air Force weapons testing defended the service's recent decision to launch a new fighter drone acquisition effort to replace the MQ-9 Reaper.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
+      "publishedAt": "2026-12-09T20:26:56Z"
+    },
     {
       "id": "e384ae5b85e28ec447d861e5",
       "title": "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones",
@@ -316,51 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580902/puerto-rico-national-guard-service-members-train-respond-hazardous-materials-incidents",
       "publishedAt": "2026-12-07T21:22:38Z"
-    },
-    {
-      "id": "16312f76b12635740cea60b9",
-      "title": "Illinois Army National Guard's 6th Battalion, 54th SFAB Built Partner Capability Throughout the World",
-      "summary": "Story and photos by Sgt. Maria Tapia, 139th Mobile Public Affairs Detachment The Illinois Army National Guard's 6th Battalion, 54th Security Force Assistances Brigade cased its colors at the Rock Island Arsenal Museum on Dec.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580887/illinois-army-national-guards-6th-battalion-54th-sfab-built-partner-capability-throughout-world",
-      "publishedAt": "2026-12-07T20:59:45Z"
-    },
-    {
-      "id": "7e32fe50fc47ae07516f9ec2",
-      "title": "Navajo Code Talker Museum Groundbreaking Ceremony",
-      "summary": "FARMINGTON, N.M. — U.S. Marines joined Navajo Nation leaders, New Mexico state officials, veterans and code talker descendants on Dec.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580886/navajo-code-talker-museum-groundbreaking-ceremony",
-      "publishedAt": "2026-12-07T20:07:49Z"
-    },
-    {
-      "id": "4c559cd208bea69b01d789c8",
-      "title": "U.S. Army Yuma Proving Ground commander keynotes Pearl Harbor remembrance ceremony",
-      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry keynoted an annual Pearl Harbor remembrance ceremony held at Yuma’s American Legion Post 19 on December 7, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580883/us-army-yuma-proving-ground-commander-keynotes-pearl-harbor-remembrance-ceremony",
-      "publishedAt": "2026-12-07T19:23:55Z"
-    },
-    {
-      "id": "d578011a30d8fabd3d9f48f8",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 7, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
-      "publishedAt": "2026-12-07T18:20:03Z"
-    },
-    {
-      "id": "721b817dbfe5c742bba4fbd7",
-      "title": "Beyond humanoids: China’s military robotics ambitions",
-      "summary": "A review of Chinese military procurement requests reveals where Beijing is placing its robotics bets, and where the Pentagon should take notice.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
-      "publishedAt": "2026-12-07T17:29:32Z"
     }
   ],
   "nextPage": "page-3.json"

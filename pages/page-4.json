@@ -1,7 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T22:17:16Z",
+  "generatedAt": "2026-12-13T13:31:29Z",
   "articles": [
+    {
+      "id": "3f9aef52807a315d5ed88b6f",
+      "title": "U.S., Japan, and Australia Advance Maritime Information Warfare Cooperation",
+      "summary": "Representatives from Royal Australian Navy (RAN), Japan Maritime Self-Defense Force (JMSDF) and the U.S. Navy assembled at U.S. Pacific Fleet headquarters for the fourth convening of the Trilateral Maritime Information Warfare Working Group.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580755/us-japan-and-australia-advance-maritime-information-warfare-cooperation",
+      "publishedAt": "2026-12-04T18:52:44Z"
+    },
+    {
+      "id": "3026739bad0bf8dd4fbb10d2",
+      "title": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumes responsibility for Camp Smith Training Site",
+      "summary": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumed responsibility as the senior enlisted leader of Camp Smith Training Site during an Oct. 24 ceremony in Cortlandt Manor.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580752/new-york-army-national-guard-command-sgt-maj-alfonso-villacres-valley-stream-resident-assumes-responsibility-camp-smith-training",
+      "publishedAt": "2026-12-04T18:28:46Z"
+    },
+    {
+      "id": "4a4ee61987ea8faee0dd1c0d",
+      "title": "Rising waters: Brookville Lake",
+      "summary": "Following significant rainfall across southeastern Indiana in August 2026, the U.S. Army Corps of Engineers Louisville District managed floodwater at Brookville Lake to reduce downstream flood risk and protect lives and property.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580751/rising-waters-brookville-lake",
+      "publishedAt": "2026-12-04T18:20:50Z"
+    },
+    {
+      "id": "f9cff927022bb7646a8b3286",
+      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+      "publishedAt": "2026-12-04T17:57:44Z"
+    },
+    {
+      "id": "b753d3bf9068712f93334712",
+      "title": "VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim",
+      "summary": "A previous version of this story has been updated to correct that Vice Adm. Michael Wosje will handle some of the VCNO duties in the interim. Vice Chief of Naval Operations Adm. James Kilby retired on Friday, vacating the sea service’s second-highest officer position.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
+      "publishedAt": "2026-12-04T17:07:59Z"
+    },
     {
       "id": "7bfd196a9729bbd63cdc2fc7",
       "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
@@ -190,42 +235,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
       "publishedAt": "2026-12-03T15:01:31Z"
-    },
-    {
-      "id": "e93827856dbf86a2773b59aa",
-      "title": "US Army to test robots for hauling supplies in the Arctic",
-      "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-      "publishedAt": "2026-12-03T00:07:45Z"
-    },
-    {
-      "id": "fe98ea2a2fdddacd735bacc4",
-      "title": "San Luis High School students explore Army, law enforcement careers at U.S. Army Yuma Proving Ground",
-      "summary": "Nearly 40 students from San Luis High School’s law and public safety program visited U.S. Army Yuma Proving Ground (YPG) on December 2, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580595/san-luis-high-school-students-explore-army-law-enforcement-careers-us-army-yuma-proving-ground",
-      "publishedAt": "2026-12-02T23:22:20Z"
-    },
-    {
-      "id": "8544bba4436b6e7237ac0454",
-      "title": "La. Guard recognizes returning Soldiers during post-mobilization awards ceremony",
-      "summary": "BATON ROUGE, La. – The Louisiana National Guard recognized Soldiers returning from overseas deployments and domestic activations during the 204th Theater Aviation Operations Group and Security Missions Post-Mobilization Awards Ceremony at the Crowne Plaza Hotel in Baton Rouge, Nov. 21.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580593/la-guard-recognizes-returning-soldiers-during-post-mobilization-awards-ceremony",
-      "publishedAt": "2026-12-02T23:05:49Z"
-    },
-    {
-      "id": "0b202613b4071fb016d11bef",
-      "title": "U.S. Army Corps of Engineers concludes emergency flood-fighting mission in Ocean Shores",
-      "summary": "The U.S. Army Corps of Engineers (USACE), Seattle District, concluded emergency flood-fighting work in Ocean Shores, Washington, Nov. 27, after the city requested assistance during severe coastal weather and exceptionally high tides, commonly known as king tides.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580590/us-army-corps-engineers-concludes-emergency-flood-fighting-mission-ocean-shores",
-      "publishedAt": "2026-12-02T22:38:50Z"
     }
   ]
 }
