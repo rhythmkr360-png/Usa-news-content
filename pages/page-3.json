@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T13:31:29Z",
+  "generatedAt": "2026-12-14T05:41:51Z",
   "articles": [
+    {
+      "id": "f1ae076784df417c6474a6ce",
+      "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
+      "summary": "When a planned three-ship B-1B Lancer combat lineup abruptly shifted to a four-ship on short notice, the seamless Total Force Integration (TFI) between the 345th Bomb Squadron (AFRC) and active-duty partners proved critical.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
+      "publishedAt": "2026-12-07T21:56:57Z"
+    },
+    {
+      "id": "695fae2c1c8372b502d99192",
+      "title": "Puerto Rico National Guard service members train to respond to hazardous materials incidents",
+      "summary": "Airmen and Soldiers assigned to the 22nd Chemical Biological Radiological Nuclear Enhanced Response Force Package, Puerto Rico National Guard, trained to recognize and respond to hazardous materials incidents during a 36-hour course at Cayey, Puerto Rico, Nov. 13 - 16, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580902/puerto-rico-national-guard-service-members-train-respond-hazardous-materials-incidents",
+      "publishedAt": "2026-12-07T21:22:38Z"
+    },
     {
       "id": "16312f76b12635740cea60b9",
       "title": "Illinois Army National Guard's 6th Battalion, 54th SFAB Built Partner Capability Throughout the World",
@@ -343,24 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
       "publishedAt": "2026-12-04T20:06:30Z"
-    },
-    {
-      "id": "3fd62791987790cbd8d4fd2c",
-      "title": "185th ARW's 2026 Airmen of the Year",
-      "summary": "The Iowa Air National Guard’s 185th Air Refueling Wing announced the selection of the 2026 Airmen of the Year.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580759/185th-arws-2026-airmen-year",
-      "publishedAt": "2026-12-04T19:32:38Z"
-    },
-    {
-      "id": "8d40b6c16b6026e5bc6924a8",
-      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
-      "summary": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
-      "publishedAt": "2026-12-04T19:10:10Z"
     }
   ],
   "nextPage": "page-4.json"

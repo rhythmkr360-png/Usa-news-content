@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T13:31:29Z",
+  "generatedAt": "2026-12-14T05:41:51Z",
   "articles": [
+    {
+      "id": "74270302f5250b02d8533b38",
+      "title": "11th Transportation Battalion movement control NCO drives mission readiness for JTF-SG",
+      "summary": "U.S. Army Sgt. 1st Class Nelson Escuderojara, a motor transport operator from Atlanta, Georgia, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 11th Transportation Battalion out of Virginia Beach, Virginia.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581097/11th-transportation-battalion-movement-control-nco-drives-mission-readiness-jtf-sg",
+      "publishedAt": "2026-12-09T22:28:58Z"
+    },
+    {
+      "id": "caee6ee51aca066ce5cf6802",
+      "title": "Army NCO drives mission readiness through mentorship",
+      "summary": "U.S. Army Sgt. Desmond Smith, a transportation management coordinator from Chicago, Illinois, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 7th Transportation Brigade out of Fort Eustis, Virginia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581101/army-nco-drives-mission-readiness-through-mentorship",
+      "publishedAt": "2026-12-09T22:26:31Z"
+    },
     {
       "id": "438b423f5bed15f92d66a76d",
       "title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/580907/hash-retires-after-32-years-carreno-takes-reins",
       "publishedAt": "2026-12-07T22:29:23Z"
-    },
-    {
-      "id": "f1ae076784df417c6474a6ce",
-      "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
-      "summary": "When a planned three-ship B-1B Lancer combat lineup abruptly shifted to a four-ship on short notice, the seamless Total Force Integration (TFI) between the 345th Bomb Squadron (AFRC) and active-duty partners proved critical.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
-      "publishedAt": "2026-12-07T21:56:57Z"
-    },
-    {
-      "id": "695fae2c1c8372b502d99192",
-      "title": "Puerto Rico National Guard service members train to respond to hazardous materials incidents",
-      "summary": "Airmen and Soldiers assigned to the 22nd Chemical Biological Radiological Nuclear Enhanced Response Force Package, Puerto Rico National Guard, trained to recognize and respond to hazardous materials incidents during a 36-hour course at Cayey, Puerto Rico, Nov. 13 - 16, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580902/puerto-rico-national-guard-service-members-train-respond-hazardous-materials-incidents",
-      "publishedAt": "2026-12-07T21:22:38Z"
     }
   ],
   "nextPage": "page-3.json"
