@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T01:55:09Z",
+  "generatedAt": "2026-12-15T23:14:58Z",
   "articles": [
+    {
+      "id": "56337dfba4bda60dbfc3b853",
+      "title": "Salotti Takes Command of Wyoming's 153rd Airlift Wing",
+      "summary": "Col. John Salotti took command of the Wyoming Air National Guard's 153rd Airlift Wing from Col. Bret Trippel during a change of command ceremony Dec. 5, 2026, in Cheyenne, Wyo. Brig. Gen.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581537/salotti-takes-command-wyomings-153rd-airlift-wing",
+      "publishedAt": "2026-12-15T23:08:24Z"
+    },
+    {
+      "id": "2b82927202ab156388070cdb",
+      "title": "Building Trust on the Wire: Washington Guard aviators train with Pacific Northwest partners for complex rescues",
+      "summary": "Hanging beneath the rotor wash of a hovering Black Hawk helicopter requires absolute trust between the aircrew operating the winch and the person strapped to the cable below.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581536/building-trust-wire-washington-guard-aviators-train-with-pacific-northwest-partners-complex-rescues",
+      "publishedAt": "2026-12-15T22:30:15Z"
+    },
+    {
+      "id": "8dc2857b4e527f113a3c31ab",
+      "title": "Final UH-1N sendoff marks end of Huey helicopters assigned to Malmstrom AFB",
+      "summary": "The final operational departure of Malmstrom Air Force Base’s last UH-1N Huey December 14, 2026, marked a historic milestone in the United States Air Force’s rotary-wing history, as 20th Air Force’s 582nd Helicopter Group formally transitions to the modern MH-139A Grey Wolf.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581530/final-uh-1n-sendoff-marks-end-huey-helicopters-assigned-malmstrom-afb",
+      "publishedAt": "2026-12-15T21:38:59Z"
+    },
+    {
+      "id": "fa16cc8f4b8bf654ea16efcf",
+      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
+      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the waters off Luzon.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
+      "publishedAt": "2026-12-15T21:25:36Z"
+    },
+    {
+      "id": "06174281af91637e2598474c",
+      "title": "ILLINOIS ARMY NATIONAL GUARD’S DEPUTY ASSISTANT ADJUTANT GENERAL NAMED DEPUTY COMMANDING GENERAL AT MANEUVER CENTER OF EXCELLENCE",
+      "summary": "Illinois Army National Guard Brig. Gen. Michael Eastridge has been named as the Deputy Commanding General – Army National Guard at the U.S. Army Maneuver Center of Excellence (MCoE) at Fort Benning, Georgia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581532/illinois-army-national-guards-deputy-assistant-adjutant-general-named-deputy-commanding-general-maneuver-center-excellence",
+      "publishedAt": "2026-12-15T21:01:47Z"
+    },
+    {
+      "id": "c9a2bf3b1f3cf70349f104ed",
+      "title": "Automatic draft registration set to begin",
+      "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
+      "publishedAt": "2026-12-15T18:03:17Z"
+    },
+    {
+      "id": "82d57d3448c6e2365fac32c0",
+      "title": "USS John Finn Returns to Japan After 11 Months",
+      "summary": "U.S. Navy destroyer USS John Finn (DDG-113) is home after a three-month patrol turned into 11 months at sea. John Finn concluded a 337-day patrol across the U.S. 7th and 5th fleets, including participation in Operation Epic Fury, returning on Saturday to Yokosuka, Japan.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
+      "publishedAt": "2026-12-15T17:20:46Z"
+    },
+    {
+      "id": "8932fac58267cd110d00808b",
+      "title": "South Korea considers new military command amid wartime control talks with US",
+      "summary": "South Korea is considering establishing a new joint operations command, as Seoul and Washington discuss transferring wartime operational control of South Korean troops from the U.S.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+      "publishedAt": "2026-12-15T16:12:29Z"
+    },
+    {
+      "id": "23bfc337c129a272a173b711",
+      "title": "Report to Congress on U.S. Southern Command",
+      "summary": "The following is the Dec. 4, 2026, Congressional Research Service report, U.S. Southern Command. From the Report U.S.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command",
+      "publishedAt": "2026-12-15T14:24:49Z"
+    },
+    {
+      "id": "3f4ba127365366c3e17bfcd5",
+      "title": "Congress kicked the budget fight to March. Here’s what to know.",
+      "summary": "Some Pentagon projects got extra cash in the CR, though well short of what the department says it needs.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know/",
+      "publishedAt": "2026-12-15T14:06:40Z"
+    },
+    {
+      "id": "214c84a182c3d127dcf506be",
+      "title": "Several states are pulling National Guard troops from DC",
+      "summary": "The number of military personnel in the capital has been nearly halved since July, with hundreds leaving in the past week. The post Several states are pulling National Guard troops from DC appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/dc-national-guard-drawdown/",
+      "publishedAt": "2026-12-15T13:20:00Z"
+    },
+    {
+      "id": "8979bb13eda0d356a4def765",
+      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+      "summary": "President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter jets to Ankara.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "publishedAt": "2026-12-15T08:52:47Z"
+    },
+    {
+      "id": "883ea6113a085323c9599759",
+      "title": "Duckworth Questions Trump Administration’s Treatment of U.S. Navy Personnel Amid Extended Deployments During Iran War, Pointing to USS Abraham Lincoln’s Nearly Yearlong Absence From Homeport — “They Are Not Taking Care o",
+      "summary": "Duckworth Questions Trump Administration’s Treatment of U.S. Navy Personnel Amid Extended Deployments During Iran War, Pointing to USS Abraham Lincoln’s Nearly Yearlong Absence From Homeport — “They Are Not Taking Care of Their Sailors the Wa NewsBreak: Local News & Alerts",
+      "category": "Navy",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPNkhaSlBtdG1PR1hNYm5aQ0QzZ1J1eHB4Sm45TU5lWElqV0YwVEF0N2JKVXdMNnBBaEEwMDdLN1ZqVVZ4bTluUFVPdV9fRmpWbWVRQ1NzTTBfMnFFQXNiWEFzdlJsZzF2MXVYcFY5RmR0dENuVnhpbHdiNEFjMUpfUVRwczEzUHpUVlZJaXZXRGFVbHFrcldVUjhRRFNISEFYMXBlWGIwbmZIelpuREZYNXdfZzhIMjJSV0Fza3JkUzBodUlueEFMRUEtT2tlOTJMenVzeDA5UXVRZkdhMDhEX0oya0o4VDdJMjVIeHlWdWctVlBpYkJHRFBad1VSTm9TMzBmZ2RvU3hOSGxGUDlMbEtQX2dkaDRQamlScTZJWjdLeGFQbHo1S1dqN1JoVWY3YjRwd2tETnF6TGpTX0ZIaTlHZ3FEdzZHdVlXLUVBRk1wRHNjTXp3QzNSZUNYM2FBb0lQdHJjSG53UlhmcWVZWTBlWDByM0FjeXl0RURhd3V3NXpxNE42cm5oUmI2aW5KRHJlR3F3T1JvVjF0aW5RNlJwT3NVa3lnOXd4MEphRmtfUnM5WHFmQTRqSWViZDA?oc=5",
+      "publishedAt": "2026-12-15T04:56:13Z"
+    },
+    {
+      "id": "0013dee9267414b55f0ce9a3",
+      "title": "Maggie Goodlander Says Trump and Hegseth Failed to Intimidate Democratic Lawmakers After Federal Appeals Court Upholds Block on Pentagon Efforts to Reduce Sen. Mark Kelly’s Military Rank and Retirement Pay — “They Tried",
+      "summary": "Maggie Goodlander Says Trump and Hegseth Failed to Intimidate Democratic Lawmakers After Federal Appeals Court Upholds Block on Pentagon Efforts to Reduce Sen. Mark Kelly’s Military Rank and Retirement Pay — “They Tried to Intimidate Us. It Didn’t NewsBreak: Local News & Alerts",
+      "category": "Defense",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNWTl6YXN2SlhPZlhDaFhOOGpHR0pYREdkNWlWR092RVpQeWIxemJibVV2dDdRTDdpX0RiMWtRNmlYQnRJUVl2Vk1naFdBa0NoSHVVLWZyOTljOEpTejc0dFhBM2Z0TVh2RVVtYnFWRFFOX09xczNOUG4xSWVWMHVkYWdrMlpBd2ZObFVfODZWbFk4Qm5hQ2p4aWpTWkJpRDNvWU0tMmwwQ2ozZWw5ZHJIWlViWHQtczRtWkgtVE9SdDZpY1VqNFZ5SkVETTg1WXAxUEdRMzdLbVZoNzUxaHpOT1dDY2sxUTNTQXF3RVQ5LUZQcTVDZ25zSmhWTnk5ejZaZXNWS2hocE5KU1pBZnFBOXBrQUFKQWtJNmFDZ1NqVnE1SXdEanNzNC14YVlRd1VsVjg5aXBxYkZranZhOVhweVNMaW5EWGFhSzhseWVnR2hqV25jSGNNS3ZyQXdhM1haTXpyQkthb0NRa2lBeWpueU5mYmtSUmpvSHBjcGxOdmxRSWR4SlBCaGZBaWRQX1Vqc25ScGFONjhDMkVSYnpLVHJfUm5WNWFDaGl5VDFFOF9SRWRVc1N3M2lR?oc=5",
+      "publishedAt": "2026-12-15T02:33:02Z"
+    },
     {
       "id": "a9c06a5b456385215555f275",
       "title": "The Devils Never Left: 1st Special Forces Group (Airborne) celebrates Menton Week 2026",
@@ -235,132 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581346/sustaining-future-fight-across-indo-pacific",
       "publishedAt": "2026-12-12T01:53:51Z"
-    },
-    {
-      "id": "8a981916646032df8bdcaf0f",
-      "title": "USACE breaks ground on historic Prado Dam upgrades",
-      "summary": "The U.S. Army Corps of Engineers marked the groundbreaking of the Prado Dam Spillway Modifications Project during a Dec. 2 ceremony, advancing a historic safety and flood-risk management effort that protects more than 1.4 million Southern California residents.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581344/usace-breaks-ground-historic-prado-dam-upgrades",
-      "publishedAt": "2026-12-12T00:37:33Z"
-    },
-    {
-      "id": "9c436d36c64de00997f98a5c",
-      "title": "One Final Salute: U.S. Pacific Fleet Band honors Pearl Harbor survivor Ira “Ike” Schab",
-      "summary": "Ten years to the day after Ira “Ike” Schab Jr. stepped onto a podium at Pearl Harbor as an honorary bandmaster of the U.S. Pacific Fleet Band, Navy musicians returned to the same location to honor him.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581339/one-final-salute-us-pacific-fleet-band-honors-pearl-harbor-survivor-ira-ike-schab",
-      "publishedAt": "2026-12-11T22:36:42Z"
-    },
-    {
-      "id": "71a995c171416e277ef443c7",
-      "title": "TEMPORARY FLIGHT RESTRICTION AIRSPACE ANNOUNCED OVER DORAL, FLORIDA FOR 2026 G20 SUMMIT",
-      "summary": "In support of comprehensive interagency security operations for the 2026 G20 Summit, NORAD fighter aircraft from the Continental U.S. NORAD Region (CONR) will enforce Federal Aviation Administration (FAA) flight restrictions over Doral, Florida, Dec. 13–14, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581337/temporary-flight-restriction-airspace-announced-over-doral-florida-2026-g20-summit",
-      "publishedAt": "2026-12-11T21:57:34Z"
-    },
-    {
-      "id": "3cc948e08c65f6a2e83d302a",
-      "title": "Oregon National Guard marks 390 years of service with cake-cutting ceremony",
-      "summary": "Oregon National Guard Soldiers, Airmen and state and federal employees gathered Dec. 11, 2026, at the Maj. Gen. George White building in Salem, Ore., to celebrate the National Guard's 390th birthday with a traditional cake-cutting ceremony. Col.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581336/oregon-national-guard-marks-390-years-service-with-cake-cutting-ceremony",
-      "publishedAt": "2026-12-11T21:47:55Z"
-    },
-    {
-      "id": "389bfdbbf4c2e3c62fadcffe",
-      "title": "USACE-Albuquerque District, N.M. Interstate Stream Commission sign updated Acequia Program Model Agreement",
-      "summary": "The U.S. Army Corps of Engineers-Albuquerque District and the New Mexico Interstate Stream Commission signed the updated Acequia Program Model Agreement under Section 1113 of the Water Resources Development Act (WRDA) of 1986 at the New Mexico Roundhouse in Santa Fe, N.M., Dec. 2, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581332/usace-albuquerque-district-nm-interstate-stream-commission-sign-updated-acequia-program-model-agreement",
-      "publishedAt": "2026-12-11T21:20:23Z"
-    },
-    {
-      "id": "ec58756027551e2fd41b2b9f",
-      "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-      "summary": "The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace the U.S. Army’s FIM-92 Stinger missile completing a guided flight test.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
-      "publishedAt": "2026-12-11T15:37:12Z"
-    },
-    {
-      "id": "153a21620ede571652144253",
-      "title": "U.S., German Health Officials Strengthen Cooperation on Infectious Disease Response",
-      "summary": "U.S. military personnel and German public health officials met Dec. 9, 2026, at the Frankfurt Public Health Office to discuss cooperation and emergency response procedures for high-consequence infectious diseases and other public health threats.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581250/us-german-health-officials-strengthen-cooperation-infectious-disease-response",
-      "publishedAt": "2026-12-11T10:15:09Z"
-    },
-    {
-      "id": "19d7a7d29f631ba5bc991aba",
-      "title": "Project Valkyrie: The walking blood bank",
-      "summary": "U.S. Airmen assigned to the 35th Medical Group participated in the first Joint Trauma System Valkyrie Prehospital Course at Misawa Air Base, Japan, Dec. 10-11.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581251/project-valkyrie-walking-blood-bank",
-      "publishedAt": "2026-12-11T07:14:30Z"
-    },
-    {
-      "id": "28f7880ba7e62e7700281349",
-      "title": "USS Milius returns to Yokosuka concluding 305-Day operational deployment supporting Operation Epic Fury",
-      "summary": "Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 11, 2026, following a 10-month patrol in support of multiple Carrier Strike Groups (CSG), including CSG 3 and CSG 5, to the U.S. 5th Fleet and U.S. 7th Fleet areas of operation.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581249/uss-milius-returns-yokosuka-concluding-305-day-operational-deployment-supporting-operation-epic-fury",
-      "publishedAt": "2026-12-11T06:23:27Z"
-    },
-    {
-      "id": "d9e1eb59d9316482e4f5aa42",
-      "title": "U.S. Forces Korea Commander Returns Home to Help Induct Three Trailblazers into North Carolina Military Hall of Firsts",
-      "summary": "Gen. Xavier T. Brunson, commander of United Nations Command, ROK-U.S. Combined Forces Command and U.S. Forces Korea, returned to his home state Dec. 10, 2026, to help induct three military trailblazers into the North Carolina Military Hall of Firsts during a ceremony at the State Archives of North Carolina.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581247/us-forces-korea-commander-returns-home-help-induct-three-trailblazers-into-north-carolina-military-hall-firsts",
-      "publishedAt": "2026-12-11T05:32:49Z"
-    },
-    {
-      "id": "691d26952717deea4e13a217",
-      "title": "OSI, Korean National Police strengthen investigative partnership at Osan",
-      "summary": "U.S. Air Force Office of Special Investigations personnel and Korean National Police investigators took part in a forensic subject matter expert exchange at Osan Air Base, Republic of Korea, Dec. 9, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581246/osi-korean-national-police-strengthen-investigative-partnership-osan",
-      "publishedAt": "2026-12-11T05:27:31Z"
-    },
-    {
-      "id": "0de5209844f9bbf660ab75b1",
-      "title": "Reconnaissance in The Age of Drone Warfare",
-      "summary": "A six day joint reconnaissance and surveillance exercise between New Jersey Army National Guard Soldiers and Marine Corps reservists explores the evolving role of reconnaissance and precision fires in the age of drone warfare.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581243/reconnaissance-age-drone-warfare",
-      "publishedAt": "2026-12-11T03:15:47Z"
-    },
-    {
-      "id": "bee28019038f8792109eff43",
-      "title": "USACE Far East District Concrete Batch Plant: Commitment to Quality and Speed",
-      "summary": "In January. 2026, the concrete batch plant at Camp Humphreys, South Korea became operational. The plant was certified by the U.S. Army Corps of Engineers – Far East District (USACE FED) following a three-day inspection conducted February 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581237/usace-far-east-district-concrete-batch-plant-commitment-quality-and-speed",
-      "publishedAt": "2026-12-11T01:00:13Z"
-    },
-    {
-      "id": "27e93a69f8b90ec68a3e589f",
-      "title": "Blount Island connects Florida’s Atlantic Coast to U.S.-Indonesia defense partnership",
-      "summary": "U.S. and Indonesian Marines marked the planned transfer of assault amphibious vehicles to Indonesia during a Dec. 10 ceremony at Marine Corps Support Facility Blount Island on Florida’s Atlantic Coast.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581236/blount-island-connects-floridas-atlantic-coast-us-indonesia-defense-partnership",
-      "publishedAt": "2026-12-11T00:27:39Z"
     }
   ],
   "nextPage": "pages/page-2.json"
