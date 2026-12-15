@@ -1,123 +1,114 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T05:41:51Z",
+  "generatedAt": "2026-12-15T01:55:09Z",
   "articles": [
     {
-      "id": "3fd62791987790cbd8d4fd2c",
-      "title": "185th ARW's 2026 Airmen of the Year",
-      "summary": "The Iowa Air National Guard’s 185th Air Refueling Wing announced the selection of the 2026 Airmen of the Year.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580759/185th-arws-2026-airmen-year",
-      "publishedAt": "2026-12-04T19:32:38Z"
-    },
-    {
-      "id": "8d40b6c16b6026e5bc6924a8",
-      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
-      "summary": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
-      "publishedAt": "2026-12-04T19:10:10Z"
-    },
-    {
-      "id": "3f9aef52807a315d5ed88b6f",
-      "title": "U.S., Japan, and Australia Advance Maritime Information Warfare Cooperation",
-      "summary": "Representatives from Royal Australian Navy (RAN), Japan Maritime Self-Defense Force (JMSDF) and the U.S. Navy assembled at U.S. Pacific Fleet headquarters for the fourth convening of the Trilateral Maritime Information Warfare Working Group.",
+      "id": "b32630df75e9889e760d03c1",
+      "title": "U.S., Philippine service members strengthen partnerships through community engagement during Exercise Sama Sama 26",
+      "summary": "U.S. and Philippine forces strengthened partnerships during a community engagement at St. Francis Learning Center Foundation Inc., as part of Exercise Sama Sama 2026 in Subic Bay, Philippines, Dec. 3, 2026.",
       "category": "Defense",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580755/us-japan-and-australia-advance-maritime-information-warfare-cooperation",
-      "publishedAt": "2026-12-04T18:52:44Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580802/us-philippine-service-members-strengthen-partnerships-through-community-engagement-during-exercise-sama-sama-26",
+      "publishedAt": "2026-12-06T03:28:58Z"
     },
     {
-      "id": "3026739bad0bf8dd4fbb10d2",
-      "title": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumes responsibility for Camp Smith Training Site",
-      "summary": "New York Army National Guard Command Sgt. Maj. Alfonso Villacres, a Valley Stream resident, assumed responsibility as the senior enlisted leader of Camp Smith Training Site during an Oct. 24 ceremony in Cortlandt Manor.",
+      "id": "c07e08cdfb97033b497f2245",
+      "title": "Delivering Christmas: Sailors bring a piece of home overseas",
+      "summary": "American Sailors and South Korean teammates work together to deliver holiday mail, strengthen morale and sustain fleet readiness........",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580803/delivering-christmas-sailors-bring-piece-home-overseas",
+      "publishedAt": "2026-12-06T02:07:48Z"
+    },
+    {
+      "id": "59c319e40ddbc7b7c811557a",
+      "title": "Carrying More Than Toys: D.C. National Guard and Partners March to Bring Holiday Hope to Hospitalized Children",
+      "summary": "On a crisp Saturday morning in the nation's capital, service members, law enforcement officers and community volunteers strapped on rucksacks loaded with holiday gifts. Before stepping off on the annual Toy Ruck on Dec.",
       "category": "Army",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580752/new-york-army-national-guard-command-sgt-maj-alfonso-villacres-valley-stream-resident-assumes-responsibility-camp-smith-training",
-      "publishedAt": "2026-12-04T18:28:46Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580800/carrying-more-than-toys-dc-national-guard-and-partners-march-bring-holiday-hope-hospitalized-children",
+      "publishedAt": "2026-12-05T21:50:49Z"
     },
     {
-      "id": "4a4ee61987ea8faee0dd1c0d",
-      "title": "Rising waters: Brookville Lake",
-      "summary": "Following significant rainfall across southeastern Indiana in August 2026, the U.S. Army Corps of Engineers Louisville District managed floodwater at Brookville Lake to reduce downstream flood risk and protect lives and property.",
+      "id": "0473ed5d6fa0c47cf2219a54",
+      "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+      "summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
       "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580751/rising-waters-brookville-lake",
-      "publishedAt": "2026-12-04T18:20:50Z"
-    },
-    {
-      "id": "f9cff927022bb7646a8b3286",
-      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580749/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
-      "publishedAt": "2026-12-04T17:57:44Z"
-    },
-    {
-      "id": "b753d3bf9068712f93334712",
-      "title": "VCNO Adm. Kilby Retires, Vice Adm. Wosje to Take Over Duties in Interim",
-      "summary": "A previous version of this story has been updated to correct that Vice Adm. Michael Wosje will handle some of the VCNO duties in the interim. Vice Chief of Naval Operations Adm. James Kilby retired on Friday, vacating the sea service’s second-highest officer position.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
-      "publishedAt": "2026-12-04T17:07:59Z"
-    },
-    {
-      "id": "7bfd196a9729bbd63cdc2fc7",
-      "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
-      "summary": "The Pentagon’s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts.",
-      "category": "Space Force",
       "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
-      "publishedAt": "2026-12-04T16:42:29Z"
+      "sourceUrl": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "publishedAt": "2026-12-05T21:18:11Z"
     },
     {
-      "id": "92289e26c75535884180b3aa",
-      "title": "Army medical maintenance leaders focus on quality, customer support during management review",
-      "summary": "FORT DETRICK, Md. – Leaders from across the U.S. Army Medical Logistics Command’s medical maintenance enterprise gathered at command headquarters Nov. 17-19 to align quality management standards and sharpen operational readiness for the joint force.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580720/army-medical-maintenance-leaders-focus-quality-customer-support-during-management-review",
-      "publishedAt": "2026-12-04T14:39:48Z"
-    },
-    {
-      "id": "18428e7c71c3e5813e3d5663",
-      "title": "U.S. Army air defenders highlight interoperability by design at LANDEURO 2026",
-      "summary": "WIESBADEN, Germany – As aerial threats continue to evolve in scale and complexity, the 10th Army Air and Missile Defense Command is strengthening interoperability with Allies and partners through three interconnected dimensions: human, procedural and technical. This was the focus of the command’s Warrior’s Corner at LANDEURO, Dec. 4.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580719/us-army-air-defenders-highlight-interoperability-design-landeuro-2026",
-      "publishedAt": "2026-12-04T14:32:37Z"
-    },
-    {
-      "id": "2a7928a6eabeea5615043c14",
-      "title": "Disciplined, lethal, relentless: LANDEURO panel underscores NCO role in building ready and resilient teams",
-      "summary": "Senior enlisted leaders from U.S. Army Europe and Africa, NATO Allied Land Command, U.S. Army V Corps, and U.S. Army 7th Army Training Command convened during LANDEURO 2026 to discuss the role that noncommissioned officers play on the modern battlefield.",
+      "id": "c733339810cb86bb628391a1",
+      "title": "NY Air Guard Commander Honors Nation's 8th President on HIs Birthday",
+      "summary": "KINDERHOOK, New York—New York Air National Guard Major General Gary Charlton II paid tribute to Martin Van Buren--the eighth president of the United States— on his 244th birthday in his hometown of Kinderhook, New York on Dec. 5, 2026.",
       "category": "Defense",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580716/disciplined-lethal-relentless-landeuro-panel-underscores-nco-role-building-ready-and-resilient-teams",
-      "publishedAt": "2026-12-04T14:04:22Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580795/ny-air-guard-commander-honors-nations-8th-president-his-birthday",
+      "publishedAt": "2026-12-05T19:16:12Z"
     },
     {
-      "id": "98e998991601af0ed1b4ef9a",
-      "title": "I Keep the Warfighter in the Fight: Hospital Corpsman Third Class Johania Gomez",
-      "summary": "A Sailor serving aboard Navy Medicine Readiness and Training Command Cherry Point joined the U.S. Navy to expand her opportunities beyond her hometown and to achieve a goal of helping others by serving in healthcare.",
+      "id": "46c7f3aa3ed64ccf0f741b4f",
+      "title": "Paratrooper Killed in Non-combatant Accident in Jordan",
+      "summary": "Capt. Aqeel Mooring, a U.S. Army Paratrooper, died on Dec. 3, 2026, following a non-tactical vehicle accident while deployed to Jordan.",
       "category": "Defense",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580710/keep-warfighter-fight-hospital-corpsman-third-class-johania-gomez",
-      "publishedAt": "2026-12-04T12:20:39Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580796/paratrooper-killed-non-combatant-accident-jordan",
+      "publishedAt": "2026-12-05T19:14:07Z"
     },
     {
-      "id": "11c31b6c5348bc11487532a7",
-      "title": "75th U.S. Army Reserve Innovation Command supports U.S. CENTCOM’s JTF Talon Synapse Super Intelligence initiative with regional partners",
-      "summary": "The 75th U.S. Army Reserve Innovation Command provided critical super intelligence and machine learning expertise to accelerate the mission of the newly established Joint Task Force Talon Synapse at U.S. Central Command, Oct. 18-31, 2026, enhancing decision-making speed and operational capabilities for partners in the region.",
+      "id": "4215de631beb7195e89c799b",
+      "title": "Maine National Guard cyber and communications experts strengthen NATO security in Hungary",
+      "summary": "A specialized joint team from the Maine National Guard recently completed an intensive technical training mission to Pápa Air Base in Hungary, providing high-level communication expertise to international partners operating under the NATO Strategic Airlift Capability.",
       "category": "Army",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580706/75th-us-army-reserve-innovation-command-supports-us-centcoms-jtf-talon-synapse-super-intelligence-initiative-with-regional-partners",
-      "publishedAt": "2026-12-04T08:08:04Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580793/maine-national-guard-cyber-and-communications-experts-strengthen-nato-security-hungary",
+      "publishedAt": "2026-12-05T17:58:39Z"
+    },
+    {
+      "id": "702469228a68db105fc5fcba",
+      "title": "Behind the Mobilization: Yearlong Preparation Drives Readiness for Deploying Army Sustainment Command",
+      "summary": "Long before a deploying U.S. Army unit sets foot in an overseas theater, a complex network of planners, trainers and evaluators spends nearly a year building the high-stakes training environment designed to validate its combat readiness.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580791/behind-mobilization-yearlong-preparation-drives-readiness-deploying-army-sustainment-command",
+      "publishedAt": "2026-12-05T17:03:00Z"
+    },
+    {
+      "id": "e9ad40f1296c78d098c94732",
+      "title": "128th ARW Chief Kuspa Reflects on 35 Years of Service, Leadership and Family Legacy",
+      "summary": "Chief Master Sgt. Matthew Kuspa, the 128th Air Refueling Wing Maintenance Group Equipment Maintenance Flight senior enlisted leader, reflects on a 35-year Air National Guard career defined by mentorship, technical discipline and a commitment to mission-ready aircraft.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580790/128th-arw-chief-kuspa-reflects-35-years-service-leadership-and-family-legacy",
+      "publishedAt": "2026-12-05T16:41:56Z"
+    },
+    {
+      "id": "9a5e37b76b070d62fd7d6a12",
+      "title": "U.S. Army Reserve Soldier Killed in Accident in Jordan",
+      "summary": "FOREST PARK, Ga. – Capt. Farrah Sanchez, a U.S. Army Reserve Soldier deployed to Jordan, died Dec. 3, 2026, following a non-tactical vehicle accident. Capt. Sanchez, a medical service officer and social worker with the 326th Medical Detachment in Miami, Florida, was deployed in support of Operation Spartan Shield.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580788/us-army-reserve-soldier-killed-accident-jordan",
+      "publishedAt": "2026-12-05T05:33:06Z"
+    },
+    {
+      "id": "f8927a324c0e1cb2d58b0873",
+      "title": "Growing U.S.-India Maritime Partnership: U.S. Naval Ship Wally Schirra Completes Visit to Kattupalli Shipyard Near Chennai",
+      "summary": "The U.S. Navy’s Military Sealift Command Lewis and Clark-class dry cargo and ammunition ship USNS Wally Schirra (T-AKE 8) departed the Larsen & Toubro (L&T) shipyard in Kattupalli near Chennai, Tamil Nadu, Dec.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580789/growing-us-india-maritime-partnership-us-naval-ship-wally-schirra-completes-visit-kattupalli-shipyard-near-chennai",
+      "publishedAt": "2026-12-05T05:24:39Z"
+    },
+    {
+      "id": "bfeabcaffd984edfe01496de",
+      "title": "US F-16 jet goes down near Strait of Hormuz, Trump says pilot fine Washington: US President Donald Trump said that a US Air Force F-16 pilot whose jet went down near the Strait of Hormuz was “fine” and in “great shape”,",
+      "summary": "US F-16 jet goes down near Strait of Hormuz, Trump says pilot fine Washington: US President Donald Trump said that a US Air Force F-16 pilot whose jet went down near the Strait of Hormuz was “fine” and in “great shape”, but that it was not yet clear whether t OrissaPOST",
+      "category": "Air Force",
+      "sourceName": "OrissaPOST",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZ051b25VSG81YmVjbE9keWduVG9yRlJJZmhDZnY1SUhuSzl4QU56V0JneWJfUFVkbjRvT2dsb2FFY1oyMXQ4VXFaeFVYamNXTEI5LXFLYkVJQTl2NmxPVURCN0Roc0xMUXJNbVIwNVVIUG9waGJ4eG82d2xOdk5JVDJDM09hYzVWUUFPbG1XYjBjMTdId3Nya3U3d2xkSnhNMU83R3pTcnJBcHQ3SThyTDQtN3VoNE9uZHVPWGlmR09rXzlqQ1F0SVBiTmg1RGNNRWRPVWpRdVBGMTFkX1MxdlM3XzRGUUFfVmlVRlZjY0ZIMUlzdVFJX2ZEREw2MjhQWFFNUE1md0I0Sk03UnRNdFBmUldQMHJpdndvV1o3X21ub2J6S1F1anJ5aWRmanVzLUNrakZqSTE3aGM5dkRRZGtrQdIBwwJBVV95cUxOZ051b25VSG81YmVjbE9keWduVG9yRlJJZmhDZnY1SUhuSzl4QU56V0JneWJfUFVkbjRvT2dsb2FFY1oyMXQ4VXFaeFVYamNXTEI5LXFLYkVJQTl2NmxPVURCN0Roc0xMUXJNbVIwNVVIUG9waGJ4eG82d2xOdk5JVDJDM09hYzVWUUFPbG1XYjBjMTdId3Nya3U3d2xkSnhNMU83R3pTcnJBcHQ3SThyTDQtN3VoNE9uZHVPWGlmR09rXzlqQ1F0SVBiTmg1RGNNRWRPVWpRdVBGMTFkX1MxdlM3XzRGUUFfVmlVRlZjY0ZIMUlzdVFJX2ZEREw2MjhQWFFNUE1md0I0Sk03UnRNdFBmUldQMHJpdndvV1o3X21ub2J6S1F1anJ5aWRmanVzLUNrakZqSTE3aGM5dkRRZGtrQQ?oc=5",
+      "publishedAt": "2026-12-05T04:52:37Z"
     }
   ]
 }
