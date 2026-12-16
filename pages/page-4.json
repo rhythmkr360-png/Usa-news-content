@@ -1,7 +1,169 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T11:45:56Z",
+  "generatedAt": "2026-12-16T21:07:33Z",
   "articles": [
+    {
+      "id": "3dced6a19787ea09001982d9",
+      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
+      "summary": "Aircraft carrier USS George Washington (CVN-73) is now operating in the Pacific Ocean off Japan as the carrier makes its way home to Yokosuka following a Middle East deployment.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
+      "publishedAt": "2026-12-08T19:54:27Z"
+    },
+    {
+      "id": "c30509d621b780c5bd24bdf8",
+      "title": "Utah Guard Welcomes Leaders from US Northern Command and NORAD",
+      "summary": "On Nov. 9, 2026, USNORTHCOM and NORAD leaders visited Roland Wright Air Base to meet with Utah National Guard leadership and discuss the Guard’s capabilities, priorities, and support for homeland defense.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580974/utah-guard-welcomes-leaders-us-northern-command-and-norad",
+      "publishedAt": "2026-12-08T19:39:16Z"
+    },
+    {
+      "id": "4bcc8f9b4ce2beb408bb4889",
+      "title": "New York preparing up to 300 more National Guard members to patrol NYC subways",
+      "summary": "500 National Guard members are already deployed to New York City subways. 300 more will be trained if they are needed, the governor said. The post New York preparing up to 300 more National Guard members to patrol NYC subways appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/new-york-national-guard-subway-2026/",
+      "publishedAt": "2026-12-08T19:32:48Z"
+    },
+    {
+      "id": "d913cbd835a7a99ed761dd0b",
+      "title": "U.S. Service Academies, Office of Naval Research To Host Inaugural Drone Competition in New York City",
+      "summary": "The U.S. Naval Academy, U.S. Military Academy, U.S. Air Force Academy, U.S. Coast Guard Academy and U.S Merchant Marine Academy announced today the inaugural Service Academy Drone Competition will take place on Dec. 11 in New York City ahead of the Army-Navy Game on Dec. 12.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580973/us-service-academies-office-naval-research-host-inaugural-drone-competition-new-york-city",
+      "publishedAt": "2026-12-08T19:14:34Z"
+    },
+    {
+      "id": "f4995d529c181bd2b78a7271",
+      "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+      "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+      "publishedAt": "2026-12-08T18:55:00Z"
+    },
+    {
+      "id": "44ad167bb417fe7c62bcc31e",
+      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+      "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that U.S. carriers use, analysts say.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+      "publishedAt": "2026-12-08T17:09:06Z"
+    },
+    {
+      "id": "aa5da51d1e9bfd47ce05e8d7",
+      "title": "GAO Report on Weapon Systems Acquisition",
+      "summary": "The following is the Dec. 3, 2026, Government Accountability Office report, Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals. From the Report The Department of Defense wants to have the most advanced weapon systems—such as aircraft and satellites—in the world.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition",
+      "publishedAt": "2026-12-08T14:58:52Z"
+    },
+    {
+      "id": "a0e581c524e428880af1013d",
+      "title": "U.S. and Philippine Navy bands perform in Subic Bay, Philippines for Exercise Sama Sama 2026",
+      "summary": "U.S. Navy Musician 1st Class talks about a cultural exchange performance during Exercise Sama Sama 2026.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-philippines-exercise-sama-sama-2026",
+      "publishedAt": "2026-12-08T04:45:00Z"
+    },
+    {
+      "id": "ac34a8b7bfc1e72ab55488cc",
+      "title": "USACE Little Rock District conducts emergency drought response for Paris, Arkansas",
+      "summary": "The U.S. Army Corps of Engineers Little Rock District is conducting an emergency pumping operation to help protect the municipal water supply serving approximately 10,000 residents of Paris and surrounding Logan County communities.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580915/usace-little-rock-district-conducts-emergency-drought-response-paris-arkansas",
+      "publishedAt": "2026-12-08T02:43:08Z"
+    },
+    {
+      "id": "3e8d5fda48d12bb5608d3376",
+      "title": "The Randy Oler Memorial Operation Toy Drop",
+      "summary": "FORT BRAGG, N.C. – Operation Toy Drop (officially the Randy Oler Memorial Operation Toy Drop) is an annual, readiness-building Multi-National Force Interoperability (MFI) operation organized by the U.S. Army Civil Affairs and Psychological Operations Command (Airborne) (USACAPOC(A)), a major subordinate command of the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580908/randy-oler-memorial-operation-toy-drop",
+      "publishedAt": "2026-12-08T02:14:40Z"
+    },
+    {
+      "id": "ac8f3364eb328244fcf4e210",
+      "title": "MARFORPAC Band hosts holiday concerts across Oahu",
+      "summary": "The U.S. Marine Corps Forces, Pacific Band launched its annual holiday concert series, Dec. 2, 2026, beginning a month of public performances and community outreach across Oahu, Hawaii.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580913/marforpac-band-hosts-holiday-concerts-across-oahu",
+      "publishedAt": "2026-12-08T01:50:12Z"
+    },
+    {
+      "id": "f07acb6473a4284c97fd5bb3",
+      "title": "Yokosuka corpsman earns achievement medal for off-duty emergency response",
+      "summary": "YOKOSUKA, Japan — Hospital Corpsman 3rd Class Amyla L. Stevenson received the Navy and Marine Corps Achievement Medal during an awards ceremony Nov. 20 at U.S. Naval Hospital Yokosuka (USNH Yokosuka) for responding to two off-duty medical emergencies earlier in 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580914/yokosuka-corpsman-earns-achievement-medal-off-duty-emergency-response",
+      "publishedAt": "2026-12-08T01:43:50Z"
+    },
+    {
+      "id": "26755cc7de32aef30491971b",
+      "title": "Hash retires after 32 years, Carreño takes the reins",
+      "summary": "Rear Adm. Keith Hash relinquished command of Naval Air Warfare Center Weapons Division and retired after more than 32 years of active U.S. Navy service in a ceremony Dec. 3 in China Lake, California.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580907/hash-retires-after-32-years-carreno-takes-reins",
+      "publishedAt": "2026-12-07T22:29:23Z"
+    },
+    {
+      "id": "f1ae076784df417c6474a6ce",
+      "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
+      "summary": "When a planned three-ship B-1B Lancer combat lineup abruptly shifted to a four-ship on short notice, the seamless Total Force Integration (TFI) between the 345th Bomb Squadron (AFRC) and active-duty partners proved critical.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
+      "publishedAt": "2026-12-07T21:56:57Z"
+    },
+    {
+      "id": "695fae2c1c8372b502d99192",
+      "title": "Puerto Rico National Guard service members train to respond to hazardous materials incidents",
+      "summary": "Airmen and Soldiers assigned to the 22nd Chemical Biological Radiological Nuclear Enhanced Response Force Package, Puerto Rico National Guard, trained to recognize and respond to hazardous materials incidents during a 36-hour course at Cayey, Puerto Rico, Nov. 13 - 16, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580902/puerto-rico-national-guard-service-members-train-respond-hazardous-materials-incidents",
+      "publishedAt": "2026-12-07T21:22:38Z"
+    },
+    {
+      "id": "16312f76b12635740cea60b9",
+      "title": "Illinois Army National Guard's 6th Battalion, 54th SFAB Built Partner Capability Throughout the World",
+      "summary": "Story and photos by Sgt. Maria Tapia, 139th Mobile Public Affairs Detachment The Illinois Army National Guard's 6th Battalion, 54th Security Force Assistances Brigade cased its colors at the Rock Island Arsenal Museum on Dec.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580887/illinois-army-national-guards-6th-battalion-54th-sfab-built-partner-capability-throughout-world",
+      "publishedAt": "2026-12-07T20:59:45Z"
+    },
+    {
+      "id": "7e32fe50fc47ae07516f9ec2",
+      "title": "Navajo Code Talker Museum Groundbreaking Ceremony",
+      "summary": "FARMINGTON, N.M. — U.S. Marines joined Navajo Nation leaders, New Mexico state officials, veterans and code talker descendants on Dec.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580886/navajo-code-talker-museum-groundbreaking-ceremony",
+      "publishedAt": "2026-12-07T20:07:49Z"
+    },
+    {
+      "id": "4c559cd208bea69b01d789c8",
+      "title": "U.S. Army Yuma Proving Ground commander keynotes Pearl Harbor remembrance ceremony",
+      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry keynoted an annual Pearl Harbor remembrance ceremony held at Yuma’s American Legion Post 19 on December 7, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580883/us-army-yuma-proving-ground-commander-keynotes-pearl-harbor-remembrance-ceremony",
+      "publishedAt": "2026-12-07T19:23:55Z"
+    },
     {
       "id": "d578011a30d8fabd3d9f48f8",
       "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
@@ -100,69 +262,6 @@
       "sourceName": "NewsBreak: Local News & Alerts",
       "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNZ2lxTVZxY3FDYUtLQ3Z3WVJuZ2x5UThJRm15WWctV2RULU1GUW42dDF1NzVoTldidWRvNVEyTk9PWWNkQlNRN2dhVHlNaU5mcVhZajM2cFBseVVldzVlVDZWSEI1d0h5WWs4blhvTU5xQ3RlOFBrV1N6YXhBTHNkSlZaaG85X25xSlZNaGpsWGhrUTBoNTJVRDZBX1d0SzhDLXJuWjhrZ0R3WDd6VjlvbUEzWkNUX19CT3lYbUtBdUtGZXBYTXpqdG9Lb1hDMEpvSTFrb1NaN0pfejZTU0g5NGpOZk9qUXhBLXpPamRMd3Z5S0JhdTdWclZZaC04c1BGRmp5eTJncVFKajg1Z3JFeFdqT3JLSnc2YTBjVHJqY0VaYkF2RWNZVUlXV2trRl80bThnS0FYU3EydzdtelZTR2NwTTBsQnRsRWJ1WmI1TVpuV0JsTlk3N3VVM3FqbVc0Z0NZR0JFd01PM1F1UHlSdHVQODA3QUZTSDRvczk2M3lLb3Q4ZmJYVGpxVmk4aHdXNUlZNVE3a3NjSzhrT1JkZi1NeldtaFhaV0FSVWZicTdBMmJhZVNNQ1p2MVk?oc=5",
       "publishedAt": "2026-12-07T02:00:51Z"
-    },
-    {
-      "id": "d5176f6c345ca6b3388e4c46",
-      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
-      "publishedAt": "2026-12-06T19:50:21Z"
-    },
-    {
-      "id": "697e70c49815f8fd089d6197",
-      "title": "157th Air Refueling Wing recognizes outstanding performers at annual awards ceremony",
-      "summary": "The 157th Air Refueling Wing recognized its outstanding Airmen and civilian personnel during its annual awards ceremony at Pease Air National Guard Base, New Hampshire, Dec. 6, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580823/157th-air-refueling-wing-recognizes-outstanding-performers-annual-awards-ceremony",
-      "publishedAt": "2026-12-06T19:25:20Z"
-    },
-    {
-      "id": "d15a05177460cfb334210b5e",
-      "title": "Iowa Air National Guard activates 270th Contingency Response Squadron",
-      "summary": "The Iowa Air National Guard activated the 270th Contingency Response Squadron June 27, 2026, at the 185th Air Refueling Wing in Sioux City, Iowa. The squadron gives the wing the ability to rapidly open and operate airfields in support of military operations, humanitarian assistance and disaster relief.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580822/iowa-air-national-guard-activates-270th-contingency-response-squadron",
-      "publishedAt": "2026-12-06T18:50:05Z"
-    },
-    {
-      "id": "edda94ecebea0760901e5358",
-      "title": "From Idaho to the Netherlands: Building partnerships, strengthening readiness",
-      "summary": "Building on more than a decade of international cooperation, Airmen assigned to the Idaho Air National Guard’s 124th Air Support Operations Squadron traveled to Marnewaard, Netherlands, Nov 30-Dec 4 to observe exercise Purple Windmill, a Dutch national joint terminal attack controllers exercise emphasizing realistic training scenarios, air-ground…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580817/idaho-netherlands-building-partnerships-strengthening-readiness",
-      "publishedAt": "2026-12-06T18:39:38Z"
-    },
-    {
-      "id": "8dacc3dac67bf4a31b754cc2",
-      "title": "212th Engineering Installation Squadron Airmen complete Team Chief Academy",
-      "summary": "Members of the 212th Engineering Installation Squadron, Massachusetts Air National Guard, completed the nine-day Lightning Force Academy’s Team Chief Academy course at Otis Air National Guard Base, Massachusetts, Nov. 9-19, 2026.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580813/212th-engineering-installation-squadron-airmen-complete-team-chief-academy",
-      "publishedAt": "2026-12-06T18:05:52Z"
-    },
-    {
-      "id": "826f21473d92343ec43027cd",
-      "title": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2",
-      "summary": "DW News. . Former US Army psychiatrist Nidal Hasan was sentenced to death for killing 13 people at Fort Hood military base in his 2009 attack. Hasan was declared dead around two minutes after he was shot on December 5, 2026. It was the first time since World War II that an execution in the US had been carried out by a firing squad.",
-      "category": "Army",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPREo5MXl5ZEdEMkVpQ2FyX3o1aUdldzhldDgxZWh6RnBoSElWY2hRMm14MnctSDdKOEVfTmFMSG14M1pzQ0NoenFFTjVDZXpLZlJLV1BwSURLTVNRcEFxNzdKalhVRW5HcUJ3empjazNMMDA3WlZaQndtYVNjRERtN01tYk83c2MwUFRyMEswaEExR3pWRjBlbl9SWEZSZ3F1eDE1YVZFbXEtN3R2VnFzUDM2cW9hMDc3QXYteTZ4QXdoemtsSlBzN1lvNzQ2b01YZnlUb1RhN0NaT1B0RUk1Zmt3?oc=5",
-      "publishedAt": "2026-12-06T16:30:14Z"
-    },
-    {
-      "id": "1c55c8fa60b7f2e27fe84f28",
-      "title": "171st Airmen Help Forge New Tradition on Ice",
-      "summary": "Four Airmen from the 171st Air Refueling Wing helped the Pennsylvania Air National Guard capture the inaugural PNGAS Cup with an 8-0 shutout over the Pennsylvania Army National Guard during the Frozen Clash hockey game Nov. 14 at Klick Lewis Arena.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580808/171st-airmen-help-forge-new-tradition-ice",
-      "publishedAt": "2026-12-06T13:17:56Z"
     }
   ]
 }

@@ -1,7 +1,169 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T11:45:56Z",
+  "generatedAt": "2026-12-16T21:07:33Z",
   "articles": [
+    {
+      "id": "44fe88a0440e1f038cbe08ba",
+      "title": "Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney",
+      "summary": "The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/",
+      "publishedAt": "2026-12-10T19:24:41Z"
+    },
+    {
+      "id": "ca180a264ad01a5be00d77cf",
+      "title": "Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
+      "summary": "Senators pressed the U.S. deputy in the Middle East over why an official investigation into a deadly Kuwait attack “contradicts” soldiers who were there. The post Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/kuwait-attack-report-contradict-soldier-testimony/",
+      "publishedAt": "2026-12-10T18:46:30Z"
+    },
+    {
+      "id": "40b370bd1effb5a01f7352f9",
+      "title": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
+      "summary": "Mark Esper, Christine Fox and Kenneth Braithwaite write in this new op-ed that there are key ways the US needs to improve its shipbuilding plans.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
+      "publishedAt": "2026-12-10T18:24:25Z"
+    },
+    {
+      "id": "dfed25afd71b99ad08f09b53",
+      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+      "summary": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "publishedAt": "2026-12-10T18:24:15Z"
+    },
+    {
+      "id": "a505fcb4fdc97b1e9d7efe65",
+      "title": "Markland Locks and Dam auxiliary chamber returns to service following maintenance work",
+      "summary": "The U.S. Army Corps of Engineers Louisville District has completed maintenance work at Markland Locks and Dam, and the auxiliary chamber returned to service Dec. 10.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581183/markland-locks-and-dam-auxiliary-chamber-returns-service-following-maintenance-work",
+      "publishedAt": "2026-12-10T18:03:57Z"
+    },
+    {
+      "id": "768d108ce48128e190af6239",
+      "title": "CASCOM G1 hosts HR University",
+      "summary": "The Adjutant General Corps’ 42A Human Resources Specialists from across the U.S. Army Combined Arms Support Command sharpened their technical skills and built unit cohesion during a quarterly Human Resources University training event Nov. 19.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581186/cascom-g1-hosts-hr-university",
+      "publishedAt": "2026-12-10T17:55:36Z"
+    },
+    {
+      "id": "8bbce72d2104e743e4a9e5c9",
+      "title": "New Black Hawks extend Rainier Dustoff’s rescue reach across Washington",
+      "summary": "The Washington Army National Guard received three HH-60M Black Hawk helicopters to replace its older UH-60L medical evacuation aircraft.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581180/new-black-hawks-extend-rainier-dustoffs-rescue-reach-across-washington",
+      "publishedAt": "2026-12-10T17:41:40Z"
+    },
+    {
+      "id": "8b9ed32d48ecd8d92ad8b92e",
+      "title": "Michigan Army National Guard, USTRANSCOM J2 Formalize Intelligence Partnership",
+      "summary": "The Michigan Army National Guard and U.S. Transportation Command’s Directorate of Intelligence (J2) formalized a new partnership Oct. 26, 2026, under the Federated Intelligence Program.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581176/michigan-army-national-guard-ustranscom-j2-formalize-intelligence-partnership",
+      "publishedAt": "2026-12-10T17:09:24Z"
+    },
+    {
+      "id": "f5bb257468bc0082131f75c5",
+      "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
+      "summary": "Chief of Naval Operations Adm. Daryl Caudle announced Thursday that the Navy would stand up a new numbered fleet. U.S. 9th Fleet, announced in a video released Thursday, will take over the mission of Task Force 114, which includes the tactical control of the Atlantic Ohio-class ballistic missile submarines.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
+      "publishedAt": "2026-12-10T17:00:40Z"
+    },
+    {
+      "id": "522ae324be53f4ac07868b2c",
+      "title": "US, German Navy strengthen readiness through joint aviation life support systems training",
+      "summary": "The Naval Aircrew Systems program office (PMA-202), in coordination with the Maritime Patrol and Reconnaissance Aircraft program office (PMA-290), recently completed a three-day aviation life support systems training event for German Navy personnel stationed at Nordholz Naval Airbase, in Lower Saxony, Germany. Led by the joint U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581165/us-german-navy-strengthen-readiness-through-joint-aviation-life-support-systems-training",
+      "publishedAt": "2026-12-10T15:36:00Z"
+    },
+    {
+      "id": "01e0706b4fa74e0737215ec4",
+      "title": "Report to Congress on U.S. Nuclear Weapons Tests",
+      "summary": "The following is the Dec. 8, 2026, Congressional Research Service report, U.S. Nuclear Weapons Tests. From the Report The United States has observed a voluntary moratorium on nuclear explosive testing since 1992. At the same time, it has maintained the ability to resume such tests at the Nevada National Security Site (NNSS).",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2",
+      "publishedAt": "2026-12-10T14:13:57Z"
+    },
+    {
+      "id": "281c093fd9983dcaedc4d6b5",
+      "title": "Military leaders share leadership lessons with students at St. Benedict’s Preparatory School during Army–Navy week",
+      "summary": "NEWARK, N.J. — Military officers representing the U.S. Army, U.S. Marine Corps and U.S. Navy participated in a leadership panel at St. Benedict’s Preparatory School in Newark, New Jersey, Dec. 8, sharing their military experiences, leadership perspectives and life lessons with approximately 500 students.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581130/military-leaders-share-leadership-lessons-with-students-st-benedicts-preparatory-school-during-army-navy-week",
+      "publishedAt": "2026-12-10T01:58:06Z"
+    },
+    {
+      "id": "da6ec0151993f84cda752715",
+      "title": "Army HR specialist supports unit readiness through administrative precision",
+      "summary": "U.S. Army Sgt. Crystal Salinas, a human resources specialist from Visalia, California, is currently deployed to Naval Station Guantanamo Bay, Cuba, with Headquarters and Headquarters Detachment, 11th Transportation Battalion, 7th Transportation Brigade out of Norfolk, Virginia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581098/army-hr-specialist-supports-unit-readiness-through-administrative-precision",
+      "publishedAt": "2026-12-09T22:29:22Z"
+    },
+    {
+      "id": "74270302f5250b02d8533b38",
+      "title": "11th Transportation Battalion movement control NCO drives mission readiness for JTF-SG",
+      "summary": "U.S. Army Sgt. 1st Class Nelson Escuderojara, a motor transport operator from Atlanta, Georgia, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 11th Transportation Battalion out of Virginia Beach, Virginia.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581097/11th-transportation-battalion-movement-control-nco-drives-mission-readiness-jtf-sg",
+      "publishedAt": "2026-12-09T22:28:58Z"
+    },
+    {
+      "id": "caee6ee51aca066ce5cf6802",
+      "title": "Army NCO drives mission readiness through mentorship",
+      "summary": "U.S. Army Sgt. Desmond Smith, a transportation management coordinator from Chicago, Illinois, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 7th Transportation Brigade out of Fort Eustis, Virginia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581101/army-nco-drives-mission-readiness-through-mentorship",
+      "publishedAt": "2026-12-09T22:26:31Z"
+    },
+    {
+      "id": "438b423f5bed15f92d66a76d",
+      "title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
+      "summary": "The official said the US retains “capabilities” to support Ukraine and learn their hard-won battlefield lessons.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/",
+      "publishedAt": "2026-12-09T21:36:19Z"
+    },
+    {
+      "id": "94f83649453b23c7234025ad",
+      "title": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United Sta",
+      "summary": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United States to investigate the incident. #Cuba #Havana #Flight #Pilot #EEUU Facebook",
+      "category": "Air Force",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkp1dkx2X3JwVng1bUU5TTlsZVlrU1haSjZvaFBKT0VyMExBMnpta3FTTjdjeW5mYUJ6QjZsMWVROVpEOEw2TFFQWVZtMXdHR3doS3pVY0IxWUIxZndmNmRyLUFBbTcwTERYOGVOcmo4N3BLUXNydmtoVDZEVG9pZWtDb0piZTQwdHlUR1JjWXo0cEVwUjJ5bFZCNkJGaDlOQ1d2N3N1VGlBRHlDR2J3MDU2NWxkSXdNZUdKSW1mVzBUTFRjX3pOZU0xWFVLQlhuLWVzZ3MzQm5Za25TR0RHVQ?oc=5",
+      "publishedAt": "2026-12-09T21:34:10Z"
+    },
+    {
+      "id": "f40164f4df00b18cd101bc93",
+      "title": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+      "summary": "\"Incorrect targeting\" and the \"fog of conflict\" have been adopted by the Pentagon to describe Monday's friendly-fire incident in which a U.S. F-16 was shot down by another U.S. aircraft.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+      "publishedAt": "2026-12-09T21:26:21Z"
+    },
     {
       "id": "04b7f7f964fa5eec21307b4b",
       "title": "US Navy to eliminate ‘most’ post-shakedown availability for Virginia-class subs",
@@ -199,168 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
       "publishedAt": "2026-12-08T20:33:00Z"
-    },
-    {
-      "id": "3dced6a19787ea09001982d9",
-      "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
-      "summary": "Aircraft carrier USS George Washington (CVN-73) is now operating in the Pacific Ocean off Japan as the carrier makes its way home to Yokosuka following a Middle East deployment.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
-      "publishedAt": "2026-12-08T19:54:27Z"
-    },
-    {
-      "id": "c30509d621b780c5bd24bdf8",
-      "title": "Utah Guard Welcomes Leaders from US Northern Command and NORAD",
-      "summary": "On Nov. 9, 2026, USNORTHCOM and NORAD leaders visited Roland Wright Air Base to meet with Utah National Guard leadership and discuss the Guard’s capabilities, priorities, and support for homeland defense.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580974/utah-guard-welcomes-leaders-us-northern-command-and-norad",
-      "publishedAt": "2026-12-08T19:39:16Z"
-    },
-    {
-      "id": "4bcc8f9b4ce2beb408bb4889",
-      "title": "New York preparing up to 300 more National Guard members to patrol NYC subways",
-      "summary": "500 National Guard members are already deployed to New York City subways. 300 more will be trained if they are needed, the governor said. The post New York preparing up to 300 more National Guard members to patrol NYC subways appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/new-york-national-guard-subway-2026/",
-      "publishedAt": "2026-12-08T19:32:48Z"
-    },
-    {
-      "id": "d913cbd835a7a99ed761dd0b",
-      "title": "U.S. Service Academies, Office of Naval Research To Host Inaugural Drone Competition in New York City",
-      "summary": "The U.S. Naval Academy, U.S. Military Academy, U.S. Air Force Academy, U.S. Coast Guard Academy and U.S Merchant Marine Academy announced today the inaugural Service Academy Drone Competition will take place on Dec. 11 in New York City ahead of the Army-Navy Game on Dec. 12.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580973/us-service-academies-office-naval-research-host-inaugural-drone-competition-new-york-city",
-      "publishedAt": "2026-12-08T19:14:34Z"
-    },
-    {
-      "id": "f4995d529c181bd2b78a7271",
-      "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
-      "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
-      "publishedAt": "2026-12-08T18:55:00Z"
-    },
-    {
-      "id": "44ad167bb417fe7c62bcc31e",
-      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
-      "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that U.S. carriers use, analysts say.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-      "publishedAt": "2026-12-08T17:09:06Z"
-    },
-    {
-      "id": "aa5da51d1e9bfd47ce05e8d7",
-      "title": "GAO Report on Weapon Systems Acquisition",
-      "summary": "The following is the Dec. 3, 2026, Government Accountability Office report, Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals. From the Report The Department of Defense wants to have the most advanced weapon systems—such as aircraft and satellites—in the world.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition",
-      "publishedAt": "2026-12-08T14:58:52Z"
-    },
-    {
-      "id": "a0e581c524e428880af1013d",
-      "title": "U.S. and Philippine Navy bands perform in Subic Bay, Philippines for Exercise Sama Sama 2026",
-      "summary": "U.S. Navy Musician 1st Class talks about a cultural exchange performance during Exercise Sama Sama 2026.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-philippines-exercise-sama-sama-2026",
-      "publishedAt": "2026-12-08T04:45:00Z"
-    },
-    {
-      "id": "ac34a8b7bfc1e72ab55488cc",
-      "title": "USACE Little Rock District conducts emergency drought response for Paris, Arkansas",
-      "summary": "The U.S. Army Corps of Engineers Little Rock District is conducting an emergency pumping operation to help protect the municipal water supply serving approximately 10,000 residents of Paris and surrounding Logan County communities.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580915/usace-little-rock-district-conducts-emergency-drought-response-paris-arkansas",
-      "publishedAt": "2026-12-08T02:43:08Z"
-    },
-    {
-      "id": "3e8d5fda48d12bb5608d3376",
-      "title": "The Randy Oler Memorial Operation Toy Drop",
-      "summary": "FORT BRAGG, N.C. – Operation Toy Drop (officially the Randy Oler Memorial Operation Toy Drop) is an annual, readiness-building Multi-National Force Interoperability (MFI) operation organized by the U.S. Army Civil Affairs and Psychological Operations Command (Airborne) (USACAPOC(A)), a major subordinate command of the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580908/randy-oler-memorial-operation-toy-drop",
-      "publishedAt": "2026-12-08T02:14:40Z"
-    },
-    {
-      "id": "ac8f3364eb328244fcf4e210",
-      "title": "MARFORPAC Band hosts holiday concerts across Oahu",
-      "summary": "The U.S. Marine Corps Forces, Pacific Band launched its annual holiday concert series, Dec. 2, 2026, beginning a month of public performances and community outreach across Oahu, Hawaii.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580913/marforpac-band-hosts-holiday-concerts-across-oahu",
-      "publishedAt": "2026-12-08T01:50:12Z"
-    },
-    {
-      "id": "f07acb6473a4284c97fd5bb3",
-      "title": "Yokosuka corpsman earns achievement medal for off-duty emergency response",
-      "summary": "YOKOSUKA, Japan — Hospital Corpsman 3rd Class Amyla L. Stevenson received the Navy and Marine Corps Achievement Medal during an awards ceremony Nov. 20 at U.S. Naval Hospital Yokosuka (USNH Yokosuka) for responding to two off-duty medical emergencies earlier in 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580914/yokosuka-corpsman-earns-achievement-medal-off-duty-emergency-response",
-      "publishedAt": "2026-12-08T01:43:50Z"
-    },
-    {
-      "id": "26755cc7de32aef30491971b",
-      "title": "Hash retires after 32 years, Carreño takes the reins",
-      "summary": "Rear Adm. Keith Hash relinquished command of Naval Air Warfare Center Weapons Division and retired after more than 32 years of active U.S. Navy service in a ceremony Dec. 3 in China Lake, California.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580907/hash-retires-after-32-years-carreno-takes-reins",
-      "publishedAt": "2026-12-07T22:29:23Z"
-    },
-    {
-      "id": "f1ae076784df417c6474a6ce",
-      "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
-      "summary": "When a planned three-ship B-1B Lancer combat lineup abruptly shifted to a four-ship on short notice, the seamless Total Force Integration (TFI) between the 345th Bomb Squadron (AFRC) and active-duty partners proved critical.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
-      "publishedAt": "2026-12-07T21:56:57Z"
-    },
-    {
-      "id": "695fae2c1c8372b502d99192",
-      "title": "Puerto Rico National Guard service members train to respond to hazardous materials incidents",
-      "summary": "Airmen and Soldiers assigned to the 22nd Chemical Biological Radiological Nuclear Enhanced Response Force Package, Puerto Rico National Guard, trained to recognize and respond to hazardous materials incidents during a 36-hour course at Cayey, Puerto Rico, Nov. 13 - 16, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580902/puerto-rico-national-guard-service-members-train-respond-hazardous-materials-incidents",
-      "publishedAt": "2026-12-07T21:22:38Z"
-    },
-    {
-      "id": "16312f76b12635740cea60b9",
-      "title": "Illinois Army National Guard's 6th Battalion, 54th SFAB Built Partner Capability Throughout the World",
-      "summary": "Story and photos by Sgt. Maria Tapia, 139th Mobile Public Affairs Detachment The Illinois Army National Guard's 6th Battalion, 54th Security Force Assistances Brigade cased its colors at the Rock Island Arsenal Museum on Dec.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580887/illinois-army-national-guards-6th-battalion-54th-sfab-built-partner-capability-throughout-world",
-      "publishedAt": "2026-12-07T20:59:45Z"
-    },
-    {
-      "id": "7e32fe50fc47ae07516f9ec2",
-      "title": "Navajo Code Talker Museum Groundbreaking Ceremony",
-      "summary": "FARMINGTON, N.M. — U.S. Marines joined Navajo Nation leaders, New Mexico state officials, veterans and code talker descendants on Dec.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580886/navajo-code-talker-museum-groundbreaking-ceremony",
-      "publishedAt": "2026-12-07T20:07:49Z"
-    },
-    {
-      "id": "4c559cd208bea69b01d789c8",
-      "title": "U.S. Army Yuma Proving Ground commander keynotes Pearl Harbor remembrance ceremony",
-      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry keynoted an annual Pearl Harbor remembrance ceremony held at Yuma’s American Legion Post 19 on December 7, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580883/us-army-yuma-proving-ground-commander-keynotes-pearl-harbor-remembrance-ceremony",
-      "publishedAt": "2026-12-07T19:23:55Z"
     }
   ],
   "nextPage": "page-4.json"

@@ -1,7 +1,169 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T11:45:56Z",
+  "generatedAt": "2026-12-16T21:07:33Z",
   "articles": [
+    {
+      "id": "a213a4de1f3fb1444e515fb2",
+      "title": "NORAD TO CONDUCT LONG-PLANNED AIR DEFENSE EXERCISE IN NATIONAL CAPITAL REGION",
+      "summary": "The North American Aerospace Defense Command (NORAD) will conduct Exercise FALCON VIRGO, a long-planned monthly live-fly air defense exercise on Dec.16, 2026, between midnight and 2 a.m. EST in the National Capital Region.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581452/norad-conduct-long-planned-air-defense-exercise-national-capital-region",
+      "publishedAt": "2026-12-14T23:35:16Z"
+    },
+    {
+      "id": "36da0d9e71e232c05ec1e191",
+      "title": "U.S. Army Central & Third Army Hosts Community Open House",
+      "summary": "U.S. Army Central & Third Army welcomed local and state community officials and partners during an open house on Saturday, Dec. 12, highlighting the relationship between “Patton’s Own” and the Sumter community.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581439/us-army-central-third-army-hosts-community-open-house",
+      "publishedAt": "2026-12-14T22:52:31Z"
+    },
+    {
+      "id": "c0829c9f5e587e5a973a4363",
+      "title": "The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working",
+      "summary": "A Government Accountability Office report found that the Pentagon has few concrete objectives in its southern border mission and fewer metrics to gauge its progress towards achieving them. The post The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/military-southern-border-mission-success/",
+      "publishedAt": "2026-12-14T22:38:52Z"
+    },
+    {
+      "id": "f551545803344542b2fbe9c7",
+      "title": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumes responsibility for Alpha Company 119th Division Sustainment Support Battalion",
+      "summary": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumed responsibility as the senior enlisted leader for Alpha Company, 119th Division Sustainment Support Battalion, during a Dec. 12 ceremony at the Staten Island Armory.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581448/new-york-army-national-guard-1st-sgt-pedro-quinones-henrietta-resident-assumes-responsibility-alpha-company-119th-division-sustainment",
+      "publishedAt": "2026-12-14T22:37:24Z"
+    },
+    {
+      "id": "23d0587749206bc2ed9e9990",
+      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
+      "summary": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
+      "publishedAt": "2026-12-14T21:58:25Z"
+    },
+    {
+      "id": "349f69f82954e3c86e1e52af",
+      "title": "Maxwell first sergeant receives Bronze Star for deployed service",
+      "summary": "U.S. Air Force Master Sgt. Scott E. Brakefield received the Bronze Star Medal during a presentation at Maxwell Air Force Base, Alabama, Dec. 8, 2026, for meritorious achievement while deployed to the U.S. Central Command area of responsibility.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581440/maxwell-first-sergeant-receives-bronze-star-deployed-service",
+      "publishedAt": "2026-12-14T21:09:21Z"
+    },
+    {
+      "id": "082cc112337920f07b38387d",
+      "title": "TACOM teammate spotlight: Lloyd Burns, award-winning auditor and athlete",
+      "summary": "In the gym and at the office, Lloyd Burns maximizes efficiency and tries to “keep the small problems small.” It’s an approach that led to a silver medal at the 2026 Adaptive CrossFit Games and one of the Army’s top risk management honors. In October, Burns received the Superior Risk Management and Internal Control Program Support Award.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581435/tacom-teammate-spotlight-lloyd-burns-award-winning-auditor-and-athlete",
+      "publishedAt": "2026-12-14T20:30:55Z"
+    },
+    {
+      "id": "8dab79e6cf44747f8f78e831",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
+      "publishedAt": "2026-12-14T19:00:33Z"
+    },
+    {
+      "id": "c6d6e1482b013f2458ca0c6a",
+      "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
+      "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
+      "publishedAt": "2026-12-14T17:16:49Z"
+    },
+    {
+      "id": "8fde3441097964d6eed80443",
+      "title": "The Pentagon’s next base needs more than land",
+      "summary": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
+      "publishedAt": "2026-12-14T17:09:57Z"
+    },
+    {
+      "id": "283fdfe38e1d1b0e535a67f6",
+      "title": "Buzz off: US Army wants uniforms to repel insects",
+      "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
+      "publishedAt": "2026-12-14T15:56:37Z"
+    },
+    {
+      "id": "a2e38b4bbb445bd2bc859ebb",
+      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+      "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+      "publishedAt": "2026-12-14T11:34:35Z"
+    },
+    {
+      "id": "b6b5b7161b21a21d836c723a",
+      "title": "A Soldiers' Holiday Tip",
+      "summary": "However, that isn't the case for everyone. Let’s take Spc. Riley Fischer for example, a Soldier with the South Carolina National Guard and currently deployed to the District of Columbia (DC) in support of the Safe and Beautiful mission.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581374/soldiers-holiday-tip",
+      "publishedAt": "2026-12-13T21:50:55Z"
+    },
+    {
+      "id": "84f0fc4bf45b6a7604e00f34",
+      "title": "Colonel Brian Cooper Receives Bronze Star Medal",
+      "summary": "ATLANTIC CITY AIR NATIONAL GUARD BASE, N.J. -- U.S. Air Force Colonel Brian T. Cooper, Deputy Commander of the 177th Fighter Wing, received the Bronze Star Medal at the Atlantic City Air National Guard Base, New Jersey, Dec. 12, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581372/colonel-brian-cooper-receives-bronze-star-medal",
+      "publishedAt": "2026-12-13T21:09:28Z"
+    },
+    {
+      "id": "8c4b717afd050048c61295f7",
+      "title": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Hard",
+      "summary": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Harder for Them to Do Exactly That NewsBreak: Local News & Alerts",
+      "category": "Marine Corps",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gVBVV95cUxNQjJxN3FxenVTZVhzY2dESTFEb2F2Unc0cmlzYkZseHMzVmhtRmFDXzhiZkRyeUVRVTNrT3Y4bjdjTEdlZ1NVOTJha3BsRGppeUxVYUlDd2ROWDNQOGczTEpzak94bFZUWm13YjUzRFdNSmxod2JtdnJtYXBsV1hRTGNkbXctMU9VZm5GVXRidEtCNnVIUTRzdnl5SlgwODBNNWdWeEhQZE56YXMybC1lZ0FxWUIyZTFTMWRqMGFqTDUtMUp3Z2ZLQW5SZ3JjcG5kbWQyeVU1ajV1ZGlYeTR3dnpZc2o0WGVCem5OZzFDZm9hQzE2eGhKckVuTXpTczJFMGd5am9fam1WMk44eHVHRl9COWxjOHp4VFgtai1wSHdjZDRnUjQwODhjN21rXzM5TlRFZTZjUXJwNWtQaVBVVXl3UDE2SmlkQ1RiZGdnbmpkd1ZqbWlfSnhlMDFyTVotUGxEYUtzclVIUUY4cjRoeUFUaHRYZzJsOVRtdTdOZ3BiaG5jdThEM3B3T3pTYTZ0NllTb1pHZkNmNTZUWmVtLUdiSDBNVGs1WTNqRUNCXzFyY1VIQlR4dnBYb1U1d29NLUdVUElwb3FuUnFGemNoTGNZdzdnTjBBdzBINHctU0FSTENaOE5hUlg3bzBPU0tocUliczYyOW5xRzdGb0o3Qk5tUXFCT2dmcDVycjNScEpwcVVjbEVfdWI3MFY3NFZlaTFNMXlEYl9IYmpSRW1xb1FGdW00a1RlVWstZFZkZ0k2SGdJTUd0M0ZCYks2czlJVzVBTXRrcEpnbGpOYWE0MHEyejRjaUVDemp5ak9fd0VCeUlzam9CLWlaN2VVbGIxOHRWQlJ4SVJLNWNDS09BWlBGT2o2QldJT1p6WlBTRHVNY242TzVmSlEybXpmOGNyNTFnM1N4ZXJhUGxoUG83bHVVUW83T0EyV2FELTN3Q0ZGZWJNZFBmNFRZczRSSW1zN0FkYmh5TVBNUQ?oc=5",
+      "publishedAt": "2026-12-13T06:42:23Z"
+    },
+    {
+      "id": "b36e37554274484f3139455a",
+      "title": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Hard",
+      "summary": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Harder for Them to Do Exactly That NewsBreak: Local News & Alerts",
+      "category": "Marine Corps",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQZVpMdnpVR0VEZVF3VWlRd1VabW9EUU1vT25IOHQ0RE5VZW5oX2dodm9oaFYzQ19nbW1jNmtTRmZXWmNCRUNySmk2aDhzenFXeWRqb3hHX0VlSWRKNVk1R0p3VmNVbVR0OE11VTJyRUJ2SUV1LVlPYl83Y0RBT3JnaW5uTlllY2ZiRm50OGpLcWU1NzZSQ0ZSWWsyV3p5N3lWYVV0bHFKSndVX0o3YkdDd09hUTJvZExCaVA2ZkJQVFhhTlFwczRhNHNTa3FsR0Q5VmZiUS1nOG1LN3FFUHJxNGRPUFBRNGRzeEMtMUNUT2Eta1BJcWxpT0NGTExiV280UjBwT2tsQzAteHczZGFhM3JiNjR1Q0tJZVJYalRMTkhubEFQRVpFUW44LVJhR1Ffa1QycFhqQ2hJakRSTzJpaHZFcTlrVUFFRm9ZQWpoVFdrTktZdFRHY1U5blZzbDd1Nm5RaDJNY3JIRTlObEpDNHNLTGRTQUtfeHlHYXF5aDZpY2ZHS1MteFNoMFZLbE5IaDVDMU44dUtVbVdnWDNKTHJuczFvUU04d2swR1E1NUREVnJDbEs2OA?oc=5",
+      "publishedAt": "2026-12-13T06:25:49Z"
+    },
+    {
+      "id": "0b01e8cced7944675fb75e1a",
+      "title": "OCD 75 strengthens operational readiness across the Indo-Pacific",
+      "summary": "Operation Christmas Drop 75 provides U.S. Air Force aircrews and international partners with a unique training environment to enhance low-cost, low-altitude airdrop proficiency, expeditionary capabilities and multinational interoperability while delivering humanitarian assistance to remote island communities across Micronesia.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581358/ocd-75-strengthens-operational-readiness-across-indo-pacific",
+      "publishedAt": "2026-12-13T04:33:48Z"
+    },
+    {
+      "id": "c987b37e44af771fecc4376f",
+      "title": "New York Army National Guard 1st Sgt. Scott Humphrey, a Nyack resident, assumes responsibility for signal battalion's headquarters company",
+      "summary": "New York Army National Guard 1st Sgt. Scott Humphrey, a Nyack resident, assumed responsibility as the senior enlisted leader of Headquarters and Headquarters Company, 101st Expeditionary Signal Battalion, during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581357/new-york-army-national-guard-1st-sgt-scott-humphrey-nyack-resident-assumes-responsibility-signal-battalions-headquarters-company",
+      "publishedAt": "2026-12-13T00:52:44Z"
+    },
     {
       "id": "72c4b071aee71285efb72caa",
       "title": "NAVELSG Cargo Handlers Inspire Next Generation of Warfighters at Army-Navy STEM Day",
@@ -199,168 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
       "publishedAt": "2026-12-10T19:41:56Z"
-    },
-    {
-      "id": "44fe88a0440e1f038cbe08ba",
-      "title": "Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney",
-      "summary": "The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/",
-      "publishedAt": "2026-12-10T19:24:41Z"
-    },
-    {
-      "id": "ca180a264ad01a5be00d77cf",
-      "title": "Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
-      "summary": "Senators pressed the U.S. deputy in the Middle East over why an official investigation into a deadly Kuwait attack “contradicts” soldiers who were there. The post Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/kuwait-attack-report-contradict-soldier-testimony/",
-      "publishedAt": "2026-12-10T18:46:30Z"
-    },
-    {
-      "id": "40b370bd1effb5a01f7352f9",
-      "title": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
-      "summary": "Mark Esper, Christine Fox and Kenneth Braithwaite write in this new op-ed that there are key ways the US needs to improve its shipbuilding plans.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
-      "publishedAt": "2026-12-10T18:24:25Z"
-    },
-    {
-      "id": "dfed25afd71b99ad08f09b53",
-      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
-      "summary": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
-      "publishedAt": "2026-12-10T18:24:15Z"
-    },
-    {
-      "id": "a505fcb4fdc97b1e9d7efe65",
-      "title": "Markland Locks and Dam auxiliary chamber returns to service following maintenance work",
-      "summary": "The U.S. Army Corps of Engineers Louisville District has completed maintenance work at Markland Locks and Dam, and the auxiliary chamber returned to service Dec. 10.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581183/markland-locks-and-dam-auxiliary-chamber-returns-service-following-maintenance-work",
-      "publishedAt": "2026-12-10T18:03:57Z"
-    },
-    {
-      "id": "768d108ce48128e190af6239",
-      "title": "CASCOM G1 hosts HR University",
-      "summary": "The Adjutant General Corps’ 42A Human Resources Specialists from across the U.S. Army Combined Arms Support Command sharpened their technical skills and built unit cohesion during a quarterly Human Resources University training event Nov. 19.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581186/cascom-g1-hosts-hr-university",
-      "publishedAt": "2026-12-10T17:55:36Z"
-    },
-    {
-      "id": "8bbce72d2104e743e4a9e5c9",
-      "title": "New Black Hawks extend Rainier Dustoff’s rescue reach across Washington",
-      "summary": "The Washington Army National Guard received three HH-60M Black Hawk helicopters to replace its older UH-60L medical evacuation aircraft.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581180/new-black-hawks-extend-rainier-dustoffs-rescue-reach-across-washington",
-      "publishedAt": "2026-12-10T17:41:40Z"
-    },
-    {
-      "id": "8b9ed32d48ecd8d92ad8b92e",
-      "title": "Michigan Army National Guard, USTRANSCOM J2 Formalize Intelligence Partnership",
-      "summary": "The Michigan Army National Guard and U.S. Transportation Command’s Directorate of Intelligence (J2) formalized a new partnership Oct. 26, 2026, under the Federated Intelligence Program.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581176/michigan-army-national-guard-ustranscom-j2-formalize-intelligence-partnership",
-      "publishedAt": "2026-12-10T17:09:24Z"
-    },
-    {
-      "id": "f5bb257468bc0082131f75c5",
-      "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
-      "summary": "Chief of Naval Operations Adm. Daryl Caudle announced Thursday that the Navy would stand up a new numbered fleet. U.S. 9th Fleet, announced in a video released Thursday, will take over the mission of Task Force 114, which includes the tactical control of the Atlantic Ohio-class ballistic missile submarines.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
-      "publishedAt": "2026-12-10T17:00:40Z"
-    },
-    {
-      "id": "522ae324be53f4ac07868b2c",
-      "title": "US, German Navy strengthen readiness through joint aviation life support systems training",
-      "summary": "The Naval Aircrew Systems program office (PMA-202), in coordination with the Maritime Patrol and Reconnaissance Aircraft program office (PMA-290), recently completed a three-day aviation life support systems training event for German Navy personnel stationed at Nordholz Naval Airbase, in Lower Saxony, Germany. Led by the joint U.S.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581165/us-german-navy-strengthen-readiness-through-joint-aviation-life-support-systems-training",
-      "publishedAt": "2026-12-10T15:36:00Z"
-    },
-    {
-      "id": "01e0706b4fa74e0737215ec4",
-      "title": "Report to Congress on U.S. Nuclear Weapons Tests",
-      "summary": "The following is the Dec. 8, 2026, Congressional Research Service report, U.S. Nuclear Weapons Tests. From the Report The United States has observed a voluntary moratorium on nuclear explosive testing since 1992. At the same time, it has maintained the ability to resume such tests at the Nevada National Security Site (NNSS).",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2",
-      "publishedAt": "2026-12-10T14:13:57Z"
-    },
-    {
-      "id": "281c093fd9983dcaedc4d6b5",
-      "title": "Military leaders share leadership lessons with students at St. Benedict’s Preparatory School during Army–Navy week",
-      "summary": "NEWARK, N.J. — Military officers representing the U.S. Army, U.S. Marine Corps and U.S. Navy participated in a leadership panel at St. Benedict’s Preparatory School in Newark, New Jersey, Dec. 8, sharing their military experiences, leadership perspectives and life lessons with approximately 500 students.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581130/military-leaders-share-leadership-lessons-with-students-st-benedicts-preparatory-school-during-army-navy-week",
-      "publishedAt": "2026-12-10T01:58:06Z"
-    },
-    {
-      "id": "da6ec0151993f84cda752715",
-      "title": "Army HR specialist supports unit readiness through administrative precision",
-      "summary": "U.S. Army Sgt. Crystal Salinas, a human resources specialist from Visalia, California, is currently deployed to Naval Station Guantanamo Bay, Cuba, with Headquarters and Headquarters Detachment, 11th Transportation Battalion, 7th Transportation Brigade out of Norfolk, Virginia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581098/army-hr-specialist-supports-unit-readiness-through-administrative-precision",
-      "publishedAt": "2026-12-09T22:29:22Z"
-    },
-    {
-      "id": "74270302f5250b02d8533b38",
-      "title": "11th Transportation Battalion movement control NCO drives mission readiness for JTF-SG",
-      "summary": "U.S. Army Sgt. 1st Class Nelson Escuderojara, a motor transport operator from Atlanta, Georgia, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 11th Transportation Battalion out of Virginia Beach, Virginia.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581097/11th-transportation-battalion-movement-control-nco-drives-mission-readiness-jtf-sg",
-      "publishedAt": "2026-12-09T22:28:58Z"
-    },
-    {
-      "id": "caee6ee51aca066ce5cf6802",
-      "title": "Army NCO drives mission readiness through mentorship",
-      "summary": "U.S. Army Sgt. Desmond Smith, a transportation management coordinator from Chicago, Illinois, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 7th Transportation Brigade out of Fort Eustis, Virginia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581101/army-nco-drives-mission-readiness-through-mentorship",
-      "publishedAt": "2026-12-09T22:26:31Z"
-    },
-    {
-      "id": "438b423f5bed15f92d66a76d",
-      "title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
-      "summary": "The official said the US retains “capabilities” to support Ukraine and learn their hard-won battlefield lessons.",
-      "category": "Army",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/",
-      "publishedAt": "2026-12-09T21:36:19Z"
-    },
-    {
-      "id": "94f83649453b23c7234025ad",
-      "title": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United Sta",
-      "summary": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United States to investigate the incident. #Cuba #Havana #Flight #Pilot #EEUU Facebook",
-      "category": "Air Force",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkp1dkx2X3JwVng1bUU5TTlsZVlrU1haSjZvaFBKT0VyMExBMnpta3FTTjdjeW5mYUJ6QjZsMWVROVpEOEw2TFFQWVZtMXdHR3doS3pVY0IxWUIxZndmNmRyLUFBbTcwTERYOGVOcmo4N3BLUXNydmtoVDZEVG9pZWtDb0piZTQwdHlUR1JjWXo0cEVwUjJ5bFZCNkJGaDlOQ1d2N3N1VGlBRHlDR2J3MDU2NWxkSXdNZUdKSW1mVzBUTFRjX3pOZU0xWFVLQlhuLWVzZ3MzQm5Za25TR0RHVQ?oc=5",
-      "publishedAt": "2026-12-09T21:34:10Z"
-    },
-    {
-      "id": "f40164f4df00b18cd101bc93",
-      "title": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
-      "summary": "\"Incorrect targeting\" and the \"fog of conflict\" have been adopted by the Pentagon to describe Monday's friendly-fire incident in which a U.S. F-16 was shot down by another U.S. aircraft.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
-      "publishedAt": "2026-12-09T21:26:21Z"
     }
   ],
   "nextPage": "page-3.json"
