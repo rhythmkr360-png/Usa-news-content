@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T23:14:58Z",
+  "generatedAt": "2026-12-16T11:45:56Z",
   "articles": [
+    {
+      "id": "72c4b071aee71285efb72caa",
+      "title": "NAVELSG Cargo Handlers Inspire Next Generation of Warfighters at Army-Navy STEM Day",
+      "summary": "Sailors assigned to Navy Expeditionary Logistics Support Group (NAVELSG) joined representatives from across the Department of Defense and the U.S. Naval Academy during the Army-Navy Science, Technology, Engineering and Mathematics (STEM) Day and Joint Forces Fair at Orange High School, Dec. 9.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581355/navelsg-cargo-handlers-inspire-next-generation-warfighters-army-navy-stem-day",
+      "publishedAt": "2026-12-12T23:16:02Z"
+    },
+    {
+      "id": "23d1d96360164a557568bad8",
+      "title": "Georgia National Guard Units Home for the Holidays",
+      "summary": "More than 600 of Georgia’s Citizen-Soldiers returned home from deployments in time for Christmas. The Soldiers, representing Georgia National Guard units across the state, were welcomed home in two ceremonies December 11, 2026, after supporting missions on the southern border and in Washington DC.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581352/georgia-national-guard-units-home-holidays",
+      "publishedAt": "2026-12-12T22:34:30Z"
+    },
+    {
+      "id": "4d43a5e6866b2960451bb7df",
+      "title": "JTF-DC Soldiers save a young life!",
+      "summary": "WASHINGTON – U.S. National Guardsmen with the Arkansas National Guard (ARNG), assigned to Joint Task Force-District of Columbia (JTF-DC) in support of the DC Safe and Beautiful mission, render medical aid to unresponsive child at the intersection of Georgia Ave NW and New Hampshire Ave NW near the Petworth Metro Station in Washington, Dec. 5, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581341/jtf-dc-soldiers-save-young-life",
+      "publishedAt": "2026-12-12T15:05:04Z"
+    },
+    {
+      "id": "141b9450f408c9110dd87586",
+      "title": "Orange High School hosts Army-Navy STEM Day, bringing science and military technology to more than 300 students",
+      "summary": "ORANGE, N.J. — More than 300 students at Orange High School explored the worlds of science, technology, engineering and mathematics (STEM) during an Army-Navy STEM Day on December 9, as the U.S. Army and U.S. Navy joined forces to provide hands-on learning experiences and showcase the science and technology behind today's military.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581351/orange-high-school-hosts-army-navy-stem-day-bringing-science-and-military-technology-more-than-300-students",
+      "publishedAt": "2026-12-12T14:30:44Z"
+    },
+    {
+      "id": "cb1d8272fa4d2ee9266aabcf",
+      "title": "USS John Finn (DDG 113) returns to Yokosuka following 11-month combat deployment supporting Operation Epic Fury",
+      "summary": "U.S. Navy Arleigh Burke-class guided missile destroyer USS John Finn (DDG 113), with embarked Helicopter Maritime Strike Squadron (HSM) 51, Detachment 5, returned to its forward-deployed homeport at Commander, Fleet Activities (CFAY) Yokosuka, Japan, Dec. 12, concluding a 337-day deployment across the U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
+      "publishedAt": "2026-12-12T07:23:18Z"
+    },
+    {
+      "id": "7fe18456b5659527da3c0893",
+      "title": "Sustaining the future fight across the Indo-Pacific",
+      "summary": "The principle of endurance served as a central focus of the inaugural fiscal year 2027 Theater Scheme of Sustainment Conference, hosted by U.S. Army Pacific, Dec. 7-11, 2026, to synchronize theater-wide sustainment efforts and strengthen operational readiness across the Indo-Pacific.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581346/sustaining-future-fight-across-indo-pacific",
+      "publishedAt": "2026-12-12T01:53:51Z"
+    },
     {
       "id": "8a981916646032df8bdcaf0f",
       "title": "USACE breaks ground on historic Prado Dam upgrades",
@@ -307,60 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
       "publishedAt": "2026-12-09T21:26:21Z"
-    },
-    {
-      "id": "04b7f7f964fa5eec21307b4b",
-      "title": "US Navy to eliminate ‘most’ post-shakedown availability for Virginia-class subs",
-      "summary": "The U.S. Navy is “waiving” goodbye to post-shakedown availability for “most Virginias,” according to Vice Adm. Rick Seif.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/",
-      "publishedAt": "2026-12-09T20:27:11Z"
-    },
-    {
-      "id": "b3b509c3a5541c0813c35e0b",
-      "title": "US Air Force needs multiple large combat drone designs for different missions, general says",
-      "summary": "The general overseeing Air Force weapons testing defended the service's recent decision to launch a new fighter drone acquisition effort to replace the MQ-9 Reaper.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
-      "publishedAt": "2026-12-09T20:26:56Z"
-    },
-    {
-      "id": "e384ae5b85e28ec447d861e5",
-      "title": "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones",
-      "summary": "Taipei’s first pair of American SkyGuardian unmanned aerial vehicles are ready to serve in crucial surveillance missions monitoring Chinese forces surrounding the island. The Republic of China Air Force officially commissioned the first MQ-9B SkyGuardians into active service on Tuesday at Hualien Air Base on the island’s east coast.",
-      "category": "Air Force",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones",
-      "publishedAt": "2026-12-09T18:03:43Z"
-    },
-    {
-      "id": "c32567723692e3edf3ed5644",
-      "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
-      "summary": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exposed in the Gulf.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
-      "publishedAt": "2026-12-09T17:42:57Z"
-    },
-    {
-      "id": "007a5d7fdef5b6573ae34e1b",
-      "title": "Officials from 18 states nominate sites for new US base competition",
-      "summary": "The Pentagon has received approximately three dozen proposed locations from both Republican- and Democratic-led states.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
-      "publishedAt": "2026-12-09T17:08:21Z"
-    },
-    {
-      "id": "0c5f8a5587aab190c4215b29",
-      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
-      "summary": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-      "publishedAt": "2026-12-09T14:35:14Z"
     }
   ],
   "nextPage": "page-3.json"
