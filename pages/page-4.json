@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T01:47:41Z",
+  "generatedAt": "2026-12-17T09:56:46Z",
   "articles": [
+    {
+      "id": "eee086767319a99a604b5c16",
+      "title": "CNFK, ROK Fleet, and Busan Leaders Strengthen Maritime Readiness and Defense Cooperation",
+      "summary": "U.S. Navy Rear Adm. Sharif Calfee, commander, U.S. Naval Forces Korea, joined Republic of Korea (ROK) Navy Vice Adm. Kwak Kwang-seop, commander, ROK Fleet, and Jeon Jae-soo, mayor of Busan Metropolitan City, for an office call aboard the ROK Navy Aegis-equipped guided-missile destroyer ROKS Seoae Ryu Seong-ryong at Busan Naval Base, Dec. 9.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581022/cnfk-rok-fleet-and-busan-leaders-strengthen-maritime-readiness-and-defense-cooperation",
+      "publishedAt": "2026-12-09T07:41:34Z"
+    },
+    {
+      "id": "639d142615d85f5121d153ff",
+      "title": "Army, Navy volunteers package meals for New Jersey families during Army–Navy Week",
+      "summary": "HILLSIDE, N.J. — U.S. Army Soldiers and U.S. Navy Sailors joined forces Dec. 8 to package meals and prepare boxes for shipment to people in need while volunteering at the Community FoodBank of New Jersey in Hillside.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581008/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
+      "publishedAt": "2026-12-09T04:08:22Z"
+    },
+    {
+      "id": "a32d52897d8ad24fb2f08658",
+      "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
+      "summary": "The U.S. Space Force named Mission Delta 3’s Team B the Guardian Arena IV champion Dec. 8 at the Space Force Association’s Spacepower Conference in Orlando. Capt. Maxwell Kleinhenz, 1st Lt. Cristian Montelongo and 1st Lt. William Yates finished first in a record field of 40 teams.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581009/mission-delta-3-tops-record-field-40-teams-win-guardian-arena-iv",
+      "publishedAt": "2026-12-09T03:40:51Z"
+    },
+    {
+      "id": "81e9d76b07157ab803ec7769",
+      "title": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of",
+      "summary": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of U.S. troops during the war with Iran. Read more: https://nyti.ms/4lBzT2P Facebook",
+      "category": "Navy",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVE2LTNTWWx5V3RZSGZuUGNvdkFudk50a3laNDlHdWhWLXAzSkNPVXV4ZTRBeEFLQldMcGR0Y05hUHJCNy1halJqVlZheTRhSHlkYzBCa3BXenR6NG5CVUtZRmczamdLb3VUNUFHZzJyU1ZhUGlfRGJMdDAtczRHaUFNMUdKOFJtWUZsTVg1anRGRW1acWV0UERhQk1faUhMREtmbU14Y1g5RXZ1eXJicU13SzZwU1ZXak5tUlFEN1N5N1lnX09CamI5TG5XTGhlQTdRNQ?oc=5",
+      "publishedAt": "2026-12-09T02:02:04Z"
+    },
+    {
+      "id": "8d1d3f7595d34c7729f98758",
+      "title": "CA Air Guard’s 195th Wing exercise lifts the veil on virtual and distributed command and control",
+      "summary": "The scenario is dire: After the nation of Veyran invaded Rook Island, trapping thousands of civilians, the nation of Asteria launched a high-stakes rescue mission amidst collapsing infrastructure.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581004/ca-air-guards-195th-wing-exercise-lifts-veil-virtual-and-distributed-command-and-control",
+      "publishedAt": "2026-12-09T01:34:42Z"
+    },
+    {
+      "id": "e57c1dcde7778404221e34ab",
+      "title": "U.S., Japanese EOD Teams Strengthen Mine Countermeasure Integration During 3JA",
+      "summary": "U.S. Marines, Sailors and members of the Japan Maritime Self-Defense Force conducted bilateral explosive ordnance disposal training during 3JA EODEX from Nov. 13 to 26, 2026 strengthening their ability to integrate during underwater mine countermeasure operations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581000/us-japanese-eod-teams-strengthen-mine-countermeasure-integration-during-3ja",
+      "publishedAt": "2026-12-08T23:54:15Z"
+    },
     {
       "id": "4be07394ee272acc1e682a6d",
       "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
@@ -271,51 +325,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
       "publishedAt": "2026-12-07T12:35:52Z"
-    },
-    {
-      "id": "3c50647a410393a3da63a1f3",
-      "title": "German, American children unite in holiday tradition",
-      "summary": "ANSBACH, Germany — U.S. Army Garrison Ansbach kicked off the holiday season Dec. 4 bringing a sleigh-full of holiday cheer to Katterbach Kaserne during its annual tree lighting ceremony. For the third consecutive year, the garrison welcomed children from the Kinderbildungszentrum (KiBiZ) from the neighboring community of Sachsen bei Ansbach.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580849/german-american-children-unite-holiday-tradition",
-      "publishedAt": "2026-12-07T08:20:55Z"
-    },
-    {
-      "id": "6f86ef6153a161580532b904",
-      "title": "USFK, ROK officials strengthen civil-military cooperation at 2026 SOFA meeting",
-      "summary": "CAMP HUMPHREYS, Republic of Korea — The 2026 ROK-U.S. Status of Forces Agreement Civil-Military Relations Subcommittee Meeting was held Tuesday, Dec. 1, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580845/usfk-rok-officials-strengthen-civil-military-cooperation-2026-sofa-meeting",
-      "publishedAt": "2026-12-07T06:38:33Z"
-    },
-    {
-      "id": "f364f75c919c348354ec1cdc",
-      "title": "51st MXS Avoids Two $60K Kit Purchases With In-House Solution",
-      "summary": "OSAN AIR BASE, Republic of Korea — U.S. Air Force Tech. Sgt. Travis Ryan, 51st Maintenance Squadron aircraft metals technology journeyman, used local innovation to manufacture two sets of specialized tools for the 51st Munitions Squadron, saving the Air Force an estimated $70,000 to $80,000.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580844/51st-mxs-avoids-two-60k-kit-purchases-with-house-solution",
-      "publishedAt": "2026-12-07T05:37:11Z"
-    },
-    {
-      "id": "4fe510760629b5bac7c4b66d",
-      "title": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who",
-      "summary": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in hi Facebook",
-      "category": "Defense",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
-      "publishedAt": "2026-12-07T04:42:22Z"
-    },
-    {
-      "id": "be43768460cb8f66091ac8e5",
-      "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changi",
-      "summary": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changing the Way We Will Fight — and NewsBreak: Local News & Alerts",
-      "category": "Defense",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivANBVV95cUxNZ2lxTVZxY3FDYUtLQ3Z3WVJuZ2x5UThJRm15WWctV2RULU1GUW42dDF1NzVoTldidWRvNVEyTk9PWWNkQlNRN2dhVHlNaU5mcVhZajM2cFBseVVldzVlVDZWSEI1d0h5WWs4blhvTU5xQ3RlOFBrV1N6YXhBTHNkSlZaaG85X25xSlZNaGpsWGhrUTBoNTJVRDZBX1d0SzhDLXJuWjhrZ0R3WDd6VjlvbUEzWkNUX19CT3lYbUtBdUtGZXBYTXpqdG9Lb1hDMEpvSTFrb1NaN0pfejZTU0g5NGpOZk9qUXhBLXpPamRMd3Z5S0JhdTdWclZZaC04c1BGRmp5eTJncVFKajg1Z3JFeFdqT3JLSnc2YTBjVHJqY0VaYkF2RWNZVUlXV2trRl80bThnS0FYU3EydzdtelZTR2NwTTBsQnRsRWJ1WmI1TVpuV0JsTlk3N3VVM3FqbVc0Z0NZR0JFd01PM1F1UHlSdHVQODA3QUZTSDRvczk2M3lLb3Q4ZmJYVGpxVmk4aHdXNUlZNVE3a3NjSzhrT1JkZi1NeldtaFhaV0FSVWZicTdBMmJhZVNNQ1p2MVk?oc=5",
-      "publishedAt": "2026-12-07T02:00:51Z"
     }
   ]
 }

@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T01:47:41Z",
+  "generatedAt": "2026-12-17T09:56:46Z",
   "articles": [
+    {
+      "id": "e5ab37d17c4e921849e8f102",
+      "title": "U.S. and German Soldiers Stand Together to Honor Fallen",
+      "summary": "Members of the U.S. Army NATO Brigade joined soldiers from the German Bundeswehr and local residents in the towns of Sembach and Mehlingen to observe Volkstrauertag, Germany’s National Day of Mourning Nov. 15.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581663/us-and-german-soldiers-stand-together-honor-fallen",
+      "publishedAt": "2026-12-17T09:43:31Z"
+    },
+    {
+      "id": "86765b3a4582ad7a102df718",
+      "title": "“Renegade” DDSB heads home after shortened but successful deployment",
+      "summary": "Personnel from the 1398th Deployment and Distribution Support Battalion, assigned to the 595th Transportation Surface Brigade, head home to Maryland after their successful deployment into the U.S. Central Command area of responsibility.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581659/renegade-ddsb-heads-home-after-shortened-but-successful-deployment",
+      "publishedAt": "2026-12-17T09:20:06Z"
+    },
+    {
+      "id": "de3e326381df5651fe11b6d6",
+      "title": "Iron Sharpens Iron: Mentorship Forges NATO Brigade NCO of the Year",
+      "summary": "For Staff Sgt. Adonis Bravo, Human Resources specialist with Allied Forces South Battalion, U.S. Army NATO Brigade, that crucible culminated in the highest echelon of brigade-level achievement. Bravo was named the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581660/iron-sharpens-iron-mentorship-forges-nato-brigade-nco-year",
+      "publishedAt": "2026-12-17T09:01:37Z"
+    },
+    {
+      "id": "3053e1b55ee164f672b0ba12",
+      "title": "USAG Stuttgart Command Sgt. Maj. Tommy Snyder is ready to serve community",
+      "summary": "U.S. Army Garrison Stuttgart Command Sgt. Maj. Tommy Snyder emphasized service and support for the community during his first-ever radio interview Dec. 16 on American Forces Network Stuttgart.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581661/usag-stuttgart-command-sgt-maj-tommy-snyder-ready-serve-community",
+      "publishedAt": "2026-12-17T08:59:21Z"
+    },
+    {
+      "id": "b38d491d85bd655662b2a982",
+      "title": "The Indispensable Alliance: Ambassador in charge of Okinawan Affairs addresses senior U.S. military personnel",
+      "summary": "Dec 15, 2026 – U.S. Marine Corps Lt. Gen. Benjamin T. Watson, commanding general of III Marine Expeditionary Force, and Ambassador for Okinawa Affairs Masahiko Kiya, of the Ministry of Foreign Affairs, delivered remarks to approximately 250 senior U.S. military personnel stationed in Okinawa at Kadena Air Base.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581653/indispensable-alliance-ambassador-charge-okinawan-affairs-addresses-senior-us-military-personnel",
+      "publishedAt": "2026-12-17T03:55:03Z"
+    },
+    {
+      "id": "c835c14599215c4856868965",
+      "title": "11th Annual SANS Services Cup – 2027 Bragging Rights",
+      "summary": "WASHINGTON – The 11th Annual SANS Services Cup is underway in Washington, D.C. as part of SANS Cyber Defense Initiative 2026, pitting 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581651/11th-annual-sans-services-cup-2027-bragging-rights",
+      "publishedAt": "2026-12-17T02:46:16Z"
+    },
     {
       "id": "d58def8ae1526b89d9806669",
       "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
@@ -307,60 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
       "publishedAt": "2026-12-15T21:25:36Z"
-    },
-    {
-      "id": "06174281af91637e2598474c",
-      "title": "ILLINOIS ARMY NATIONAL GUARD’S DEPUTY ASSISTANT ADJUTANT GENERAL NAMED DEPUTY COMMANDING GENERAL AT MANEUVER CENTER OF EXCELLENCE",
-      "summary": "Illinois Army National Guard Brig. Gen. Michael Eastridge has been named as the Deputy Commanding General – Army National Guard at the U.S. Army Maneuver Center of Excellence (MCoE) at Fort Benning, Georgia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581532/illinois-army-national-guards-deputy-assistant-adjutant-general-named-deputy-commanding-general-maneuver-center-excellence",
-      "publishedAt": "2026-12-15T21:01:47Z"
-    },
-    {
-      "id": "c9a2bf3b1f3cf70349f104ed",
-      "title": "Automatic draft registration set to begin",
-      "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
-      "publishedAt": "2026-12-15T18:03:17Z"
-    },
-    {
-      "id": "82d57d3448c6e2365fac32c0",
-      "title": "USS John Finn Returns to Japan After 11 Months",
-      "summary": "U.S. Navy destroyer USS John Finn (DDG-113) is home after a three-month patrol turned into 11 months at sea. John Finn concluded a 337-day patrol across the U.S. 7th and 5th fleets, including participation in Operation Epic Fury, returning on Saturday to Yokosuka, Japan.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
-      "publishedAt": "2026-12-15T17:20:46Z"
-    },
-    {
-      "id": "8932fac58267cd110d00808b",
-      "title": "South Korea considers new military command amid wartime control talks with US",
-      "summary": "South Korea is considering establishing a new joint operations command, as Seoul and Washington discuss transferring wartime operational control of South Korean troops from the U.S.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
-      "publishedAt": "2026-12-15T16:12:29Z"
-    },
-    {
-      "id": "23bfc337c129a272a173b711",
-      "title": "Report to Congress on U.S. Southern Command",
-      "summary": "The following is the Dec. 4, 2026, Congressional Research Service report, U.S. Southern Command. From the Report U.S.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command",
-      "publishedAt": "2026-12-15T14:24:49Z"
-    },
-    {
-      "id": "3f4ba127365366c3e17bfcd5",
-      "title": "Congress kicked the budget fight to March. Here’s what to know.",
-      "summary": "Some Pentagon projects got extra cash in the CR, though well short of what the department says it needs.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know/",
-      "publishedAt": "2026-12-15T14:06:40Z"
     }
   ],
   "nextPage": "pages/page-2.json"
