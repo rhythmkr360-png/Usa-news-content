@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T17:56:21Z",
+  "articles": [
+    {
+      "id": "4c559cd208bea69b01d789c8",
+      "title": "U.S. Army Yuma Proving Ground commander keynotes Pearl Harbor remembrance ceremony",
+      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry keynoted an annual Pearl Harbor remembrance ceremony held at Yuma’s American Legion Post 19 on December 7, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580883/us-army-yuma-proving-ground-commander-keynotes-pearl-harbor-remembrance-ceremony",
+      "publishedAt": "2026-12-07T19:23:55Z"
+    },
+    {
+      "id": "d578011a30d8fabd3d9f48f8",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 7, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
+      "publishedAt": "2026-12-07T18:20:03Z"
+    }
+  ]
+}
