@@ -1,5 +1,59 @@
 [
   {
+    "id": "d58def8ae1526b89d9806669",
+    "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
+    "summary": "New York Army National Guard Sgt. Maj. Annette Laffosse, a Yonkers resident, was promoted to the rank of sergeant major during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581650/yonkers-resident-promoted-sergeant-major-new-york-army-national-guard",
+    "publishedAt": "2026-12-17T01:34:13Z"
+  },
+  {
+    "id": "f40820920a773bb0cfcc4bd2",
+    "title": "Fueling the Fight: 1st MLG Food Service Marines master tactical feeding during Exercise Steel Knight 26 and W.P.T. Hill evaluation",
+    "summary": "U.S. Marines with Food Service Company, Headquarters and Service Battalion, 1st Marine Logistics Group, established a Class I Production Site in support of Exercise Steel Knight 26 at Marine Corps Base Camp Pendleton, California, Dec. 7, 2026.",
+    "category": "Marine Corps",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581644/fueling-fight-1st-mlg-food-service-marines-master-tactical-feeding-during-exercise-steel-knight-26-and-wpt-hill-evaluation",
+    "publishedAt": "2026-12-17T00:25:41Z"
+  },
+  {
+    "id": "d7061065e53c5c4145d412ca",
+    "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
+    "summary": "An advocacy group says an Air Force officer has become the first U.S. service member to successfully apply for a conscientious objector discharge since the Iran war began. The post Air Force student pilot discharged as conscientious objector to the Iran War appeared first on Task & Purpose .",
+    "category": "Air Force",
+    "sourceName": "Task & Purpose",
+    "sourceUrl": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
+    "publishedAt": "2026-12-16T22:57:33Z"
+  },
+  {
+    "id": "674e17efba0403681d7d2d96",
+    "title": "NC Guard 2026 Tarheel Homecoming",
+    "summary": "Over 150 retired North Carolina National Guard Soldiers and Airmen returned for a day of friendship and camaraderie at the 2026 Tarheel Homecoming held at NCNG Joint Force Headquarters in Raleigh, N.C., on Dec. 4, 2026.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
+    "publishedAt": "2026-12-16T22:02:32Z"
+  },
+  {
+    "id": "ae934cfea92b4cd95703a8ca",
+    "title": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, assumes responsibility for 1569th Medium Truck Company",
+    "summary": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, took over as top enlisted leader for the 1569th Medium Truck Company during a Dec. 12 ceremony at the Armed Forces Reserve Center.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581631/new-york-army-national-guard-1st-sgt-marcos-ozuna-bronx-native-assumes-responsibility-1569th-medium-truck-company",
+    "publishedAt": "2026-12-16T21:28:29Z"
+  },
+  {
+    "id": "72ea1d1acfadb97fc4317c98",
+    "title": "Unconventional challenges put chemical Soldiers to the test",
+    "summary": "More than 100 Soldiers from across the United States gathered at Fort Hood, Texas, Dec. 9, 2026, for the 48th Chemical Brigade’s Spartan Crucible 27.1. The exercise combined tactical assessments with unconventional team-building challenges, including constructing and racing improvised chariots with limited resources.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581623/unconventional-challenges-put-chemical-soldiers-test",
+    "publishedAt": "2026-12-16T21:08:35Z"
+  },
+  {
     "id": "86ff80981b2b88f849c99cb5",
     "title": "From Critical Infrastructure to the Digital Battlefield: INL and ARCYBER Launch New Intelligence Training Capability",
     "summary": "Idaho National Laboratory (INL), in partnership with U.S. Army Cyber Command (ARCYBER), and the ARCYBER Foundry Program[SG1.1][MF1.2], has developed and pilotedare offering a first-of-its-kind course to prepare Army intelligence and cyber operations professionals to support operational technology (OT) and industrial control system (ICS)…",

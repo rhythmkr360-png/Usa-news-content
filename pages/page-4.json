@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T21:07:33Z",
+  "generatedAt": "2026-12-17T01:47:41Z",
   "articles": [
+    {
+      "id": "4be07394ee272acc1e682a6d",
+      "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
+      "summary": "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+      "publishedAt": "2026-12-08T22:29:40Z"
+    },
+    {
+      "id": "a196c272db4b68c71add9d53",
+      "title": "Fort McCoy’s $55.76 million Officers Quarters Project reaches 90 percent completion in December",
+      "summary": "Construction of two new Collective Training Officers Quarters buildings at Fort McCoy has surpassed 90 percent completion, with work continuing on interior finishes, mechanical systems, and final construction activities, according to a Dec. 4 update from the U.S. Army Corps of Engineers.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580995/fort-mccoys-5576-million-officers-quarters-project-reaches-90-percent-completion-december",
+      "publishedAt": "2026-12-08T22:09:58Z"
+    },
+    {
+      "id": "966c5c8d4f3bc61cd4c91bdd",
+      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+      "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "publishedAt": "2026-12-08T21:50:00Z"
+    },
+    {
+      "id": "253158014ceac8a282d6f887",
+      "title": "Airmen, employees awarded for 2026 honors",
+      "summary": "Leaders, Airmen, civilian employees and family members and community supporters of the 127th Wing, Michigan Air National Guard, gathered Dec. 6, 2026, to recognize the organization’s top performers for 2026.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580994/airmen-employees-awarded-2026-honors",
+      "publishedAt": "2026-12-08T21:30:53Z"
+    },
+    {
+      "id": "5f6d1ce68145e1d575a54df5",
+      "title": "Community Volunteers Inspire Montana’s Next Generation of STEAM Leaders Through STARBASE Advanced",
+      "summary": "HELENA, Mont. – Across Helena and Great Falls, 45 community volunteers are helping middle school students explore new possibilities through science, technology, engineering, art and design, and mathematics (STEAM) as part of Montana’s STARBASE Advanced program.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580985/community-volunteers-inspire-montanas-next-generation-steam-leaders-through-starbase-advanced",
+      "publishedAt": "2026-12-08T20:49:54Z"
+    },
+    {
+      "id": "da446b9adcd3a2bba8e62e64",
+      "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
+      "summary": "An ongoing transformation for Pentagon acquisitions still “risks perpetuating traditional, program-centric weapon systems acquisition under a new label,” according to a report from the Government Accountability Office.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
+      "publishedAt": "2026-12-08T20:33:00Z"
+    },
     {
       "id": "3dced6a19787ea09001982d9",
       "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
