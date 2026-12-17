@@ -1,24 +1,51 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T17:56:21Z",
+  "generatedAt": "2026-12-17T22:09:28Z",
   "articles": [
     {
-      "id": "4c559cd208bea69b01d789c8",
-      "title": "U.S. Army Yuma Proving Ground commander keynotes Pearl Harbor remembrance ceremony",
-      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry keynoted an annual Pearl Harbor remembrance ceremony held at Yuma’s American Legion Post 19 on December 7, 2026.",
-      "category": "Army",
+      "id": "ac34a8b7bfc1e72ab55488cc",
+      "title": "USACE Little Rock District conducts emergency drought response for Paris, Arkansas",
+      "summary": "The U.S. Army Corps of Engineers Little Rock District is conducting an emergency pumping operation to help protect the municipal water supply serving approximately 10,000 residents of Paris and surrounding Logan County communities.",
+      "category": "Defense",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580883/us-army-yuma-proving-ground-commander-keynotes-pearl-harbor-remembrance-ceremony",
-      "publishedAt": "2026-12-07T19:23:55Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580915/usace-little-rock-district-conducts-emergency-drought-response-paris-arkansas",
+      "publishedAt": "2026-12-08T02:43:08Z"
     },
     {
-      "id": "d578011a30d8fabd3d9f48f8",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 7, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 7, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
-      "publishedAt": "2026-12-07T18:20:03Z"
+      "id": "3e8d5fda48d12bb5608d3376",
+      "title": "The Randy Oler Memorial Operation Toy Drop",
+      "summary": "FORT BRAGG, N.C. – Operation Toy Drop (officially the Randy Oler Memorial Operation Toy Drop) is an annual, readiness-building Multi-National Force Interoperability (MFI) operation organized by the U.S. Army Civil Affairs and Psychological Operations Command (Airborne) (USACAPOC(A)), a major subordinate command of the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580908/randy-oler-memorial-operation-toy-drop",
+      "publishedAt": "2026-12-08T02:14:40Z"
+    },
+    {
+      "id": "ac8f3364eb328244fcf4e210",
+      "title": "MARFORPAC Band hosts holiday concerts across Oahu",
+      "summary": "The U.S. Marine Corps Forces, Pacific Band launched its annual holiday concert series, Dec. 2, 2026, beginning a month of public performances and community outreach across Oahu, Hawaii.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580913/marforpac-band-hosts-holiday-concerts-across-oahu",
+      "publishedAt": "2026-12-08T01:50:12Z"
+    },
+    {
+      "id": "f07acb6473a4284c97fd5bb3",
+      "title": "Yokosuka corpsman earns achievement medal for off-duty emergency response",
+      "summary": "YOKOSUKA, Japan — Hospital Corpsman 3rd Class Amyla L. Stevenson received the Navy and Marine Corps Achievement Medal during an awards ceremony Nov. 20 at U.S. Naval Hospital Yokosuka (USNH Yokosuka) for responding to two off-duty medical emergencies earlier in 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580914/yokosuka-corpsman-earns-achievement-medal-off-duty-emergency-response",
+      "publishedAt": "2026-12-08T01:43:50Z"
+    },
+    {
+      "id": "26755cc7de32aef30491971b",
+      "title": "Hash retires after 32 years, Carreño takes the reins",
+      "summary": "Rear Adm. Keith Hash relinquished command of Naval Air Warfare Center Weapons Division and retired after more than 32 years of active U.S. Navy service in a ceremony Dec. 3 in China Lake, California.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/580907/hash-retires-after-32-years-carreno-takes-reins",
+      "publishedAt": "2026-12-07T22:29:23Z"
     }
   ]
 }

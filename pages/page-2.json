@@ -1,7 +1,88 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T17:56:21Z",
+  "generatedAt": "2026-12-17T22:09:28Z",
   "articles": [
+    {
+      "id": "d8f156e4e73f829a506bd536",
+      "title": "83rd CSSB Transfers Authority to 835th CSSB in Poland",
+      "summary": "Task Force Phoenix, 83rd Combat Sustainment Support Battalion, transferred authority of its mission and subordinate units to Task Force Badger, 835th CSSB, during a Dec. 4, 2026, ceremony attended by Soldiers and Polish partners.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581610/83rd-cssb-transfers-authority-835th-cssb-poland",
+      "publishedAt": "2026-12-16T18:30:20Z"
+    },
+    {
+      "id": "b46cff6e041facfad2b2c1f0",
+      "title": "US Army sends crewless cargo ship on 90-day logistics trial",
+      "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+      "publishedAt": "2026-12-16T18:19:22Z"
+    },
+    {
+      "id": "b1e4ea070f923bf03689ae62",
+      "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
+      "summary": "Comanche Nation elders visited Fort Sill to honor their ancestors, reconnect with their cultural heritage and share knowledge across generations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
+      "publishedAt": "2026-12-16T18:00:51Z"
+    },
+    {
+      "id": "9243a5ecbc91275127c235ad",
+      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+      "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "publishedAt": "2026-12-16T17:59:53Z"
+    },
+    {
+      "id": "b098d22b207da3b844d0425a",
+      "title": "1st TSC and ARTRANS support rapid force projection with large port operation in Jordan",
+      "summary": "In coordination with 1st Theater Sustainment Command, U.S. Army Transportation Command's CENTCOM AOR branch, the 595th Transportation Surface Brigade, conducts debarkation operations on the MV Cape Kennedy at the Port of Aqaba, in Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
+      "publishedAt": "2026-12-16T17:45:40Z"
+    },
+    {
+      "id": "c36a9e1fc283b58c6a634fe7",
+      "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
+      "summary": "Members of the U.S. Army Corps of Engineers Sacramento District joined Utah partner agencies in Moab this October to assess flash flood risks and develop safety signage for vulnerable local trails.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+      "publishedAt": "2026-12-16T17:44:22Z"
+    },
+    {
+      "id": "726e9f7d4a20cad375405429",
+      "title": "USAMU Soldiers, Veteran Help Team USA Earn 35 Medals and Eight Olympic Quotas at Championship of the Americas",
+      "summary": "Soldiers and a veteran of the U.S. Army Marksmanship Unit played a pivotal role in Team USA's success at the 15th Championship of the Americas, combining for 24 medals, four Olympic quota places and two world-record-equaling performances as the United States captured 35 medals and secured eight quota spots for the Los Angeles 2028 Olympic Games.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581592/usamu-soldiers-veteran-help-team-usa-earn-35-medals-and-eight-olympic-quotas-championship-americas",
+      "publishedAt": "2026-12-16T17:39:27Z"
+    },
+    {
+      "id": "c8df2aa10c5de8110dbde705",
+      "title": "General Atomics to spend around $600 million to resume Reaper drone production",
+      "summary": "U.S. defense firm General Atomics is taking steps to resume its MQ-9 Reaper drone production line in San Diego with an estimated expenditure of about $600 million.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+      "publishedAt": "2026-12-16T17:07:49Z"
+    },
+    {
+      "id": "c3a03782a74773f77738b9b7",
+      "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment",
+      "summary": "Fleet replenishment oiler USNS Henry J. Kaiser (T-AO-187) was presented the Presidential Unit Citation award on Tuesday for supporting the Abraham Lincoln Carrier Strike Group’s historic Middle East deployment.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
+      "publishedAt": "2026-12-16T16:31:42Z"
+    },
     {
       "id": "84e48665dcc2a36379596ea5",
       "title": "Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command",
@@ -280,87 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
       "publishedAt": "2026-12-14T19:00:33Z"
-    },
-    {
-      "id": "c6d6e1482b013f2458ca0c6a",
-      "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
-      "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
-      "publishedAt": "2026-12-14T17:16:49Z"
-    },
-    {
-      "id": "8fde3441097964d6eed80443",
-      "title": "The Pentagon’s next base needs more than land",
-      "summary": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
-      "publishedAt": "2026-12-14T17:09:57Z"
-    },
-    {
-      "id": "283fdfe38e1d1b0e535a67f6",
-      "title": "Buzz off: US Army wants uniforms to repel insects",
-      "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
-      "publishedAt": "2026-12-14T15:56:37Z"
-    },
-    {
-      "id": "a2e38b4bbb445bd2bc859ebb",
-      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-      "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
-      "publishedAt": "2026-12-14T11:34:35Z"
-    },
-    {
-      "id": "b6b5b7161b21a21d836c723a",
-      "title": "A Soldiers' Holiday Tip",
-      "summary": "However, that isn't the case for everyone. Let’s take Spc. Riley Fischer for example, a Soldier with the South Carolina National Guard and currently deployed to the District of Columbia (DC) in support of the Safe and Beautiful mission.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581374/soldiers-holiday-tip",
-      "publishedAt": "2026-12-13T21:50:55Z"
-    },
-    {
-      "id": "84f0fc4bf45b6a7604e00f34",
-      "title": "Colonel Brian Cooper Receives Bronze Star Medal",
-      "summary": "ATLANTIC CITY AIR NATIONAL GUARD BASE, N.J. -- U.S. Air Force Colonel Brian T. Cooper, Deputy Commander of the 177th Fighter Wing, received the Bronze Star Medal at the Atlantic City Air National Guard Base, New Jersey, Dec. 12, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581372/colonel-brian-cooper-receives-bronze-star-medal",
-      "publishedAt": "2026-12-13T21:09:28Z"
-    },
-    {
-      "id": "8c4b717afd050048c61295f7",
-      "title": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Hard",
-      "summary": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Harder for Them to Do Exactly That NewsBreak: Local News & Alerts",
-      "category": "Marine Corps",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gVBVV95cUxNQjJxN3FxenVTZVhzY2dESTFEb2F2Unc0cmlzYkZseHMzVmhtRmFDXzhiZkRyeUVRVTNrT3Y4bjdjTEdlZ1NVOTJha3BsRGppeUxVYUlDd2ROWDNQOGczTEpzak94bFZUWm13YjUzRFdNSmxod2JtdnJtYXBsV1hRTGNkbXctMU9VZm5GVXRidEtCNnVIUTRzdnl5SlgwODBNNWdWeEhQZE56YXMybC1lZ0FxWUIyZTFTMWRqMGFqTDUtMUp3Z2ZLQW5SZ3JjcG5kbWQyeVU1ajV1ZGlYeTR3dnpZc2o0WGVCem5OZzFDZm9hQzE2eGhKckVuTXpTczJFMGd5am9fam1WMk44eHVHRl9COWxjOHp4VFgtai1wSHdjZDRnUjQwODhjN21rXzM5TlRFZTZjUXJwNWtQaVBVVXl3UDE2SmlkQ1RiZGdnbmpkd1ZqbWlfSnhlMDFyTVotUGxEYUtzclVIUUY4cjRoeUFUaHRYZzJsOVRtdTdOZ3BiaG5jdThEM3B3T3pTYTZ0NllTb1pHZkNmNTZUWmVtLUdiSDBNVGs1WTNqRUNCXzFyY1VIQlR4dnBYb1U1d29NLUdVUElwb3FuUnFGemNoTGNZdzdnTjBBdzBINHctU0FSTENaOE5hUlg3bzBPU0tocUliczYyOW5xRzdGb0o3Qk5tUXFCT2dmcDVycjNScEpwcVVjbEVfdWI3MFY3NFZlaTFNMXlEYl9IYmpSRW1xb1FGdW00a1RlVWstZFZkZ0k2SGdJTUd0M0ZCYks2czlJVzVBTXRrcEpnbGpOYWE0MHEyejRjaUVDemp5ak9fd0VCeUlzam9CLWlaN2VVbGIxOHRWQlJ4SVJLNWNDS09BWlBGT2o2QldJT1p6WlBTRHVNY242TzVmSlEybXpmOGNyNTFnM1N4ZXJhUGxoUG83bHVVUW83T0EyV2FELTN3Q0ZGZWJNZFBmNFRZczRSSW1zN0FkYmh5TVBNUQ?oc=5",
-      "publishedAt": "2026-12-13T06:42:23Z"
-    },
-    {
-      "id": "b36e37554274484f3139455a",
-      "title": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Hard",
-      "summary": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Harder for Them to Do Exactly That NewsBreak: Local News & Alerts",
-      "category": "Marine Corps",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQZVpMdnpVR0VEZVF3VWlRd1VabW9EUU1vT25IOHQ0RE5VZW5oX2dodm9oaFYzQ19nbW1jNmtTRmZXWmNCRUNySmk2aDhzenFXeWRqb3hHX0VlSWRKNVk1R0p3VmNVbVR0OE11VTJyRUJ2SUV1LVlPYl83Y0RBT3JnaW5uTlllY2ZiRm50OGpLcWU1NzZSQ0ZSWWsyV3p5N3lWYVV0bHFKSndVX0o3YkdDd09hUTJvZExCaVA2ZkJQVFhhTlFwczRhNHNTa3FsR0Q5VmZiUS1nOG1LN3FFUHJxNGRPUFBRNGRzeEMtMUNUT2Eta1BJcWxpT0NGTExiV280UjBwT2tsQzAteHczZGFhM3JiNjR1Q0tJZVJYalRMTkhubEFQRVpFUW44LVJhR1Ffa1QycFhqQ2hJakRSTzJpaHZFcTlrVUFFRm9ZQWpoVFdrTktZdFRHY1U5blZzbDd1Nm5RaDJNY3JIRTlObEpDNHNLTGRTQUtfeHlHYXF5aDZpY2ZHS1MteFNoMFZLbE5IaDVDMU44dUtVbVdnWDNKTHJuczFvUU04d2swR1E1NUREVnJDbEs2OA?oc=5",
-      "publishedAt": "2026-12-13T06:25:49Z"
-    },
-    {
-      "id": "0b01e8cced7944675fb75e1a",
-      "title": "OCD 75 strengthens operational readiness across the Indo-Pacific",
-      "summary": "Operation Christmas Drop 75 provides U.S. Air Force aircrews and international partners with a unique training environment to enhance low-cost, low-altitude airdrop proficiency, expeditionary capabilities and multinational interoperability while delivering humanitarian assistance to remote island communities across Micronesia.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581358/ocd-75-strengthens-operational-readiness-across-indo-pacific",
-      "publishedAt": "2026-12-13T04:33:48Z"
     }
   ],
   "nextPage": "page-3.json"
