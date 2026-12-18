@@ -1,51 +1,60 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:09:28Z",
+  "generatedAt": "2026-12-18T05:28:54Z",
   "articles": [
     {
-      "id": "ac34a8b7bfc1e72ab55488cc",
-      "title": "USACE Little Rock District conducts emergency drought response for Paris, Arkansas",
-      "summary": "The U.S. Army Corps of Engineers Little Rock District is conducting an emergency pumping operation to help protect the municipal water supply serving approximately 10,000 residents of Paris and surrounding Logan County communities.",
+      "id": "c30509d621b780c5bd24bdf8",
+      "title": "Utah Guard Welcomes Leaders from US Northern Command and NORAD",
+      "summary": "On Nov. 9, 2026, USNORTHCOM and NORAD leaders visited Roland Wright Air Base to meet with Utah National Guard leadership and discuss the Guard’s capabilities, priorities, and support for homeland defense.",
       "category": "Defense",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580915/usace-little-rock-district-conducts-emergency-drought-response-paris-arkansas",
-      "publishedAt": "2026-12-08T02:43:08Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580974/utah-guard-welcomes-leaders-us-northern-command-and-norad",
+      "publishedAt": "2026-12-08T19:39:16Z"
     },
     {
-      "id": "3e8d5fda48d12bb5608d3376",
-      "title": "The Randy Oler Memorial Operation Toy Drop",
-      "summary": "FORT BRAGG, N.C. – Operation Toy Drop (officially the Randy Oler Memorial Operation Toy Drop) is an annual, readiness-building Multi-National Force Interoperability (MFI) operation organized by the U.S. Army Civil Affairs and Psychological Operations Command (Airborne) (USACAPOC(A)), a major subordinate command of the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580908/randy-oler-memorial-operation-toy-drop",
-      "publishedAt": "2026-12-08T02:14:40Z"
+      "id": "4bcc8f9b4ce2beb408bb4889",
+      "title": "New York preparing up to 300 more National Guard members to patrol NYC subways",
+      "summary": "500 National Guard members are already deployed to New York City subways. 300 more will be trained if they are needed, the governor said. The post New York preparing up to 300 more National Guard members to patrol NYC subways appeared first on Task & Purpose .",
+      "category": "Army",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/new-york-national-guard-subway-2026/",
+      "publishedAt": "2026-12-08T19:32:48Z"
     },
     {
-      "id": "ac8f3364eb328244fcf4e210",
-      "title": "MARFORPAC Band hosts holiday concerts across Oahu",
-      "summary": "The U.S. Marine Corps Forces, Pacific Band launched its annual holiday concert series, Dec. 2, 2026, beginning a month of public performances and community outreach across Oahu, Hawaii.",
-      "category": "Defense",
+      "id": "d913cbd835a7a99ed761dd0b",
+      "title": "U.S. Service Academies, Office of Naval Research To Host Inaugural Drone Competition in New York City",
+      "summary": "The U.S. Naval Academy, U.S. Military Academy, U.S. Air Force Academy, U.S. Coast Guard Academy and U.S Merchant Marine Academy announced today the inaugural Service Academy Drone Competition will take place on Dec. 11 in New York City ahead of the Army-Navy Game on Dec. 12.",
+      "category": "Navy",
       "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580913/marforpac-band-hosts-holiday-concerts-across-oahu",
-      "publishedAt": "2026-12-08T01:50:12Z"
+      "sourceUrl": "https://www.dvidshub.net/news/580973/us-service-academies-office-naval-research-host-inaugural-drone-competition-new-york-city",
+      "publishedAt": "2026-12-08T19:14:34Z"
     },
     {
-      "id": "f07acb6473a4284c97fd5bb3",
-      "title": "Yokosuka corpsman earns achievement medal for off-duty emergency response",
-      "summary": "YOKOSUKA, Japan — Hospital Corpsman 3rd Class Amyla L. Stevenson received the Navy and Marine Corps Achievement Medal during an awards ceremony Nov. 20 at U.S. Naval Hospital Yokosuka (USNH Yokosuka) for responding to two off-duty medical emergencies earlier in 2026.",
+      "id": "f4995d529c181bd2b78a7271",
+      "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+      "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
       "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580914/yokosuka-corpsman-earns-achievement-medal-off-duty-emergency-response",
-      "publishedAt": "2026-12-08T01:43:50Z"
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+      "publishedAt": "2026-12-08T18:55:00Z"
     },
     {
-      "id": "26755cc7de32aef30491971b",
-      "title": "Hash retires after 32 years, Carreño takes the reins",
-      "summary": "Rear Adm. Keith Hash relinquished command of Naval Air Warfare Center Weapons Division and retired after more than 32 years of active U.S. Navy service in a ceremony Dec. 3 in China Lake, California.",
+      "id": "44ad167bb417fe7c62bcc31e",
+      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+      "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that U.S. carriers use, analysts say.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+      "publishedAt": "2026-12-08T17:09:06Z"
+    },
+    {
+      "id": "aa5da51d1e9bfd47ce05e8d7",
+      "title": "GAO Report on Weapon Systems Acquisition",
+      "summary": "The following is the Dec. 3, 2026, Government Accountability Office report, Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals. From the Report The Department of Defense wants to have the most advanced weapon systems—such as aircraft and satellites—in the world.",
       "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580907/hash-retires-after-32-years-carreno-takes-reins",
-      "publishedAt": "2026-12-07T22:29:23Z"
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition",
+      "publishedAt": "2026-12-08T14:58:52Z"
     }
   ]
 }

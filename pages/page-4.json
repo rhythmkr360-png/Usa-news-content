@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:09:28Z",
+  "generatedAt": "2026-12-18T05:28:54Z",
   "articles": [
+    {
+      "id": "ca180a264ad01a5be00d77cf",
+      "title": "Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says",
+      "summary": "Senators pressed the U.S. deputy in the Middle East over why an official investigation into a deadly Kuwait attack “contradicts” soldiers who were there. The post Intel officer who warned leaders about deadly Kuwait attack saved his team, Congress says appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/kuwait-attack-report-contradict-soldier-testimony/",
+      "publishedAt": "2026-12-10T18:46:30Z"
+    },
+    {
+      "id": "40b370bd1effb5a01f7352f9",
+      "title": "The US Navy has a shipbuilding problem. Here’s how to start fixing it.",
+      "summary": "Mark Esper, Christine Fox and Kenneth Braithwaite write in this new op-ed that there are key ways the US needs to improve its shipbuilding plans.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-us-navy-has-a-shipbuilding-problem-heres-how-to-start-fixing-it/",
+      "publishedAt": "2026-12-10T18:24:25Z"
+    },
+    {
+      "id": "dfed25afd71b99ad08f09b53",
+      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+      "summary": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "publishedAt": "2026-12-10T18:24:15Z"
+    },
+    {
+      "id": "a505fcb4fdc97b1e9d7efe65",
+      "title": "Markland Locks and Dam auxiliary chamber returns to service following maintenance work",
+      "summary": "The U.S. Army Corps of Engineers Louisville District has completed maintenance work at Markland Locks and Dam, and the auxiliary chamber returned to service Dec. 10.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581183/markland-locks-and-dam-auxiliary-chamber-returns-service-following-maintenance-work",
+      "publishedAt": "2026-12-10T18:03:57Z"
+    },
+    {
+      "id": "768d108ce48128e190af6239",
+      "title": "CASCOM G1 hosts HR University",
+      "summary": "The Adjutant General Corps’ 42A Human Resources Specialists from across the U.S. Army Combined Arms Support Command sharpened their technical skills and built unit cohesion during a quarterly Human Resources University training event Nov. 19.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581186/cascom-g1-hosts-hr-university",
+      "publishedAt": "2026-12-10T17:55:36Z"
+    },
+    {
+      "id": "8bbce72d2104e743e4a9e5c9",
+      "title": "New Black Hawks extend Rainier Dustoff’s rescue reach across Washington",
+      "summary": "The Washington Army National Guard received three HH-60M Black Hawk helicopters to replace its older UH-60L medical evacuation aircraft.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581180/new-black-hawks-extend-rainier-dustoffs-rescue-reach-across-washington",
+      "publishedAt": "2026-12-10T17:41:40Z"
+    },
+    {
+      "id": "8b9ed32d48ecd8d92ad8b92e",
+      "title": "Michigan Army National Guard, USTRANSCOM J2 Formalize Intelligence Partnership",
+      "summary": "The Michigan Army National Guard and U.S. Transportation Command’s Directorate of Intelligence (J2) formalized a new partnership Oct. 26, 2026, under the Federated Intelligence Program.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581176/michigan-army-national-guard-ustranscom-j2-formalize-intelligence-partnership",
+      "publishedAt": "2026-12-10T17:09:24Z"
+    },
     {
       "id": "f5bb257468bc0082131f75c5",
       "title": "CNO Caudle Announces Creation of U.S. 9th Fleet",
@@ -298,69 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
       "publishedAt": "2026-12-08T19:54:27Z"
-    },
-    {
-      "id": "c30509d621b780c5bd24bdf8",
-      "title": "Utah Guard Welcomes Leaders from US Northern Command and NORAD",
-      "summary": "On Nov. 9, 2026, USNORTHCOM and NORAD leaders visited Roland Wright Air Base to meet with Utah National Guard leadership and discuss the Guard’s capabilities, priorities, and support for homeland defense.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580974/utah-guard-welcomes-leaders-us-northern-command-and-norad",
-      "publishedAt": "2026-12-08T19:39:16Z"
-    },
-    {
-      "id": "4bcc8f9b4ce2beb408bb4889",
-      "title": "New York preparing up to 300 more National Guard members to patrol NYC subways",
-      "summary": "500 National Guard members are already deployed to New York City subways. 300 more will be trained if they are needed, the governor said. The post New York preparing up to 300 more National Guard members to patrol NYC subways appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/new-york-national-guard-subway-2026/",
-      "publishedAt": "2026-12-08T19:32:48Z"
-    },
-    {
-      "id": "d913cbd835a7a99ed761dd0b",
-      "title": "U.S. Service Academies, Office of Naval Research To Host Inaugural Drone Competition in New York City",
-      "summary": "The U.S. Naval Academy, U.S. Military Academy, U.S. Air Force Academy, U.S. Coast Guard Academy and U.S Merchant Marine Academy announced today the inaugural Service Academy Drone Competition will take place on Dec. 11 in New York City ahead of the Army-Navy Game on Dec. 12.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580973/us-service-academies-office-naval-research-host-inaugural-drone-competition-new-york-city",
-      "publishedAt": "2026-12-08T19:14:34Z"
-    },
-    {
-      "id": "f4995d529c181bd2b78a7271",
-      "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
-      "summary": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
-      "publishedAt": "2026-12-08T18:55:00Z"
-    },
-    {
-      "id": "44ad167bb417fe7c62bcc31e",
-      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
-      "summary": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that U.S. carriers use, analysts say.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
-      "publishedAt": "2026-12-08T17:09:06Z"
-    },
-    {
-      "id": "aa5da51d1e9bfd47ce05e8d7",
-      "title": "GAO Report on Weapon Systems Acquisition",
-      "summary": "The following is the Dec. 3, 2026, Government Accountability Office report, Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals. From the Report The Department of Defense wants to have the most advanced weapon systems—such as aircraft and satellites—in the world.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/08/gao-report-on-weapon-systems-acquisition",
-      "publishedAt": "2026-12-08T14:58:52Z"
-    },
-    {
-      "id": "a0e581c524e428880af1013d",
-      "title": "U.S. and Philippine Navy bands perform in Subic Bay, Philippines for Exercise Sama Sama 2026",
-      "summary": "U.S. Navy Musician 1st Class talks about a cultural exchange performance during Exercise Sama Sama 2026.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-philippines-exercise-sama-sama-2026",
-      "publishedAt": "2026-12-08T04:45:00Z"
     }
   ],
   "nextPage": "page-5.json"

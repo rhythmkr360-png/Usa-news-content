@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:09:28Z",
+  "generatedAt": "2026-12-18T05:28:54Z",
   "articles": [
+    {
+      "id": "713a4b9071c8ccde43e35ecb",
+      "title": "11th Annual SANS Services Cup Champion is…",
+      "summary": "WASHINGTON – The 11th Annual SANS Services Cup, part of SANS Cyber Defense Initiative 2026, pitted 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17, and the winning team is… Ten teams, two nights, one trophy…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581775/11th-annual-sans-services-cup-champion",
+      "publishedAt": "2026-12-18T04:59:40Z"
+    },
+    {
+      "id": "8fee60790e45755212890703",
+      "title": "Pride of the Pack: Tech. Sgt. Christopher Brimage",
+      "summary": "U.S. Air Force Tech. Sgt. Christopher Brimage, 8th Maintenance Group quality assurance inspector and Lafayette, Louisiana, native, was recognized as the wing’s Pride of the Pack for the week of Dec. 14-18, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581774/pride-pack-tech-sgt-christopher-brimage",
+      "publishedAt": "2026-12-18T04:42:21Z"
+    },
+    {
+      "id": "96c857e303a3541ae06c52da",
+      "title": "Mustang of the Week: Airman 1st Class Trejon Collins-Shepherd",
+      "summary": "U.S. Air Force Airman 1st Class Trejon Collins-Shepherd, 51st Logistics Readiness Squadron fuels distribution operator, was selected as Mustang of the Week for his vital role in keeping aircraft fueled and ready to support Osan Air Base’s “Fight Tonight” mission.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581772/mustang-week-airman-1st-class-trejon-collins-shepherd",
+      "publishedAt": "2026-12-18T01:37:15Z"
+    },
+    {
+      "id": "78d6648a6eeb8e50186cbc4b",
+      "title": "New mobile app simplifies pay access in Hawaii",
+      "summary": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii — U.S. military personnel, retirees, annuitants, and Department of War (DoW) civilian employees in Hawaii now have immediate, on-the-go access to their personal financial records following the Pentagon’s launch of a new smartphone application Dec. 15, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581769/new-mobile-app-simplifies-pay-access-hawaii",
+      "publishedAt": "2026-12-18T00:48:55Z"
+    },
+    {
+      "id": "89cafb6cb19d825c3fc7fef3",
+      "title": "Travis, Beale Airmen help shape future of contingency contracting",
+      "summary": "U.S. contracting Airmen from Travis and Beale Air Force Bases put a new Contingency Contracting Officer training curriculum to the test during an exercise at Travis AFB, Dec. 9-10, 2026, designed to strengthen expeditionary readiness and prepare Airmen for operations in austere environments.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581765/travis-beale-airmen-help-shape-future-contingency-contracting",
+      "publishedAt": "2026-12-18T00:03:40Z"
+    },
+    {
+      "id": "fd0a7130e7deb7d8ba98d285",
+      "title": "Hawaii-based Marines advance maritime sensing through Project Dynamis",
+      "summary": "From Dec. 8-10, U.S. Marines with 3rd Marine Littoral Regiment’s Maritime Sensing Platoon successfully transmitted radar data across the Pacific from Joint Base Pearl Harbor-Hickam, Hawaii, to Marine Corps Base Camp Pendleton, California, marking the first time 3rd MLR integrated sensor data into the Project Dynamis data-flow effort.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581756/hawaii-based-marines-advance-maritime-sensing-through-project-dynamis",
+      "publishedAt": "2026-12-17T22:20:21Z"
+    },
+    {
+      "id": "97c68485fde53e106342a0f1",
+      "title": "Planes, trains, buses, automobiles - CASCOM AIT Soldiers head home for the holidays",
+      "summary": "Whether by plane, train, bus or automobile, the air was filled with excitement as Soldiers attending training at U.S. Army Combined Arms Support Command (CASCOM) schools, Fort Lee, Va., headed home on holiday block Dec. 17 and 18.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581759/planes-trains-buses-automobiles-cascom-ait-soldiers-head-home-holidays",
+      "publishedAt": "2026-12-17T22:16:35Z"
+    },
     {
       "id": "b7bcae73f5517335faf2e955",
       "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
@@ -298,69 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581624/critical-infrastructure-digital-battlefield-inl-and-arcyber-launch-new-intelligence-training-capability",
       "publishedAt": "2026-12-16T20:34:13Z"
-    },
-    {
-      "id": "9dd865c9935389a96c67b61e",
-      "title": "NH National Guard, State Employees' Association partner for Operation Santa Claus",
-      "summary": "New Hampshire National Guardsmen and state employees teamed up to load and haul thousands of donated Christmas gifts out of the state military reservation in Concord Dec. 16, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581618/nh-national-guard-state-employees-association-partner-operation-santa-claus",
-      "publishedAt": "2026-12-16T20:25:03Z"
-    },
-    {
-      "id": "5e88f4eab38210b386877108",
-      "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-      "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-      "publishedAt": "2026-12-16T20:10:17Z"
-    },
-    {
-      "id": "322657c33c995d00bcafce18",
-      "title": "Army deserter sentenced to more than nine years in prison for child pornography during court-martial at Fort Leonard Wood",
-      "summary": "FORT LEONARD WOOD, Mo. – A Soldier who fled to the United Kingdom to avoid prosecution pleaded guilty to child pornography crimes at the conclusion of his court-martial Dec. 10 at the Fort Leonard Wood courtroom. Pvt. Oliver E. Board, 33, a combat medic assigned to the U.S.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581620/army-deserter-sentenced-more-than-nine-years-prison-child-pornography-during-court-martial-fort-leonard-wood",
-      "publishedAt": "2026-12-16T19:54:40Z"
-    },
-    {
-      "id": "3a35154ab0914ba0938b0608",
-      "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
-      "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
-      "category": "Air Force",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
-      "publishedAt": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2a58b350641e0f6d7bb2b7e2",
-      "title": "Charleston Honors Veterans During Annual Veterans Day Parade",
-      "summary": "Veterans, military families and community members gathered in downtown Charleston or the city's annual Veterans Day Parade, honoring the men and women who have served in the U.S. armed forces on Sunday, Nov. 8, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581616/charleston-honors-veterans-during-annual-veterans-day-parade",
-      "publishedAt": "2026-12-16T19:01:17Z"
-    },
-    {
-      "id": "8a12a6e08a95a1e0f35fedb3",
-      "title": "Maryland National Guard and the Office of the Under Secretary of War (Acquisitions and Sustainment) Cyber Warfare Directorate join forces to host third state of Maryland transportation sector Critical Infrastructure Cybe",
-      "summary": "More than a 100 cybersecurity and critical infrastructure leaders and experts gathered at the Technology Advancement Center in Howard County for the third state-led critical infrastructure cyber resilience workshop focused on the transportation sector, December 02-04, 2026, co-organized by the Maryland National Guard and the Office of the Under…",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581614/maryland-national-guard-and-office-under-secretary-war-acquisitions-and-sustainment-cyber-warfare-directorate-join-forces",
-      "publishedAt": "2026-12-16T18:49:48Z"
-    },
-    {
-      "id": "6c9041c15ee8ba1d9b02d97d",
-      "title": "From Student to Steward: A Park Ranger’s Full-Circle Journey at Albeni Falls Dam",
-      "summary": "More than a decade after U.S. Army Corps of Engineers (USACE) Park Ranger Taylor Johnson inspired fourth-grader McKinley Leslie during a classroom visit, the two now work together at Albeni Falls Dam in Oldtown, Idaho, where Johnson serves as Leslie’s supervisor.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581613/student-steward-park-rangers-full-circle-journey-albeni-falls-dam",
-      "publishedAt": "2026-12-16T18:41:15Z"
     }
   ],
   "nextPage": "pages/page-2.json"
