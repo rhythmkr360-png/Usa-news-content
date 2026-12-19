@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:18:26Z",
+  "generatedAt": "2026-12-19T15:03:53Z",
   "articles": [
     {
       "id": "bdca0cc6164bd2a9d1e959d6",
@@ -28,6 +28,15 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581872/off-duty-navy-sailors-help-injured-motorists-after-yuma-crash",
       "publishedAt": "2026-12-19T02:34:41Z"
+    },
+    {
+      "id": "c8901d7d51a25dc92b8e760c",
+      "title": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defe",
+      "summary": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defense Strategy NewsBreak: Local News & Alerts",
+      "category": "Defense",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQWTBiblhReVF4aUJORWd0ZXh2cDNqbUN6Y0ZFNjFibk5PN0JfZGJUWUdhdnF6NGJWT2FuS2pwV1BsblhDLTVraVg4ZDA1dFpFYlFoVUNXR3FQOHhFc1E0SEpROEF2OExpSVFSYlJhcHZDRTFaTXZZYmZ5aTR4WnRva2pQMklUbnNUbThCNXh0MVBsUDRhc05CMFdFRE41VDFwcU11UGhoc0xoR2JBSURZaS1iV0tfTm03MHhpQ0c2SjBCTVB2ckJGNVd5Z0t2M2FQRVZMbEo4Y09lcTA4U1hXOU1ySy0yaDRxdEU5c2hDWmtXU1RIQWZreVRmbF91NjFIam1kS0p4cFl1NXYtUmlSb1NDNHF2ZGY2Y0dDcERaNy03RUNTMWR1ZDJwRkk1eXhpR2tKVU15NzVTSXpGYmF4SndmdmoxbkxfTjFhNWsyYlc1eVNScGJIb05nUkRlVTE5WWJLUkYxaHRhQXVIRlA5a0U1NFVnZHNvSU1xdWVBMHRkcFA0dVpfN1hnR0ppTVBFS1lMNlBOZWF6VHFvOF83ZG13?oc=5",
+      "publishedAt": "2026-12-19T00:01:00Z"
     },
     {
       "id": "27e3f2d598a6c66cca4872d1",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581737/new-england-districts-nationwide-permit-team-named-usace-national-regulatory-team-year",
       "publishedAt": "2026-12-17T20:08:15Z"
-    },
-    {
-      "id": "5c88ab865d6476e54872eb58",
-      "title": "Washington Air National Guard officer assists passengers during commercial aircraft emergency evacuation",
-      "summary": "When an American Eagle flight returned to St. Louis Lambert International Airport for an emergency evacuation Oct. 17, Washington Air National Guard Col. Rebecca Bissette drew on her military training and experience to help fellow passengers reach safety.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581731/washington-air-national-guard-officer-assists-passengers-during-commercial-aircraft-emergency-evacuation",
-      "publishedAt": "2026-12-17T20:01:22Z"
     }
   ],
   "nextPage": "pages/page-2.json"

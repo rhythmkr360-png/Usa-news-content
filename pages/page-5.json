@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:18:26Z",
+  "generatedAt": "2026-12-19T15:03:53Z",
   "articles": [
+    {
+      "id": "74270302f5250b02d8533b38",
+      "title": "11th Transportation Battalion movement control NCO drives mission readiness for JTF-SG",
+      "summary": "U.S. Army Sgt. 1st Class Nelson Escuderojara, a motor transport operator from Atlanta, Georgia, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 11th Transportation Battalion out of Virginia Beach, Virginia.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581097/11th-transportation-battalion-movement-control-nco-drives-mission-readiness-jtf-sg",
+      "publishedAt": "2026-12-09T22:28:58Z"
+    },
     {
       "id": "caee6ee51aca066ce5cf6802",
       "title": "Army NCO drives mission readiness through mentorship",
@@ -82,51 +91,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
       "publishedAt": "2026-12-09T17:08:21Z"
-    },
-    {
-      "id": "0c5f8a5587aab190c4215b29",
-      "title": "US Navy successfully tests new missile launcher to boost NATO’s power at sea",
-      "summary": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-      "publishedAt": "2026-12-09T14:35:14Z"
-    },
-    {
-      "id": "43a0195fdbe14b8952323985",
-      "title": "The Pentagon needs $45B in new missile money, comptroller says",
-      "summary": "Comptroller Jules Hurst recently laid out what he thinks the Pentagon needs when it comes to munitions funding.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagon-needs-45b-in-new-missile-money-comptroller-says/",
-      "publishedAt": "2026-12-09T14:34:19Z"
-    },
-    {
-      "id": "81c580133a37b33fcf593019",
-      "title": "US-Israel integration measures dropped from defense bill, sources say",
-      "summary": "Provisions to more tightly integrate the U.S. and Israeli militaries and increase intelligence sharing between the two countries have been dropped from the annual defense policy bill.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/09/us-israel-integration-measures-dropped-from-defense-bill-sources-say/",
-      "publishedAt": "2026-12-09T13:33:30Z"
-    },
-    {
-      "id": "4021eeffb93b993aa5472a33",
-      "title": "More than 2,460 troops were relocated from barracks with health and safety risks",
-      "summary": "The relocations were done to comply with new Pentagon instructions to move service members out of barracks where immediate repairs were not possible. The post More than 2,460 troops were relocated from barracks with health and safety risks appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/troops-relocated-barracks-services/",
-      "publishedAt": "2026-12-09T13:00:00Z"
-    },
-    {
-      "id": "539cf97d78ea33879407eba1",
-      "title": "Delivering Christmas: U.S. Navy Connects Deployed Sailors To Home Through Special Assignment Airlift Mission",
-      "summary": "U.S. Sailors and Japanese civilian teammates work to deliver holiday mail to deployed service members and sustain fleet readiness. SAAM Mission...is............",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581024/delivering-christmas-us-navy-connects-deployed-sailors-home-through-special-assignment-airlift-mission",
-      "publishedAt": "2026-12-09T10:10:56Z"
     }
   ]
 }

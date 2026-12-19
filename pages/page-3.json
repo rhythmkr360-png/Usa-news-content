@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:18:26Z",
+  "generatedAt": "2026-12-19T15:03:53Z",
   "articles": [
+    {
+      "id": "c36a9e1fc283b58c6a634fe7",
+      "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
+      "summary": "Members of the U.S. Army Corps of Engineers Sacramento District joined Utah partner agencies in Moab this October to assess flash flood risks and develop safety signage for vulnerable local trails.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+      "publishedAt": "2026-12-16T17:44:22Z"
+    },
     {
       "id": "726e9f7d4a20cad375405429",
       "title": "USAMU Soldiers, Veteran Help Team USA Earn 35 Medals and Eight Olympic Quotas at Championship of the Americas",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581374/soldiers-holiday-tip",
       "publishedAt": "2026-12-13T21:50:55Z"
-    },
-    {
-      "id": "84f0fc4bf45b6a7604e00f34",
-      "title": "Colonel Brian Cooper Receives Bronze Star Medal",
-      "summary": "ATLANTIC CITY AIR NATIONAL GUARD BASE, N.J. -- U.S. Air Force Colonel Brian T. Cooper, Deputy Commander of the 177th Fighter Wing, received the Bronze Star Medal at the Atlantic City Air National Guard Base, New Jersey, Dec. 12, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581372/colonel-brian-cooper-receives-bronze-star-medal",
-      "publishedAt": "2026-12-13T21:09:28Z"
     }
   ],
   "nextPage": "page-4.json"

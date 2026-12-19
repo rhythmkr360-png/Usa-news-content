@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:18:26Z",
+  "generatedAt": "2026-12-19T15:03:53Z",
   "articles": [
+    {
+      "id": "5c88ab865d6476e54872eb58",
+      "title": "Washington Air National Guard officer assists passengers during commercial aircraft emergency evacuation",
+      "summary": "When an American Eagle flight returned to St. Louis Lambert International Airport for an emergency evacuation Oct. 17, Washington Air National Guard Col. Rebecca Bissette drew on her military training and experience to help fellow passengers reach safety.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581731/washington-air-national-guard-officer-assists-passengers-during-commercial-aircraft-emergency-evacuation",
+      "publishedAt": "2026-12-17T20:01:22Z"
+    },
     {
       "id": "d2d8c212e227feb5c8411bfe",
       "title": "Washington National Guard History: A Penny Per Pound and the Baker’s Bay Fishing Strike of 1896",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
       "publishedAt": "2026-12-16T17:45:40Z"
-    },
-    {
-      "id": "c36a9e1fc283b58c6a634fe7",
-      "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
-      "summary": "Members of the U.S. Army Corps of Engineers Sacramento District joined Utah partner agencies in Moab this October to assess flash flood risks and develop safety signage for vulnerable local trails.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
-      "publishedAt": "2026-12-16T17:44:22Z"
     }
   ],
   "nextPage": "page-3.json"
