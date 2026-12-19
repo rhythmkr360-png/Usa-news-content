@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T15:03:53Z",
+  "generatedAt": "2026-12-19T19:07:57Z",
   "articles": [
     {
       "id": "74270302f5250b02d8533b38",
@@ -64,33 +64,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
       "publishedAt": "2026-12-09T20:26:56Z"
-    },
-    {
-      "id": "e384ae5b85e28ec447d861e5",
-      "title": "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones",
-      "summary": "Taipei’s first pair of American SkyGuardian unmanned aerial vehicles are ready to serve in crucial surveillance missions monitoring Chinese forces surrounding the island. The Republic of China Air Force officially commissioned the first MQ-9B SkyGuardians into active service on Tuesday at Hualien Air Base on the island’s east coast.",
-      "category": "Air Force",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/09/taiwans-air-force-commissions-first-batch-of-mq-9-drones",
-      "publishedAt": "2026-12-09T18:03:43Z"
-    },
-    {
-      "id": "c32567723692e3edf3ed5644",
-      "title": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
-      "summary": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn’t absorbed Ukraine’s counter-drone lessons, leaving American forces exposed in the Gulf.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
-      "publishedAt": "2026-12-09T17:42:57Z"
-    },
-    {
-      "id": "007a5d7fdef5b6573ae34e1b",
-      "title": "Officials from 18 states nominate sites for new US base competition",
-      "summary": "The Pentagon has received approximately three dozen proposed locations from both Republican- and Democratic-led states.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/officials-from-18-states-nominate-sites-for-new-us-base-competition/",
-      "publishedAt": "2026-12-09T17:08:21Z"
     }
   ]
 }
