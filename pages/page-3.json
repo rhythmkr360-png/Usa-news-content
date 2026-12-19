@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T19:47:29Z",
+  "generatedAt": "2026-12-19T00:33:32Z",
   "articles": [
+    {
+      "id": "84e48665dcc2a36379596ea5",
+      "title": "Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command",
+      "summary": "The following are Lt. Gen. Patrick Frank’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Frank to be the commander of U.S. Northern Command and commander of North American Aerospace Defense Command. From the Report The hearing saw testimony from Frank.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command",
+      "publishedAt": "2026-12-16T15:24:14Z"
+    },
+    {
+      "id": "2d0582b29c8c709ca5526982",
+      "title": "183 Years of Experience Walks Out the Door: USAG Ansbach Honors Retiring Local National Employees",
+      "summary": "U.S. Army Garrison Ansbach bid farewell to five Local National employees whose combined service to the U.S. Army totals an extraordinary 183 years and two months. Their retirements mark the end of remarkable careers dedicated to supporting Soldiers, families, civilians and mission partners across the Ansbach military community.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581553/183-years-experience-walks-out-door-usag-ansbach-honors-retiring-local-national-employees",
+      "publishedAt": "2026-12-16T11:30:10Z"
+    },
+    {
+      "id": "18682738ed7622d00b536b3f",
+      "title": "JASDF maintainers experience 13th AMU operations from roll call to recovery",
+      "summary": "Weapons airmen from the Japan Air Self-Defense Force’s 3rd Air Wing armament maintenance squadron spent two days working alongside U.S. Air Force Airmen assigned to the 13th Aircraft Maintenance Unit at Misawa Air Base, Japan, Dec. 16-17.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581547/jasdf-maintainers-experience-13th-amu-operations-roll-call-recovery",
+      "publishedAt": "2026-12-16T04:35:52Z"
+    },
+    {
+      "id": "1b1316563d8eaee0c3ea2b00",
+      "title": "Appreciation, Connection and Teamwork",
+      "summary": "Over the past year, the U.S. Army Corps of Engineers Chicago District employees have continued to deliver critical work while navigating change, transition and sustained workloads. Change can bring uncertainty and require additional effort from employees at every level.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581546/appreciation-connection-and-teamwork",
+      "publishedAt": "2026-12-16T03:42:44Z"
+    },
+    {
+      "id": "823813419adcf01578271100",
+      "title": "When the body comes home, but the mind stays",
+      "summary": "U.S. Air Force Senior Airman Travis Knauss, an aerial photographer assigned to the 1st Combat Camera Squadron, shares his experience navigating the psychological challenges of documenting and experiencing an active conflict.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581545/body-comes-home-but-mind-stays",
+      "publishedAt": "2026-12-16T02:38:13Z"
+    },
+    {
+      "id": "8af585607336a31c259dee53",
+      "title": "The 2026 NHARNG State Awards Ceremony",
+      "summary": "The New Hampshire National Guard (NHNG) Adjutant General, Maj. Gen. David Mikolaities, alongside N.H. Governor Kelley Ayotte recognized exceptional service amongst guardsmen and state employees during the 2026 NHARNG state awards ceremony at the Edward Cross Training Center in New Hampshire, Dec. 15, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581541/2026-nharng-state-awards-ceremony",
+      "publishedAt": "2026-12-16T00:26:20Z"
+    },
     {
       "id": "4856cd89ffb480ceeb741cf2",
       "title": "Bronx resident promoted to master sergeant in the New York Army National Guard",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581358/ocd-75-strengthens-operational-readiness-across-indo-pacific",
       "publishedAt": "2026-12-13T04:33:48Z"
-    },
-    {
-      "id": "c987b37e44af771fecc4376f",
-      "title": "New York Army National Guard 1st Sgt. Scott Humphrey, a Nyack resident, assumes responsibility for signal battalion's headquarters company",
-      "summary": "New York Army National Guard 1st Sgt. Scott Humphrey, a Nyack resident, assumed responsibility as the senior enlisted leader of Headquarters and Headquarters Company, 101st Expeditionary Signal Battalion, during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581357/new-york-army-national-guard-1st-sgt-scott-humphrey-nyack-resident-assumes-responsibility-signal-battalions-headquarters-company",
-      "publishedAt": "2026-12-13T00:52:44Z"
-    },
-    {
-      "id": "72c4b071aee71285efb72caa",
-      "title": "NAVELSG Cargo Handlers Inspire Next Generation of Warfighters at Army-Navy STEM Day",
-      "summary": "Sailors assigned to Navy Expeditionary Logistics Support Group (NAVELSG) joined representatives from across the Department of Defense and the U.S. Naval Academy during the Army-Navy Science, Technology, Engineering and Mathematics (STEM) Day and Joint Forces Fair at Orange High School, Dec. 9.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581355/navelsg-cargo-handlers-inspire-next-generation-warfighters-army-navy-stem-day",
-      "publishedAt": "2026-12-12T23:16:02Z"
-    },
-    {
-      "id": "23d1d96360164a557568bad8",
-      "title": "Georgia National Guard Units Home for the Holidays",
-      "summary": "More than 600 of Georgia’s Citizen-Soldiers returned home from deployments in time for Christmas. The Soldiers, representing Georgia National Guard units across the state, were welcomed home in two ceremonies December 11, 2026, after supporting missions on the southern border and in Washington DC.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581352/georgia-national-guard-units-home-holidays",
-      "publishedAt": "2026-12-12T22:34:30Z"
-    },
-    {
-      "id": "4d43a5e6866b2960451bb7df",
-      "title": "JTF-DC Soldiers save a young life!",
-      "summary": "WASHINGTON – U.S. National Guardsmen with the Arkansas National Guard (ARNG), assigned to Joint Task Force-District of Columbia (JTF-DC) in support of the DC Safe and Beautiful mission, render medical aid to unresponsive child at the intersection of Georgia Ave NW and New Hampshire Ave NW near the Petworth Metro Station in Washington, Dec. 5, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581341/jtf-dc-soldiers-save-young-life",
-      "publishedAt": "2026-12-12T15:05:04Z"
-    },
-    {
-      "id": "141b9450f408c9110dd87586",
-      "title": "Orange High School hosts Army-Navy STEM Day, bringing science and military technology to more than 300 students",
-      "summary": "ORANGE, N.J. — More than 300 students at Orange High School explored the worlds of science, technology, engineering and mathematics (STEM) during an Army-Navy STEM Day on December 9, as the U.S. Army and U.S. Navy joined forces to provide hands-on learning experiences and showcase the science and technology behind today's military.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581351/orange-high-school-hosts-army-navy-stem-day-bringing-science-and-military-technology-more-than-300-students",
-      "publishedAt": "2026-12-12T14:30:44Z"
-    },
-    {
-      "id": "cb1d8272fa4d2ee9266aabcf",
-      "title": "USS John Finn (DDG 113) returns to Yokosuka following 11-month combat deployment supporting Operation Epic Fury",
-      "summary": "U.S. Navy Arleigh Burke-class guided missile destroyer USS John Finn (DDG 113), with embarked Helicopter Maritime Strike Squadron (HSM) 51, Detachment 5, returned to its forward-deployed homeport at Commander, Fleet Activities (CFAY) Yokosuka, Japan, Dec. 12, concluding a 337-day deployment across the U.S.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
-      "publishedAt": "2026-12-12T07:23:18Z"
     }
   ],
   "nextPage": "page-4.json"

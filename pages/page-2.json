@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T19:47:29Z",
+  "generatedAt": "2026-12-19T00:33:32Z",
   "articles": [
+    {
+      "id": "dbcca562ac60f5807c459d61",
+      "title": "Promise to Truth Fulfilled, Over a Century After Their Deaths",
+      "summary": "Over a century ago, three Jewish American soldiers fought valiantly on the war-torn battlefields of France and died for our nation. Their faith sustained them through the horrors of World War I and guided them to peace in eternity. Initially buried overseas, Pvt. David Latken, Cpl. Jacob Leifer and Pvt. 1st Class Benjamin P.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581708/promise-truth-fulfilled-over-century-after-their-deaths",
+      "publishedAt": "2026-12-17T17:47:16Z"
+    },
+    {
+      "id": "081d5ff74928d04f2ea14f18",
+      "title": "Clifton Park resident promoted to master sergeant in the New York Army National Guard",
+      "summary": "U.S. Army Master Sgt. Luis Tineo, a Clifton Park resident, was promoted to his current rank Dec. 13, 2026, during a ceremony at Camp Smith Training Site. His date of rank is Nov. 25, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581706/clifton-park-resident-promoted-master-sergeant-new-york-army-national-guard",
+      "publishedAt": "2026-12-17T17:20:58Z"
+    },
+    {
+      "id": "11ba2c4f8645049c6b0e5aea",
+      "title": "Sailor Lost at Sea for More Than Half a Century Laid to Rest",
+      "summary": "U.S. Coast Guard Seaman Michael Coleman finally came home to rest at Arlington National Cemetery (ANC) on Nov. 9. Coleman disappeared while on a search and rescue mission off of Key west, Florida in June of 1974. His remains were never recovered and he is presumed dead.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581705/sailor-lost-sea-more-than-half-century-laid-rest",
+      "publishedAt": "2026-12-17T17:19:02Z"
+    },
+    {
+      "id": "96cacf1b85480fc340193b91",
+      "title": "621 CRW Supports Exercise Steel Knight 26",
+      "summary": "SAN DIEGO – Airmen from the 621st Mobility Support Operations Squadron and the 921st Contingency Response Squadron integrated with U.S. Marines, Sailors and fellow Airmen during Exercise Steel Knight 26, Nov. 30-Dec. 11, 2026, to rehearse air mobility support for a distributed force across Southern California, Arizona and Florida.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581699/621-crw-supports-exercise-steel-knight-26",
+      "publishedAt": "2026-12-17T17:01:41Z"
+    },
+    {
+      "id": "701db0960dc076b6a76b1356",
+      "title": "621 CRW Supports Exercise Steel Knight 26",
+      "summary": "SAN DIEGO – Airmen from the 621st Mobility Support Operations Squadron and the 921st Contingency Response Squadron integrated with U.S. Marines, Sailors and fellow Airmen during Exercise Steel Knight 26, Nov. 30-Dec. 11, 2026, to rehearse air mobility support for a distributed force across Southern California, Arizona and Florida.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581695/621-crw-supports-exercise-steel-knight-26",
+      "publishedAt": "2026-12-17T17:00:47Z"
+    },
+    {
+      "id": "81336af733e1b5a504daf05c",
+      "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+      "summary": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition stalled it in the House of Representatives.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "publishedAt": "2026-12-17T16:59:43Z"
+    },
     {
       "id": "bb6d76e05e29314220929c03",
       "title": "Sound Survey Helps Plan Breakwater Repairs Below the Surface of Lake Erie",
@@ -307,60 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
       "publishedAt": "2026-12-16T16:31:42Z"
-    },
-    {
-      "id": "84e48665dcc2a36379596ea5",
-      "title": "Opening Remarks from Lt. Gen. Patrick Frank to lead U.S. Northern Command",
-      "summary": "The following are Lt. Gen. Patrick Frank’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Frank to be the commander of U.S. Northern Command and commander of North American Aerospace Defense Command. From the Report The hearing saw testimony from Frank.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/16/opening-remarks-from-lt-gen-patrick-frank-to-lead-u-s-northern-command",
-      "publishedAt": "2026-12-16T15:24:14Z"
-    },
-    {
-      "id": "2d0582b29c8c709ca5526982",
-      "title": "183 Years of Experience Walks Out the Door: USAG Ansbach Honors Retiring Local National Employees",
-      "summary": "U.S. Army Garrison Ansbach bid farewell to five Local National employees whose combined service to the U.S. Army totals an extraordinary 183 years and two months. Their retirements mark the end of remarkable careers dedicated to supporting Soldiers, families, civilians and mission partners across the Ansbach military community.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581553/183-years-experience-walks-out-door-usag-ansbach-honors-retiring-local-national-employees",
-      "publishedAt": "2026-12-16T11:30:10Z"
-    },
-    {
-      "id": "18682738ed7622d00b536b3f",
-      "title": "JASDF maintainers experience 13th AMU operations from roll call to recovery",
-      "summary": "Weapons airmen from the Japan Air Self-Defense Force’s 3rd Air Wing armament maintenance squadron spent two days working alongside U.S. Air Force Airmen assigned to the 13th Aircraft Maintenance Unit at Misawa Air Base, Japan, Dec. 16-17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581547/jasdf-maintainers-experience-13th-amu-operations-roll-call-recovery",
-      "publishedAt": "2026-12-16T04:35:52Z"
-    },
-    {
-      "id": "1b1316563d8eaee0c3ea2b00",
-      "title": "Appreciation, Connection and Teamwork",
-      "summary": "Over the past year, the U.S. Army Corps of Engineers Chicago District employees have continued to deliver critical work while navigating change, transition and sustained workloads. Change can bring uncertainty and require additional effort from employees at every level.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581546/appreciation-connection-and-teamwork",
-      "publishedAt": "2026-12-16T03:42:44Z"
-    },
-    {
-      "id": "823813419adcf01578271100",
-      "title": "When the body comes home, but the mind stays",
-      "summary": "U.S. Air Force Senior Airman Travis Knauss, an aerial photographer assigned to the 1st Combat Camera Squadron, shares his experience navigating the psychological challenges of documenting and experiencing an active conflict.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581545/body-comes-home-but-mind-stays",
-      "publishedAt": "2026-12-16T02:38:13Z"
-    },
-    {
-      "id": "8af585607336a31c259dee53",
-      "title": "The 2026 NHARNG State Awards Ceremony",
-      "summary": "The New Hampshire National Guard (NHNG) Adjutant General, Maj. Gen. David Mikolaities, alongside N.H. Governor Kelley Ayotte recognized exceptional service amongst guardsmen and state employees during the 2026 NHARNG state awards ceremony at the Edward Cross Training Center in New Hampshire, Dec. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581541/2026-nharng-state-awards-ceremony",
-      "publishedAt": "2026-12-16T00:26:20Z"
     }
   ],
   "nextPage": "page-3.json"

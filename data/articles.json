@@ -1,5 +1,59 @@
 [
   {
+    "id": "27e3f2d598a6c66cca4872d1",
+    "title": "Recognizing Our Warfighters: 1st MLG Sailor Earns George William ‘Doc’ Piercy Award",
+    "summary": "MARINE CORPS BASE CAMP PENDLETON, Calif. – U.S. Navy Petty Officer 1st Class Ryan M. Bobadilla, a hospital corpsman with 1st Medical Battalion, 1st Marine Logistics Group, was awarded the Chief Hospital Corpsman George William ‘Doc’ Piercy Award on Dec. 14, 2026, Camp Pendleton, California.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581865/recognizing-our-warfighters-1st-mlg-sailor-earns-george-william-doc-piercy-award",
+    "publishedAt": "2026-12-18T23:02:00Z"
+  },
+  {
+    "id": "bea6986220bce71e195a881d",
+    "title": "‘Fulfill the Demands of Our Country’",
+    "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S.",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
+    "publishedAt": "2026-12-18T22:43:12Z"
+  },
+  {
+    "id": "b0175a575d5a4d13ce8f488c",
+    "title": "USSPACECOM completes APOLLO INSIGHT wargame series with fourth TTX focused on space support to transregional missile defense",
+    "summary": "U.S. Space Command held its fourth and final APOLLO INSIGHT Commercial Integration Wargame exercise of the year at the Aerospace Corporation in Colorado Springs, Colorado, on December 16, 2026.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581861/usspacecom-completes-apollo-insight-wargame-series-with-fourth-ttx-focused-space-support-transregional-missile-defense",
+    "publishedAt": "2026-12-18T21:37:15Z"
+  },
+  {
+    "id": "cbb1b8b63f8240f295f3151e",
+    "title": "Wisconsin Challenge Academy cadets assist Fort McCoy with training area cleanup, resource stewardship",
+    "summary": "Wisconsin Challenge Academy Class 57 cadets assisted U.S. Army Garrison-Fort McCoy with cleanup efforts at two former forward operating base training locations in early December, helping prepare the areas for future restoration and rehabilitation.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581854/wisconsin-challenge-academy-cadets-assist-fort-mccoy-with-training-area-cleanup-resource-stewardship",
+    "publishedAt": "2026-12-18T20:33:57Z"
+  },
+  {
+    "id": "4e0f8a334638cc621e7ba3de",
+    "title": "Five Latin America and Caribbean District team members earn the de Fleury Medal",
+    "summary": "The U.S. Army Corps of Engineers (USACE) Latin America and Caribbean District has awarded the Steel de Fleury Medal to five team members whose service, professionalism, leadership and technical mastery have strengthened the district's mission. During the award ceremony, Lt. Col.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/581850/five-latin-america-and-caribbean-district-team-members-earn-de-fleury-medal",
+    "publishedAt": "2026-12-18T20:23:16Z"
+  },
+  {
+    "id": "3e0eedcb85fced29d9e0885d",
+    "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
+    "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic’s Marauder MUSV departed the Port of Charleston on Tuesday for the maritime sustainment mission in the Army’s most intensive at-sea sustainment demonstration to date.",
+    "category": "Army",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
+    "publishedAt": "2026-12-18T19:50:53Z"
+  },
+  {
     "id": "58d4b92a214a317c305d0eb3",
     "title": "Army base ‘purges’ gun registry to comply with new Pentagon rules allowing personal firearms",
     "summary": "The notice for Fort Leavenworth, Kansas, follows new Pentagon rules for carrying, storing, and transporting personally owned guns on base. The post Army base ‘purges’ gun registry to comply with new Pentagon rules allowing personal firearms appeared first on Task & Purpose .",
@@ -1528,77 +1582,5 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/581004/ca-air-guards-195th-wing-exercise-lifts-veil-virtual-and-distributed-command-and-control",
     "publishedAt": "2026-12-09T01:34:42Z"
-  },
-  {
-    "id": "e57c1dcde7778404221e34ab",
-    "title": "U.S., Japanese EOD Teams Strengthen Mine Countermeasure Integration During 3JA",
-    "summary": "U.S. Marines, Sailors and members of the Japan Maritime Self-Defense Force conducted bilateral explosive ordnance disposal training during 3JA EODEX from Nov. 13 to 26, 2026 strengthening their ability to integrate during underwater mine countermeasure operations.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581000/us-japanese-eod-teams-strengthen-mine-countermeasure-integration-during-3ja",
-    "publishedAt": "2026-12-08T23:54:15Z"
-  },
-  {
-    "id": "4be07394ee272acc1e682a6d",
-    "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
-    "summary": "Air Force Secretary Troy Meink confirmed that the U.S. began testing weapons in space, arguing the need for access to “probably one of the largest economic zones there is.”",
-    "category": "Air Force",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
-    "publishedAt": "2026-12-08T22:29:40Z"
-  },
-  {
-    "id": "a196c272db4b68c71add9d53",
-    "title": "Fort McCoy’s $55.76 million Officers Quarters Project reaches 90 percent completion in December",
-    "summary": "Construction of two new Collective Training Officers Quarters buildings at Fort McCoy has surpassed 90 percent completion, with work continuing on interior finishes, mechanical systems, and final construction activities, according to a Dec. 4 update from the U.S. Army Corps of Engineers.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580995/fort-mccoys-5576-million-officers-quarters-project-reaches-90-percent-completion-december",
-    "publishedAt": "2026-12-08T22:09:58Z"
-  },
-  {
-    "id": "966c5c8d4f3bc61cd4c91bdd",
-    "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-    "summary": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.’s layered drone defense priorities.",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
-    "publishedAt": "2026-12-08T21:50:00Z"
-  },
-  {
-    "id": "253158014ceac8a282d6f887",
-    "title": "Airmen, employees awarded for 2026 honors",
-    "summary": "Leaders, Airmen, civilian employees and family members and community supporters of the 127th Wing, Michigan Air National Guard, gathered Dec. 6, 2026, to recognize the organization’s top performers for 2026.",
-    "category": "Air Force",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580994/airmen-employees-awarded-2026-honors",
-    "publishedAt": "2026-12-08T21:30:53Z"
-  },
-  {
-    "id": "5f6d1ce68145e1d575a54df5",
-    "title": "Community Volunteers Inspire Montana’s Next Generation of STEAM Leaders Through STARBASE Advanced",
-    "summary": "HELENA, Mont. – Across Helena and Great Falls, 45 community volunteers are helping middle school students explore new possibilities through science, technology, engineering, art and design, and mathematics (STEAM) as part of Montana’s STARBASE Advanced program.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/580985/community-volunteers-inspire-montanas-next-generation-steam-leaders-through-starbase-advanced",
-    "publishedAt": "2026-12-08T20:49:54Z"
-  },
-  {
-    "id": "da446b9adcd3a2bba8e62e64",
-    "title": "DoD acquisition reforms hindered by internal resistance, external limits: GAO",
-    "summary": "An ongoing transformation for Pentagon acquisitions still “risks perpetuating traditional, program-centric weapon systems acquisition under a new label,” according to a report from the Government Accountability Office.",
-    "category": "Defense",
-    "sourceName": "Breaking Defense",
-    "sourceUrl": "https://breakingdefense.com/2026/12/dod-acquisition-reforms-hindered-by-internal-resistance-external-limits-gao/",
-    "publishedAt": "2026-12-08T20:33:00Z"
-  },
-  {
-    "id": "3dced6a19787ea09001982d9",
-    "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
-    "summary": "Aircraft carrier USS George Washington (CVN-73) is now operating in the Pacific Ocean off Japan as the carrier makes its way home to Yokosuka following a Middle East deployment.",
-    "category": "Navy",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
-    "publishedAt": "2026-12-08T19:54:27Z"
   }
 ]

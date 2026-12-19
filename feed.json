@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T19:47:29Z",
+  "generatedAt": "2026-12-19T00:33:32Z",
   "articles": [
+    {
+      "id": "27e3f2d598a6c66cca4872d1",
+      "title": "Recognizing Our Warfighters: 1st MLG Sailor Earns George William ‘Doc’ Piercy Award",
+      "summary": "MARINE CORPS BASE CAMP PENDLETON, Calif. – U.S. Navy Petty Officer 1st Class Ryan M. Bobadilla, a hospital corpsman with 1st Medical Battalion, 1st Marine Logistics Group, was awarded the Chief Hospital Corpsman George William ‘Doc’ Piercy Award on Dec. 14, 2026, Camp Pendleton, California.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581865/recognizing-our-warfighters-1st-mlg-sailor-earns-george-william-doc-piercy-award",
+      "publishedAt": "2026-12-18T23:02:00Z"
+    },
+    {
+      "id": "bea6986220bce71e195a881d",
+      "title": "‘Fulfill the Demands of Our Country’",
+      "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
+      "publishedAt": "2026-12-18T22:43:12Z"
+    },
+    {
+      "id": "b0175a575d5a4d13ce8f488c",
+      "title": "USSPACECOM completes APOLLO INSIGHT wargame series with fourth TTX focused on space support to transregional missile defense",
+      "summary": "U.S. Space Command held its fourth and final APOLLO INSIGHT Commercial Integration Wargame exercise of the year at the Aerospace Corporation in Colorado Springs, Colorado, on December 16, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581861/usspacecom-completes-apollo-insight-wargame-series-with-fourth-ttx-focused-space-support-transregional-missile-defense",
+      "publishedAt": "2026-12-18T21:37:15Z"
+    },
+    {
+      "id": "cbb1b8b63f8240f295f3151e",
+      "title": "Wisconsin Challenge Academy cadets assist Fort McCoy with training area cleanup, resource stewardship",
+      "summary": "Wisconsin Challenge Academy Class 57 cadets assisted U.S. Army Garrison-Fort McCoy with cleanup efforts at two former forward operating base training locations in early December, helping prepare the areas for future restoration and rehabilitation.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581854/wisconsin-challenge-academy-cadets-assist-fort-mccoy-with-training-area-cleanup-resource-stewardship",
+      "publishedAt": "2026-12-18T20:33:57Z"
+    },
+    {
+      "id": "4e0f8a334638cc621e7ba3de",
+      "title": "Five Latin America and Caribbean District team members earn the de Fleury Medal",
+      "summary": "The U.S. Army Corps of Engineers (USACE) Latin America and Caribbean District has awarded the Steel de Fleury Medal to five team members whose service, professionalism, leadership and technical mastery have strengthened the district's mission. During the award ceremony, Lt. Col.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581850/five-latin-america-and-caribbean-district-team-members-earn-de-fleury-medal",
+      "publishedAt": "2026-12-18T20:23:16Z"
+    },
+    {
+      "id": "3e0eedcb85fced29d9e0885d",
+      "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
+      "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic’s Marauder MUSV departed the Port of Charleston on Tuesday for the maritime sustainment mission in the Army’s most intensive at-sea sustainment demonstration to date.",
+      "category": "Army",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
+      "publishedAt": "2026-12-18T19:50:53Z"
+    },
     {
       "id": "58d4b92a214a317c305d0eb3",
       "title": "Army base ‘purges’ gun registry to comply with new Pentagon rules allowing personal firearms",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581724/answering-call-new-england-district-team-rallies-holiday-toy-and-food-drives",
       "publishedAt": "2026-12-17T19:26:45Z"
-    },
-    {
-      "id": "dbcca562ac60f5807c459d61",
-      "title": "Promise to Truth Fulfilled, Over a Century After Their Deaths",
-      "summary": "Over a century ago, three Jewish American soldiers fought valiantly on the war-torn battlefields of France and died for our nation. Their faith sustained them through the horrors of World War I and guided them to peace in eternity. Initially buried overseas, Pvt. David Latken, Cpl. Jacob Leifer and Pvt. 1st Class Benjamin P.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581708/promise-truth-fulfilled-over-century-after-their-deaths",
-      "publishedAt": "2026-12-17T17:47:16Z"
-    },
-    {
-      "id": "081d5ff74928d04f2ea14f18",
-      "title": "Clifton Park resident promoted to master sergeant in the New York Army National Guard",
-      "summary": "U.S. Army Master Sgt. Luis Tineo, a Clifton Park resident, was promoted to his current rank Dec. 13, 2026, during a ceremony at Camp Smith Training Site. His date of rank is Nov. 25, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581706/clifton-park-resident-promoted-master-sergeant-new-york-army-national-guard",
-      "publishedAt": "2026-12-17T17:20:58Z"
-    },
-    {
-      "id": "11ba2c4f8645049c6b0e5aea",
-      "title": "Sailor Lost at Sea for More Than Half a Century Laid to Rest",
-      "summary": "U.S. Coast Guard Seaman Michael Coleman finally came home to rest at Arlington National Cemetery (ANC) on Nov. 9. Coleman disappeared while on a search and rescue mission off of Key west, Florida in June of 1974. His remains were never recovered and he is presumed dead.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581705/sailor-lost-sea-more-than-half-century-laid-rest",
-      "publishedAt": "2026-12-17T17:19:02Z"
-    },
-    {
-      "id": "96cacf1b85480fc340193b91",
-      "title": "621 CRW Supports Exercise Steel Knight 26",
-      "summary": "SAN DIEGO – Airmen from the 621st Mobility Support Operations Squadron and the 921st Contingency Response Squadron integrated with U.S. Marines, Sailors and fellow Airmen during Exercise Steel Knight 26, Nov. 30-Dec. 11, 2026, to rehearse air mobility support for a distributed force across Southern California, Arizona and Florida.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581699/621-crw-supports-exercise-steel-knight-26",
-      "publishedAt": "2026-12-17T17:01:41Z"
-    },
-    {
-      "id": "701db0960dc076b6a76b1356",
-      "title": "621 CRW Supports Exercise Steel Knight 26",
-      "summary": "SAN DIEGO – Airmen from the 621st Mobility Support Operations Squadron and the 921st Contingency Response Squadron integrated with U.S. Marines, Sailors and fellow Airmen during Exercise Steel Knight 26, Nov. 30-Dec. 11, 2026, to rehearse air mobility support for a distributed force across Southern California, Arizona and Florida.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581695/621-crw-supports-exercise-steel-knight-26",
-      "publishedAt": "2026-12-17T17:00:47Z"
-    },
-    {
-      "id": "81336af733e1b5a504daf05c",
-      "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
-      "summary": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition stalled it in the House of Representatives.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
-      "publishedAt": "2026-12-17T16:59:43Z"
     }
   ],
   "nextPage": "pages/page-2.json"
