@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:33:32Z",
+  "generatedAt": "2026-12-19T09:18:26Z",
   "articles": [
+    {
+      "id": "d2d8c212e227feb5c8411bfe",
+      "title": "Washington National Guard History: A Penny Per Pound and the Baker’s Bay Fishing Strike of 1896",
+      "summary": "In April 1896, a dispute over salmon prices and fishing rights along the Columbia River escalated into violence, prompting Gov. John McGraw to activate the Washington National Guard. What began as an anticipated 10-day mission became nearly three months of waterfront security, armed boat patrols and harsh weather conditions.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581735/washington-national-guard-history-penny-per-pound-and-bakers-bay-fishing-strike-1896",
+      "publishedAt": "2026-12-17T20:01:13Z"
+    },
+    {
+      "id": "9a3a7c3fa31446fd1db9bfcb",
+      "title": "Montgomery resident promoted to master sergeant in the New York Army National Guard",
+      "summary": "U.S. Army Master Sgt. Patricia Rios, a Montgomery resident, was promoted to her current rank Dec. 17, 2026, during a ceremony at Camp Smith Training Site. Her date of rank is Dec. 11, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581732/montgomery-resident-promoted-master-sergeant-new-york-army-national-guard",
+      "publishedAt": "2026-12-17T19:56:28Z"
+    },
+    {
+      "id": "ee007e369de3d1ce6bfb51db",
+      "title": "Answering the call: New England District Team rallies for holiday toy and food drives",
+      "summary": "CONCORD, Mass. - Whether deploying to respond to a national disaster or supporting neighbors in need, the U.S. Army Corps of Engineers New England District team is renowned for answering the call. This holiday season, district team members channeled that signature dedication into two of their largest annual charity events. Partnering with the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581724/answering-call-new-england-district-team-rallies-holiday-toy-and-food-drives",
+      "publishedAt": "2026-12-17T19:26:45Z"
+    },
     {
       "id": "dbcca562ac60f5807c459d61",
       "title": "Promise to Truth Fulfilled, Over a Century After Their Deaths",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
       "publishedAt": "2026-12-16T17:44:22Z"
-    },
-    {
-      "id": "726e9f7d4a20cad375405429",
-      "title": "USAMU Soldiers, Veteran Help Team USA Earn 35 Medals and Eight Olympic Quotas at Championship of the Americas",
-      "summary": "Soldiers and a veteran of the U.S. Army Marksmanship Unit played a pivotal role in Team USA's success at the 15th Championship of the Americas, combining for 24 medals, four Olympic quota places and two world-record-equaling performances as the United States captured 35 medals and secured eight quota spots for the Los Angeles 2028 Olympic Games.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581592/usamu-soldiers-veteran-help-team-usa-earn-35-medals-and-eight-olympic-quotas-championship-americas",
-      "publishedAt": "2026-12-16T17:39:27Z"
-    },
-    {
-      "id": "c8df2aa10c5de8110dbde705",
-      "title": "General Atomics to spend around $600 million to resume Reaper drone production",
-      "summary": "U.S. defense firm General Atomics is taking steps to resume its MQ-9 Reaper drone production line in San Diego with an estimated expenditure of about $600 million.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
-      "publishedAt": "2026-12-16T17:07:49Z"
-    },
-    {
-      "id": "c3a03782a74773f77738b9b7",
-      "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment",
-      "summary": "Fleet replenishment oiler USNS Henry J. Kaiser (T-AO-187) was presented the Presidential Unit Citation award on Tuesday for supporting the Abraham Lincoln Carrier Strike Group’s historic Middle East deployment.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
-      "publishedAt": "2026-12-16T16:31:42Z"
     }
   ],
   "nextPage": "page-3.json"

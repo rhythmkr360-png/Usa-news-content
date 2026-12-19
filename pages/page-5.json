@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:33:32Z",
+  "generatedAt": "2026-12-19T09:18:26Z",
   "articles": [
+    {
+      "id": "caee6ee51aca066ce5cf6802",
+      "title": "Army NCO drives mission readiness through mentorship",
+      "summary": "U.S. Army Sgt. Desmond Smith, a transportation management coordinator from Chicago, Illinois, is currently deployed to Naval Station Guantanamo Bay, Cuba, with the 7th Transportation Brigade out of Fort Eustis, Virginia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581101/army-nco-drives-mission-readiness-through-mentorship",
+      "publishedAt": "2026-12-09T22:26:31Z"
+    },
+    {
+      "id": "438b423f5bed15f92d66a76d",
+      "title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
+      "summary": "The official said the US retains “capabilities” to support Ukraine and learn their hard-won battlefield lessons.",
+      "category": "Army",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official/",
+      "publishedAt": "2026-12-09T21:36:19Z"
+    },
+    {
+      "id": "94f83649453b23c7234025ad",
+      "title": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United Sta",
+      "summary": "NBC 6. . The Cuban government says its air defense units acted with restraint after a small plane flew over Havana on Friday. Cuban officials claim the aircraft was piloted by a Canadian and have called on the United States to investigate the incident. #Cuba #Havana #Flight #Pilot #EEUU Facebook",
+      "category": "Air Force",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkp1dkx2X3JwVng1bUU5TTlsZVlrU1haSjZvaFBKT0VyMExBMnpta3FTTjdjeW5mYUJ6QjZsMWVROVpEOEw2TFFQWVZtMXdHR3doS3pVY0IxWUIxZndmNmRyLUFBbTcwTERYOGVOcmo4N3BLUXNydmtoVDZEVG9pZWtDb0piZTQwdHlUR1JjWXo0cEVwUjJ5bFZCNkJGaDlOQ1d2N3N1VGlBRHlDR2J3MDU2NWxkSXdNZUdKSW1mVzBUTFRjX3pOZU0xWFVLQlhuLWVzZ3MzQm5Za25TR0RHVQ?oc=5",
+      "publishedAt": "2026-12-09T21:34:10Z"
+    },
     {
       "id": "f40164f4df00b18cd101bc93",
       "title": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
@@ -100,51 +127,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581024/delivering-christmas-us-navy-connects-deployed-sailors-home-through-special-assignment-airlift-mission",
       "publishedAt": "2026-12-09T10:10:56Z"
-    },
-    {
-      "id": "eee086767319a99a604b5c16",
-      "title": "CNFK, ROK Fleet, and Busan Leaders Strengthen Maritime Readiness and Defense Cooperation",
-      "summary": "U.S. Navy Rear Adm. Sharif Calfee, commander, U.S. Naval Forces Korea, joined Republic of Korea (ROK) Navy Vice Adm. Kwak Kwang-seop, commander, ROK Fleet, and Jeon Jae-soo, mayor of Busan Metropolitan City, for an office call aboard the ROK Navy Aegis-equipped guided-missile destroyer ROKS Seoae Ryu Seong-ryong at Busan Naval Base, Dec. 9.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581022/cnfk-rok-fleet-and-busan-leaders-strengthen-maritime-readiness-and-defense-cooperation",
-      "publishedAt": "2026-12-09T07:41:34Z"
-    },
-    {
-      "id": "639d142615d85f5121d153ff",
-      "title": "Army, Navy volunteers package meals for New Jersey families during Army–Navy Week",
-      "summary": "HILLSIDE, N.J. — U.S. Army Soldiers and U.S. Navy Sailors joined forces Dec. 8 to package meals and prepare boxes for shipment to people in need while volunteering at the Community FoodBank of New Jersey in Hillside.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581008/army-navy-volunteers-package-meals-new-jersey-families-during-army-navy-week",
-      "publishedAt": "2026-12-09T04:08:22Z"
-    },
-    {
-      "id": "a32d52897d8ad24fb2f08658",
-      "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
-      "summary": "The U.S. Space Force named Mission Delta 3’s Team B the Guardian Arena IV champion Dec. 8 at the Space Force Association’s Spacepower Conference in Orlando. Capt. Maxwell Kleinhenz, 1st Lt. Cristian Montelongo and 1st Lt. William Yates finished first in a record field of 40 teams.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581009/mission-delta-3-tops-record-field-40-teams-win-guardian-arena-iv",
-      "publishedAt": "2026-12-09T03:40:51Z"
-    },
-    {
-      "id": "81e9d76b07157ab803ec7769",
-      "title": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of",
-      "summary": "Fourteen sailors across nine U.S. Navy carrier strike groups died by suicide this year and another 124 attempted to take their own lives, according to figures provided to Congress amid growing scrutiny of the welfare of U.S. troops during the war with Iran. Read more: https://nyti.ms/4lBzT2P Facebook",
-      "category": "Navy",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeVE2LTNTWWx5V3RZSGZuUGNvdkFudk50a3laNDlHdWhWLXAzSkNPVXV4ZTRBeEFLQldMcGR0Y05hUHJCNy1halJqVlZheTRhSHlkYzBCa3BXenR6NG5CVUtZRmczamdLb3VUNUFHZzJyU1ZhUGlfRGJMdDAtczRHaUFNMUdKOFJtWUZsTVg1anRGRW1acWV0UERhQk1faUhMREtmbU14Y1g5RXZ1eXJicU13SzZwU1ZXak5tUlFEN1N5N1lnX09CamI5TG5XTGhlQTdRNQ?oc=5",
-      "publishedAt": "2026-12-09T02:02:04Z"
-    },
-    {
-      "id": "8d1d3f7595d34c7729f98758",
-      "title": "CA Air Guard’s 195th Wing exercise lifts the veil on virtual and distributed command and control",
-      "summary": "The scenario is dire: After the nation of Veyran invaded Rook Island, trapping thousands of civilians, the nation of Asteria launched a high-stakes rescue mission amidst collapsing infrastructure.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581004/ca-air-guards-195th-wing-exercise-lifts-veil-virtual-and-distributed-command-and-control",
-      "publishedAt": "2026-12-09T01:34:42Z"
     }
   ]
 }
