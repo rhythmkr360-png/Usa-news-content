@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T19:07:57Z",
+  "generatedAt": "2026-12-19T23:53:52Z",
   "articles": [
+    {
+      "id": "4a94bd197620abee5b3b6d68",
+      "title": "Back-to-Back Excellence: 780th MIB Career Counselors Earn Consecutive INSCOM Victories",
+      "summary": "FORT BELVOIR, Va. – Staff Sgt. Ambria T. Crooks, a career counselor with the 781st Military Intelligence Battalion (Cyber), won the Fiscal Year 2027 U.S. Army Intelligence and Security Command (INSCOM) Career Counselor of the Year Board.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581744/back-back-excellence-780th-mib-career-counselors-earn-consecutive-inscom-victories",
+      "publishedAt": "2026-12-17T20:36:44Z"
+    },
+    {
+      "id": "e1d7d0318434dbd648147f44",
+      "title": "New England District’s Nationwide Permit Team named USACE National Regulatory Team of the Year",
+      "summary": "CONCORD, Mass. – The New England District’s Nationwide Permit Project Delivery Team has been named the U.S. Army Corps of Engineers National Regulatory Team of the Year for 2026. The team received its award during the District’s holiday awards ceremony, Dec. 11, at the Concord Park headquarters in Concord.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581737/new-england-districts-nationwide-permit-team-named-usace-national-regulatory-team-year",
+      "publishedAt": "2026-12-17T20:08:15Z"
+    },
     {
       "id": "5c88ab865d6476e54872eb58",
       "title": "Washington Air National Guard officer assists passengers during commercial aircraft emergency evacuation",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
       "publishedAt": "2026-12-16T18:00:51Z"
-    },
-    {
-      "id": "9243a5ecbc91275127c235ad",
-      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
-      "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
-      "publishedAt": "2026-12-16T17:59:53Z"
-    },
-    {
-      "id": "b098d22b207da3b844d0425a",
-      "title": "1st TSC and ARTRANS support rapid force projection with large port operation in Jordan",
-      "summary": "In coordination with 1st Theater Sustainment Command, U.S. Army Transportation Command's CENTCOM AOR branch, the 595th Transportation Surface Brigade, conducts debarkation operations on the MV Cape Kennedy at the Port of Aqaba, in Jordan.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
-      "publishedAt": "2026-12-16T17:45:40Z"
     }
   ],
   "nextPage": "page-3.json"

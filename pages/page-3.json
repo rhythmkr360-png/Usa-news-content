@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T19:07:57Z",
+  "generatedAt": "2026-12-19T23:53:52Z",
   "articles": [
+    {
+      "id": "9243a5ecbc91275127c235ad",
+      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+      "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "publishedAt": "2026-12-16T17:59:53Z"
+    },
+    {
+      "id": "b098d22b207da3b844d0425a",
+      "title": "1st TSC and ARTRANS support rapid force projection with large port operation in Jordan",
+      "summary": "In coordination with 1st Theater Sustainment Command, U.S. Army Transportation Command's CENTCOM AOR branch, the 595th Transportation Surface Brigade, conducts debarkation operations on the MV Cape Kennedy at the Port of Aqaba, in Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
+      "publishedAt": "2026-12-16T17:45:40Z"
+    },
     {
       "id": "c36a9e1fc283b58c6a634fe7",
       "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
@@ -343,24 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
       "publishedAt": "2026-12-14T15:56:37Z"
-    },
-    {
-      "id": "a2e38b4bbb445bd2bc859ebb",
-      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-      "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
-      "publishedAt": "2026-12-14T11:34:35Z"
-    },
-    {
-      "id": "b6b5b7161b21a21d836c723a",
-      "title": "A Soldiers' Holiday Tip",
-      "summary": "However, that isn't the case for everyone. Let’s take Spc. Riley Fischer for example, a Soldier with the South Carolina National Guard and currently deployed to the District of Columbia (DC) in support of the Safe and Beautiful mission.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581374/soldiers-holiday-tip",
-      "publishedAt": "2026-12-13T21:50:55Z"
     }
   ],
   "nextPage": "page-4.json"
