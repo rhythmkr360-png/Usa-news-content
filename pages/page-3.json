@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T05:08:40Z",
+  "generatedAt": "2026-12-20T19:21:25Z",
   "articles": [
+    {
+      "id": "b46cff6e041facfad2b2c1f0",
+      "title": "US Army sends crewless cargo ship on 90-day logistics trial",
+      "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+      "publishedAt": "2026-12-16T18:19:22Z"
+    },
     {
       "id": "b1e4ea070f923bf03689ae62",
       "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
@@ -352,15 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
       "publishedAt": "2026-12-14T17:16:49Z"
-    },
-    {
-      "id": "8fde3441097964d6eed80443",
-      "title": "The Pentagon’s next base needs more than land",
-      "summary": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
-      "publishedAt": "2026-12-14T17:09:57Z"
     }
   ],
   "nextPage": "page-4.json"
