@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:53:52Z",
+  "generatedAt": "2026-12-20T05:08:40Z",
   "articles": [
+    {
+      "id": "283fdfe38e1d1b0e535a67f6",
+      "title": "Buzz off: US Army wants uniforms to repel insects",
+      "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
+      "publishedAt": "2026-12-14T15:56:37Z"
+    },
     {
       "id": "a2e38b4bbb445bd2bc859ebb",
       "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581165/us-german-navy-strengthen-readiness-through-joint-aviation-life-support-systems-training",
       "publishedAt": "2026-12-10T15:36:00Z"
-    },
-    {
-      "id": "01e0706b4fa74e0737215ec4",
-      "title": "Report to Congress on U.S. Nuclear Weapons Tests",
-      "summary": "The following is the Dec. 8, 2026, Congressional Research Service report, U.S. Nuclear Weapons Tests. From the Report The United States has observed a voluntary moratorium on nuclear explosive testing since 1992. At the same time, it has maintained the ability to resume such tests at the Nevada National Security Site (NNSS).",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2",
-      "publishedAt": "2026-12-10T14:13:57Z"
     }
   ],
   "nextPage": "page-5.json"

@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:53:52Z",
+  "generatedAt": "2026-12-20T05:08:40Z",
   "articles": [
+    {
+      "id": "b1e4ea070f923bf03689ae62",
+      "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
+      "summary": "Comanche Nation elders visited Fort Sill to honor their ancestors, reconnect with their cultural heritage and share knowledge across generations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
+      "publishedAt": "2026-12-16T18:00:51Z"
+    },
     {
       "id": "9243a5ecbc91275127c235ad",
       "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
@@ -352,15 +361,6 @@
       "sourceName": "Breaking Defense",
       "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
       "publishedAt": "2026-12-14T17:09:57Z"
-    },
-    {
-      "id": "283fdfe38e1d1b0e535a67f6",
-      "title": "Buzz off: US Army wants uniforms to repel insects",
-      "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
-      "publishedAt": "2026-12-14T15:56:37Z"
     }
   ],
   "nextPage": "page-4.json"

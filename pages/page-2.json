@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:53:52Z",
+  "generatedAt": "2026-12-20T05:08:40Z",
   "articles": [
+    {
+      "id": "5fde32b16c3b0d5287139e89",
+      "title": "Beyond the Kitchen: 593rd CSC Tactical Field Feeding Specialists Win USARPAC-Level Philip A. Connelly Competition",
+      "summary": "Tactical field feeding specialists assigned to the 593rd Corps Sustainment Command won the Philip A. Connelly Competition at the USARPAC level in Sept. 29, 2026. They were tested on establishing a field feeding site, featuring an assault kitchen, multi-kitchen trailer, and food sanitation center.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581746/beyond-kitchen-593rd-csc-tactical-field-feeding-specialists-win-usarpac-level-philip-connelly-competition",
+      "publishedAt": "2026-12-17T20:48:15Z"
+    },
     {
       "id": "4a94bd197620abee5b3b6d68",
       "title": "Back-to-Back Excellence: 780th MIB Career Counselors Earn Consecutive INSCOM Victories",
@@ -352,15 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
       "publishedAt": "2026-12-16T18:19:22Z"
-    },
-    {
-      "id": "b1e4ea070f923bf03689ae62",
-      "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
-      "summary": "Comanche Nation elders visited Fort Sill to honor their ancestors, reconnect with their cultural heritage and share knowledge across generations.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
-      "publishedAt": "2026-12-16T18:00:51Z"
     }
   ],
   "nextPage": "page-3.json"

@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:53:52Z",
+  "generatedAt": "2026-12-20T05:08:40Z",
   "articles": [
     {
-      "id": "281c093fd9983dcaedc4d6b5",
-      "title": "Military leaders share leadership lessons with students at St. Benedict’s Preparatory School during Army–Navy week",
-      "summary": "NEWARK, N.J. — Military officers representing the U.S. Army, U.S. Marine Corps and U.S. Navy participated in a leadership panel at St. Benedict’s Preparatory School in Newark, New Jersey, Dec. 8, sharing their military experiences, leadership perspectives and life lessons with approximately 500 students.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581130/military-leaders-share-leadership-lessons-with-students-st-benedicts-preparatory-school-during-army-navy-week",
-      "publishedAt": "2026-12-10T01:58:06Z"
+      "id": "01e0706b4fa74e0737215ec4",
+      "title": "Report to Congress on U.S. Nuclear Weapons Tests",
+      "summary": "The following is the Dec. 8, 2026, Congressional Research Service report, U.S. Nuclear Weapons Tests. From the Report The United States has observed a voluntary moratorium on nuclear explosive testing since 1992. At the same time, it has maintained the ability to resume such tests at the Nevada National Security Site (NNSS).",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/10/report-to-congress-on-u-s-nuclear-weapons-tests-2",
+      "publishedAt": "2026-12-10T14:13:57Z"
     }
   ]
 }
