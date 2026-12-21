@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T19:21:25Z",
+  "generatedAt": "2026-12-21T00:25:10Z",
   "articles": [
     {
       "id": "8fde3441097964d6eed80443",
@@ -262,33 +262,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581236/blount-island-connects-floridas-atlantic-coast-us-indonesia-defense-partnership",
       "publishedAt": "2026-12-11T00:27:39Z"
-    },
-    {
-      "id": "886d99f5334fdb11bc8d4da6",
-      "title": "TEMPORARY FLIGHT RESTRICTION AIRSPACE ANNOUNCED OVER WEST PALM BEACH, FLORIDA",
-      "summary": "Fighter jets from the North American Aerospace Defense Command (NORAD) will enforce the Federal Aviation Administration-established VIP Temporary Flight Restriction (TFR) area over the holiday weekend, Dec. 12, 2026 - Jan. 3, 2027, over West Palm Beach, Florida.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581233/temporary-flight-restriction-airspace-announced-over-west-palm-beach-florida",
-      "publishedAt": "2026-12-10T23:39:57Z"
-    },
-    {
-      "id": "02de3e70eb49e47c1e1bb6f4",
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-      "summary": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of communication with the nuclear fleet.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-      "publishedAt": "2026-12-10T19:41:56Z"
-    },
-    {
-      "id": "44fe88a0440e1f038cbe08ba",
-      "title": "Why it’s risky for the Pentagon to get into the shipbuilding business, according to Rep. Joe Courtney",
-      "summary": "The Connecticut Democrat sees government equity stakes in the defense industry becoming a key oversight issue for the next Congress.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/why-its-risky-for-the-pentagon-to-get-into-the-shipbuilding-business-according-to-rep-joe-courtney/",
-      "publishedAt": "2026-12-10T19:24:41Z"
     }
   ]
 }
