@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T00:25:10Z",
+  "generatedAt": "2026-12-21T10:42:06Z",
   "articles": [
+    {
+      "id": "36da0d9e71e232c05ec1e191",
+      "title": "U.S. Army Central & Third Army Hosts Community Open House",
+      "summary": "U.S. Army Central & Third Army welcomed local and state community officials and partners during an open house on Saturday, Dec. 12, highlighting the relationship between “Patton’s Own” and the Sumter community.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581439/us-army-central-third-army-hosts-community-open-house",
+      "publishedAt": "2026-12-14T22:52:31Z"
+    },
+    {
+      "id": "c0829c9f5e587e5a973a4363",
+      "title": "The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working",
+      "summary": "A Government Accountability Office report found that the Pentagon has few concrete objectives in its southern border mission and fewer metrics to gauge its progress towards achieving them. The post The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/military-southern-border-mission-success/",
+      "publishedAt": "2026-12-14T22:38:52Z"
+    },
+    {
+      "id": "f551545803344542b2fbe9c7",
+      "title": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumes responsibility for Alpha Company 119th Division Sustainment Support Battalion",
+      "summary": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumed responsibility as the senior enlisted leader for Alpha Company, 119th Division Sustainment Support Battalion, during a Dec. 12 ceremony at the Staten Island Armory.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581448/new-york-army-national-guard-1st-sgt-pedro-quinones-henrietta-resident-assumes-responsibility-alpha-company-119th-division-sustainment",
+      "publishedAt": "2026-12-14T22:37:24Z"
+    },
+    {
+      "id": "23d0587749206bc2ed9e9990",
+      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
+      "summary": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
+      "category": "Air Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
+      "publishedAt": "2026-12-14T21:58:25Z"
+    },
+    {
+      "id": "349f69f82954e3c86e1e52af",
+      "title": "Maxwell first sergeant receives Bronze Star for deployed service",
+      "summary": "U.S. Air Force Master Sgt. Scott E. Brakefield received the Bronze Star Medal during a presentation at Maxwell Air Force Base, Alabama, Dec. 8, 2026, for meritorious achievement while deployed to the U.S. Central Command area of responsibility.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581440/maxwell-first-sergeant-receives-bronze-star-deployed-service",
+      "publishedAt": "2026-12-14T21:09:21Z"
+    },
+    {
+      "id": "082cc112337920f07b38387d",
+      "title": "TACOM teammate spotlight: Lloyd Burns, award-winning auditor and athlete",
+      "summary": "In the gym and at the office, Lloyd Burns maximizes efficiency and tries to “keep the small problems small.” It’s an approach that led to a silver medal at the 2026 Adaptive CrossFit Games and one of the Army’s top risk management honors. In October, Burns received the Superior Risk Management and Internal Control Program Support Award.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581435/tacom-teammate-spotlight-lloyd-burns-award-winning-auditor-and-athlete",
+      "publishedAt": "2026-12-14T20:30:55Z"
+    },
+    {
+      "id": "8dab79e6cf44747f8f78e831",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
+      "publishedAt": "2026-12-14T19:00:33Z"
+    },
+    {
+      "id": "c6d6e1482b013f2458ca0c6a",
+      "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
+      "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
+      "category": "Navy",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
+      "publishedAt": "2026-12-14T17:16:49Z"
+    },
     {
       "id": "8fde3441097964d6eed80443",
       "title": "The Pentagon’s next base needs more than land",
@@ -190,78 +262,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
       "publishedAt": "2026-12-11T15:37:12Z"
-    },
-    {
-      "id": "153a21620ede571652144253",
-      "title": "U.S., German Health Officials Strengthen Cooperation on Infectious Disease Response",
-      "summary": "U.S. military personnel and German public health officials met Dec. 9, 2026, at the Frankfurt Public Health Office to discuss cooperation and emergency response procedures for high-consequence infectious diseases and other public health threats.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581250/us-german-health-officials-strengthen-cooperation-infectious-disease-response",
-      "publishedAt": "2026-12-11T10:15:09Z"
-    },
-    {
-      "id": "19d7a7d29f631ba5bc991aba",
-      "title": "Project Valkyrie: The walking blood bank",
-      "summary": "U.S. Airmen assigned to the 35th Medical Group participated in the first Joint Trauma System Valkyrie Prehospital Course at Misawa Air Base, Japan, Dec. 10-11.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581251/project-valkyrie-walking-blood-bank",
-      "publishedAt": "2026-12-11T07:14:30Z"
-    },
-    {
-      "id": "28f7880ba7e62e7700281349",
-      "title": "USS Milius returns to Yokosuka concluding 305-Day operational deployment supporting Operation Epic Fury",
-      "summary": "Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 11, 2026, following a 10-month patrol in support of multiple Carrier Strike Groups (CSG), including CSG 3 and CSG 5, to the U.S. 5th Fleet and U.S. 7th Fleet areas of operation.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581249/uss-milius-returns-yokosuka-concluding-305-day-operational-deployment-supporting-operation-epic-fury",
-      "publishedAt": "2026-12-11T06:23:27Z"
-    },
-    {
-      "id": "d9e1eb59d9316482e4f5aa42",
-      "title": "U.S. Forces Korea Commander Returns Home to Help Induct Three Trailblazers into North Carolina Military Hall of Firsts",
-      "summary": "Gen. Xavier T. Brunson, commander of United Nations Command, ROK-U.S. Combined Forces Command and U.S. Forces Korea, returned to his home state Dec. 10, 2026, to help induct three military trailblazers into the North Carolina Military Hall of Firsts during a ceremony at the State Archives of North Carolina.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581247/us-forces-korea-commander-returns-home-help-induct-three-trailblazers-into-north-carolina-military-hall-firsts",
-      "publishedAt": "2026-12-11T05:32:49Z"
-    },
-    {
-      "id": "691d26952717deea4e13a217",
-      "title": "OSI, Korean National Police strengthen investigative partnership at Osan",
-      "summary": "U.S. Air Force Office of Special Investigations personnel and Korean National Police investigators took part in a forensic subject matter expert exchange at Osan Air Base, Republic of Korea, Dec. 9, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581246/osi-korean-national-police-strengthen-investigative-partnership-osan",
-      "publishedAt": "2026-12-11T05:27:31Z"
-    },
-    {
-      "id": "0de5209844f9bbf660ab75b1",
-      "title": "Reconnaissance in The Age of Drone Warfare",
-      "summary": "A six day joint reconnaissance and surveillance exercise between New Jersey Army National Guard Soldiers and Marine Corps reservists explores the evolving role of reconnaissance and precision fires in the age of drone warfare.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581243/reconnaissance-age-drone-warfare",
-      "publishedAt": "2026-12-11T03:15:47Z"
-    },
-    {
-      "id": "bee28019038f8792109eff43",
-      "title": "USACE Far East District Concrete Batch Plant: Commitment to Quality and Speed",
-      "summary": "In January. 2026, the concrete batch plant at Camp Humphreys, South Korea became operational. The plant was certified by the U.S. Army Corps of Engineers – Far East District (USACE FED) following a three-day inspection conducted February 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581237/usace-far-east-district-concrete-batch-plant-commitment-quality-and-speed",
-      "publishedAt": "2026-12-11T01:00:13Z"
-    },
-    {
-      "id": "27e93a69f8b90ec68a3e589f",
-      "title": "Blount Island connects Florida’s Atlantic Coast to U.S.-Indonesia defense partnership",
-      "summary": "U.S. and Indonesian Marines marked the planned transfer of assault amphibious vehicles to Indonesia during a Dec. 10 ceremony at Marine Corps Support Facility Blount Island on Florida’s Atlantic Coast.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581236/blount-island-connects-floridas-atlantic-coast-us-indonesia-defense-partnership",
-      "publishedAt": "2026-12-11T00:27:39Z"
     }
   ]
 }

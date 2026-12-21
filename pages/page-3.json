@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T00:25:10Z",
+  "generatedAt": "2026-12-21T10:42:06Z",
   "articles": [
+    {
+      "id": "9dd865c9935389a96c67b61e",
+      "title": "NH National Guard, State Employees' Association partner for Operation Santa Claus",
+      "summary": "New Hampshire National Guardsmen and state employees teamed up to load and haul thousands of donated Christmas gifts out of the state military reservation in Concord Dec. 16, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581618/nh-national-guard-state-employees-association-partner-operation-santa-claus",
+      "publishedAt": "2026-12-16T20:25:03Z"
+    },
+    {
+      "id": "5e88f4eab38210b386877108",
+      "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+      "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "publishedAt": "2026-12-16T20:10:17Z"
+    },
+    {
+      "id": "322657c33c995d00bcafce18",
+      "title": "Army deserter sentenced to more than nine years in prison for child pornography during court-martial at Fort Leonard Wood",
+      "summary": "FORT LEONARD WOOD, Mo. – A Soldier who fled to the United Kingdom to avoid prosecution pleaded guilty to child pornography crimes at the conclusion of his court-martial Dec. 10 at the Fort Leonard Wood courtroom. Pvt. Oliver E. Board, 33, a combat medic assigned to the U.S.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581620/army-deserter-sentenced-more-than-nine-years-prison-child-pornography-during-court-martial-fort-leonard-wood",
+      "publishedAt": "2026-12-16T19:54:40Z"
+    },
+    {
+      "id": "3a35154ab0914ba0938b0608",
+      "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+      "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
+      "category": "Air Force",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+      "publishedAt": "2026-12-16T19:50:00Z"
+    },
+    {
+      "id": "2a58b350641e0f6d7bb2b7e2",
+      "title": "Charleston Honors Veterans During Annual Veterans Day Parade",
+      "summary": "Veterans, military families and community members gathered in downtown Charleston or the city's annual Veterans Day Parade, honoring the men and women who have served in the U.S. armed forces on Sunday, Nov. 8, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581616/charleston-honors-veterans-during-annual-veterans-day-parade",
+      "publishedAt": "2026-12-16T19:01:17Z"
+    },
+    {
+      "id": "8a12a6e08a95a1e0f35fedb3",
+      "title": "Maryland National Guard and the Office of the Under Secretary of War (Acquisitions and Sustainment) Cyber Warfare Directorate join forces to host third state of Maryland transportation sector Critical Infrastructure Cybe",
+      "summary": "More than a 100 cybersecurity and critical infrastructure leaders and experts gathered at the Technology Advancement Center in Howard County for the third state-led critical infrastructure cyber resilience workshop focused on the transportation sector, December 02-04, 2026, co-organized by the Maryland National Guard and the Office of the Under…",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581614/maryland-national-guard-and-office-under-secretary-war-acquisitions-and-sustainment-cyber-warfare-directorate-join-forces",
+      "publishedAt": "2026-12-16T18:49:48Z"
+    },
+    {
+      "id": "6c9041c15ee8ba1d9b02d97d",
+      "title": "From Student to Steward: A Park Ranger’s Full-Circle Journey at Albeni Falls Dam",
+      "summary": "More than a decade after U.S. Army Corps of Engineers (USACE) Park Ranger Taylor Johnson inspired fourth-grader McKinley Leslie during a classroom visit, the two now work together at Albeni Falls Dam in Oldtown, Idaho, where Johnson serves as Leslie’s supervisor.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581613/student-steward-park-rangers-full-circle-journey-albeni-falls-dam",
+      "publishedAt": "2026-12-16T18:41:15Z"
+    },
+    {
+      "id": "d8f156e4e73f829a506bd536",
+      "title": "83rd CSSB Transfers Authority to 835th CSSB in Poland",
+      "summary": "Task Force Phoenix, 83rd Combat Sustainment Support Battalion, transferred authority of its mission and subordinate units to Task Force Badger, 835th CSSB, during a Dec. 4, 2026, ceremony attended by Soldiers and Polish partners.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581610/83rd-cssb-transfers-authority-835th-cssb-poland",
+      "publishedAt": "2026-12-16T18:30:20Z"
+    },
     {
       "id": "b46cff6e041facfad2b2c1f0",
       "title": "US Army sends crewless cargo ship on 90-day logistics trial",
@@ -289,78 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581452/norad-conduct-long-planned-air-defense-exercise-national-capital-region",
       "publishedAt": "2026-12-14T23:35:16Z"
-    },
-    {
-      "id": "36da0d9e71e232c05ec1e191",
-      "title": "U.S. Army Central & Third Army Hosts Community Open House",
-      "summary": "U.S. Army Central & Third Army welcomed local and state community officials and partners during an open house on Saturday, Dec. 12, highlighting the relationship between “Patton’s Own” and the Sumter community.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581439/us-army-central-third-army-hosts-community-open-house",
-      "publishedAt": "2026-12-14T22:52:31Z"
-    },
-    {
-      "id": "c0829c9f5e587e5a973a4363",
-      "title": "The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working",
-      "summary": "A Government Accountability Office report found that the Pentagon has few concrete objectives in its southern border mission and fewer metrics to gauge its progress towards achieving them. The post The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/military-southern-border-mission-success/",
-      "publishedAt": "2026-12-14T22:38:52Z"
-    },
-    {
-      "id": "f551545803344542b2fbe9c7",
-      "title": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumes responsibility for Alpha Company 119th Division Sustainment Support Battalion",
-      "summary": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumed responsibility as the senior enlisted leader for Alpha Company, 119th Division Sustainment Support Battalion, during a Dec. 12 ceremony at the Staten Island Armory.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581448/new-york-army-national-guard-1st-sgt-pedro-quinones-henrietta-resident-assumes-responsibility-alpha-company-119th-division-sustainment",
-      "publishedAt": "2026-12-14T22:37:24Z"
-    },
-    {
-      "id": "23d0587749206bc2ed9e9990",
-      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
-      "summary": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
-      "publishedAt": "2026-12-14T21:58:25Z"
-    },
-    {
-      "id": "349f69f82954e3c86e1e52af",
-      "title": "Maxwell first sergeant receives Bronze Star for deployed service",
-      "summary": "U.S. Air Force Master Sgt. Scott E. Brakefield received the Bronze Star Medal during a presentation at Maxwell Air Force Base, Alabama, Dec. 8, 2026, for meritorious achievement while deployed to the U.S. Central Command area of responsibility.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581440/maxwell-first-sergeant-receives-bronze-star-deployed-service",
-      "publishedAt": "2026-12-14T21:09:21Z"
-    },
-    {
-      "id": "082cc112337920f07b38387d",
-      "title": "TACOM teammate spotlight: Lloyd Burns, award-winning auditor and athlete",
-      "summary": "In the gym and at the office, Lloyd Burns maximizes efficiency and tries to “keep the small problems small.” It’s an approach that led to a silver medal at the 2026 Adaptive CrossFit Games and one of the Army’s top risk management honors. In October, Burns received the Superior Risk Management and Internal Control Program Support Award.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581435/tacom-teammate-spotlight-lloyd-burns-award-winning-auditor-and-athlete",
-      "publishedAt": "2026-12-14T20:30:55Z"
-    },
-    {
-      "id": "8dab79e6cf44747f8f78e831",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
-      "publishedAt": "2026-12-14T19:00:33Z"
-    },
-    {
-      "id": "c6d6e1482b013f2458ca0c6a",
-      "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
-      "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
-      "publishedAt": "2026-12-14T17:16:49Z"
     }
   ],
   "nextPage": "page-4.json"

@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T00:25:10Z",
+  "generatedAt": "2026-12-21T10:42:06Z",
   "articles": [
+    {
+      "id": "5788925d4969bc119dd4f604",
+      "title": "German students, American soldiers fulfill 120 Christmas wishes through Tree of Hope",
+      "summary": "Members of the Rheinland-Pfalz Sergeant Morales Club and students from Kaiserslautern BurgGymnasium presented Christmas gifts to CJD Wolfstein during the annual Tree of Hope initiative Dec. 18, 2026, in Kaiserslautern, Germany. The initiative brought together German students and U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581893/german-students-american-soldiers-fulfill-120-christmas-wishes-through-tree-hope",
+      "publishedAt": "2026-12-21T08:57:58Z"
+    },
+    {
+      "id": "c2f7c24c92e39c841fd51cc4",
+      "title": "NAVSUP FLC Puget Sound supports USS Abraham Lincoln homeport shift",
+      "summary": "Naval Supply Systems Command (NAVSUP) Fleet Logistics Center Puget Sound (FLCPS) supported the complex homeport shift of the nuclear aircraft carrier USS Abraham Lincoln (CVN 72) to Naval Base Kitsap-Bremerton on December 12, 2026. This transition directly followed the carrier’s demanding 10-month combat deployment to the U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581892/navsup-flc-puget-sound-supports-uss-abraham-lincoln-homeport-shift",
+      "publishedAt": "2026-12-21T08:36:00Z"
+    },
+    {
+      "id": "fe096a1d8c5eef207b7b11b3",
+      "title": "A wreath and kadomatsu exchange affirms U.S.-Japan ties in Yokosuka",
+      "summary": "Naval logistics partners in Yokosuka exchange holiday decorations and plan the return of a shared sporting tradition.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581890/wreath-and-kadomatsu-exchange-affirms-us-japan-ties-yokosuka",
+      "publishedAt": "2026-12-21T07:35:28Z"
+    },
+    {
+      "id": "dc44821321320618cf902d7c",
+      "title": "Boxer Amphibious Ready Group arrives in Thailand",
+      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit (MEU) arrived in Map Ta Phut and the Sattahip naval area for a scheduled port visit, Dec. 21, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
+      "publishedAt": "2026-12-21T07:21:54Z"
+    },
+    {
+      "id": "64c797386178fca2f8b6ef0e",
+      "title": "USO delivers holiday cheer to single Sailors in Western Australia",
+      "summary": "Thousands of miles from family and friends, single U.S. Navy Sailors assigned to Naval Support Activity (NSA) Stirling in Western Australia received a welcome reminder of home this week as leadership delivered holiday care packages donated by the USO.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
+      "publishedAt": "2026-12-21T07:05:24Z"
+    },
+    {
+      "id": "0b1696e544573f37d30961c7",
+      "title": "A quiet tribute: Indiana chaplain honors late husband who inspired her National Guard service",
+      "summary": "Following the Wreaths Across America ceremony in Madison, Chaplain (Maj.) Martha Lasher brings her late husband’s favorite ceremonial horse to his headstone.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581888/quiet-tribute-indiana-chaplain-honors-late-husband-who-inspired-her-national-guard-service",
+      "publishedAt": "2026-12-21T04:21:41Z"
+    },
+    {
+      "id": "2ad65dab5cad1b16723acd22",
+      "title": "Echo Battery, 6-52 ADA, 35th ADA BDE and ROK 122nd Mechanized Infantry BN Soldiers Deliver Holiday Cheer to Pocheon Orphanage",
+      "summary": "U.S. Army Soldiers assigned to Echo Battery, 6th Battalion, 52nd Air Defense Artillery Regiment, 35th Air Defense Artillery Brigade, join Republic of Korea Army Soldiers from the 122nd Mechanized Infantry Battalion for a Christmas celebration at Pocheon Dream Village Orphanage, Republic of Korea, Dec. 12, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581886/echo-battery-6-52-ada-35th-ada-bde-and-rok-122nd-mechanized-infantry-bn-soldiers-deliver-holiday-cheer-pocheon",
+      "publishedAt": "2026-12-21T02:25:59Z"
+    },
+    {
+      "id": "4951a8c9d289857053f26ad0",
+      "title": "Peace through strength: The people and capabilities behind the U.S.-Vietnam partnership",
+      "summary": "American and Vietnamese service members exchanged perspectives on military capabilities, training and culture during the 2026 Vietnam International Defense Expo (VIDEX), held Dec. 10-13.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581885/peace-through-strength-people-and-capabilities-behind-us-vietnam-partnership",
+      "publishedAt": "2026-12-21T01:37:57Z"
+    },
     {
       "id": "13abd3e92e981f01475dd4e5",
       "title": "Picatinny Arsenal lays 186 wreaths in expanded tribute to the fallen",
@@ -289,78 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581767/us-marine-with-3rd-marine-division-aids-chatan-hotel-fire",
       "publishedAt": "2026-12-18T07:10:33Z"
-    },
-    {
-      "id": "713a4b9071c8ccde43e35ecb",
-      "title": "11th Annual SANS Services Cup Champion is…",
-      "summary": "WASHINGTON – The 11th Annual SANS Services Cup, part of SANS Cyber Defense Initiative 2026, pitted 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17, and the winning team is… Ten teams, two nights, one trophy…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581775/11th-annual-sans-services-cup-champion",
-      "publishedAt": "2026-12-18T04:59:40Z"
-    },
-    {
-      "id": "8fee60790e45755212890703",
-      "title": "Pride of the Pack: Tech. Sgt. Christopher Brimage",
-      "summary": "U.S. Air Force Tech. Sgt. Christopher Brimage, 8th Maintenance Group quality assurance inspector and Lafayette, Louisiana, native, was recognized as the wing’s Pride of the Pack for the week of Dec. 14-18, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581774/pride-pack-tech-sgt-christopher-brimage",
-      "publishedAt": "2026-12-18T04:42:21Z"
-    },
-    {
-      "id": "96c857e303a3541ae06c52da",
-      "title": "Mustang of the Week: Airman 1st Class Trejon Collins-Shepherd",
-      "summary": "U.S. Air Force Airman 1st Class Trejon Collins-Shepherd, 51st Logistics Readiness Squadron fuels distribution operator, was selected as Mustang of the Week for his vital role in keeping aircraft fueled and ready to support Osan Air Base’s “Fight Tonight” mission.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581772/mustang-week-airman-1st-class-trejon-collins-shepherd",
-      "publishedAt": "2026-12-18T01:37:15Z"
-    },
-    {
-      "id": "78d6648a6eeb8e50186cbc4b",
-      "title": "New mobile app simplifies pay access in Hawaii",
-      "summary": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii — U.S. military personnel, retirees, annuitants, and Department of War (DoW) civilian employees in Hawaii now have immediate, on-the-go access to their personal financial records following the Pentagon’s launch of a new smartphone application Dec. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581769/new-mobile-app-simplifies-pay-access-hawaii",
-      "publishedAt": "2026-12-18T00:48:55Z"
-    },
-    {
-      "id": "89cafb6cb19d825c3fc7fef3",
-      "title": "Travis, Beale Airmen help shape future of contingency contracting",
-      "summary": "U.S. contracting Airmen from Travis and Beale Air Force Bases put a new Contingency Contracting Officer training curriculum to the test during an exercise at Travis AFB, Dec. 9-10, 2026, designed to strengthen expeditionary readiness and prepare Airmen for operations in austere environments.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581765/travis-beale-airmen-help-shape-future-contingency-contracting",
-      "publishedAt": "2026-12-18T00:03:40Z"
-    },
-    {
-      "id": "fd0a7130e7deb7d8ba98d285",
-      "title": "Hawaii-based Marines advance maritime sensing through Project Dynamis",
-      "summary": "From Dec. 8-10, U.S. Marines with 3rd Marine Littoral Regiment’s Maritime Sensing Platoon successfully transmitted radar data across the Pacific from Joint Base Pearl Harbor-Hickam, Hawaii, to Marine Corps Base Camp Pendleton, California, marking the first time 3rd MLR integrated sensor data into the Project Dynamis data-flow effort.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581756/hawaii-based-marines-advance-maritime-sensing-through-project-dynamis",
-      "publishedAt": "2026-12-17T22:20:21Z"
-    },
-    {
-      "id": "97c68485fde53e106342a0f1",
-      "title": "Planes, trains, buses, automobiles - CASCOM AIT Soldiers head home for the holidays",
-      "summary": "Whether by plane, train, bus or automobile, the air was filled with excitement as Soldiers attending training at U.S. Army Combined Arms Support Command (CASCOM) schools, Fort Lee, Va., headed home on holiday block Dec. 17 and 18.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581759/planes-trains-buses-automobiles-cascom-ait-soldiers-head-home-holidays",
-      "publishedAt": "2026-12-17T22:16:35Z"
-    },
-    {
-      "id": "b7bcae73f5517335faf2e955",
-      "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
-      "summary": "CONCORD, Mass. — The U.S. Army Corps of Engineers New England District has long been defined by its mission to deliver vital engineering solutions while safeguarding critical natural resources.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581751/new-england-district-regulator-zachary-normile-honored-with-prestigious-steel-de-fleury-medal",
-      "publishedAt": "2026-12-17T21:18:48Z"
     }
   ],
   "nextPage": "pages/page-2.json"
