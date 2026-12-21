@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T10:42:06Z",
+  "generatedAt": "2026-12-21T21:06:05Z",
   "articles": [
+    {
+      "id": "125d61e0b7ea1fd7ef00edcd",
+      "title": "Mission Advancement Lab turns Washington National Guard ingenuity into practical solutions",
+      "summary": "The Mission Advancement Lab, located at the Western Regional Counterdrug Training Center on Camp Murray, is empowering Washington National Guard soldiers and airmen to turn everyday challenges into practical solutions.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581950/mission-advancement-lab-turns-washington-national-guard-ingenuity-into-practical-solutions",
+      "publishedAt": "2026-12-21T20:38:33Z"
+    },
+    {
+      "id": "f0869e9bcd277a1dedab114d",
+      "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
+      "summary": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber’s role in operations over the last year.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
+      "publishedAt": "2026-12-21T20:00:00Z"
+    },
+    {
+      "id": "3f8e3fe4e6157623e0810ae8",
+      "title": "Inaugural ARL Science and Technology Symposium fosters collaboration, strategic vision critical to Army readiness",
+      "summary": "The U.S. Army Combat Capabilities Development Command, known as DEVCOM, Army Research Laboratory recently hosted its first ARL Science and Technology Symposium at Aberdeen Proving Ground.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581937/inaugural-arl-science-and-technology-symposium-fosters-collaboration-strategic-vision-critical-army-readiness",
+      "publishedAt": "2026-12-21T19:09:50Z"
+    },
+    {
+      "id": "4e359e493d19ac46e185cec0",
+      "title": "Partners in the Shipyard: Australian Trainees Learn Submarine Sustainment at Pearl Harbor",
+      "summary": "In a maintenance shop at Pearl Harbor Naval Shipyard & Intermediate Maintenance Facility, Australian accents mingle easily with American voices. Side by side with U.S. shipyard workers, more than 230 Australian trainees from ASC Pty.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581938/partners-shipyard-australian-trainees-learn-submarine-sustainment-pearl-harbor",
+      "publishedAt": "2026-12-21T19:02:40Z"
+    },
+    {
+      "id": "91f0958e43a891782df4fefa",
+      "title": "Carts, Community, and Christmas Cheer: Sub for Santa supports Utah Guard families",
+      "summary": "On Dec. 9, 2026, more than 20 volunteers from Goldman Sachs and the Utah National Guard teamed up at a downtown Salt Lake City Target to shop for Utah National Guard families through the Sub for Santa program, spending well over $10,000 on gifts.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581936/carts-community-and-christmas-cheer-sub-santa-supports-utah-guard-families",
+      "publishedAt": "2026-12-21T19:02:15Z"
+    },
+    {
+      "id": "2de8dd6f0a1a95b3e6b5ab59",
+      "title": "USACE Heavy Equipment Crew Works to Reopen Lake Okeechobee Channel",
+      "summary": "Excavator and push-boat operators clear floating tussocks from Route 2 as winds keep moving the mats OKEECHOBEE, Fla. – On Lake Okeechobee, a team of U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581933/usace-heavy-equipment-crew-works-reopen-lake-okeechobee-channel",
+      "publishedAt": "2026-12-21T18:59:08Z"
+    },
+    {
+      "id": "034062b20b59327c73606b82",
+      "title": "Different stages, same determination: Tinker officer pursues excellence in and out of uniform",
+      "summary": "The first time she applied to become a U.S. Air Force Medical Service Corps officer, she fell short. Years later, standing on a pageant stage as first runner-up, she experienced a familiar disappointment. Different stages. Different ambitions. The same decision to make. Would she accept how far she had come or find the determination to try again?",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581931/different-stages-same-determination-tinker-officer-pursues-excellence-and-out-uniform",
+      "publishedAt": "2026-12-21T18:43:00Z"
+    },
+    {
+      "id": "5612fff2c47f33f30cad2798",
+      "title": "Mobile District reopens Holt Lock following $30 million in structural repairs",
+      "summary": "The U.S. Army Corps of Engineers, Mobile District, has fully reopened Holt Lock and Dam to navigation following a $30 million repair project completed ahead of schedule and within budget.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581928/mobile-district-reopens-holt-lock-following-30-million-structural-repairs",
+      "publishedAt": "2026-12-21T18:04:42Z"
+    },
+    {
+      "id": "97183cb8c5172dc1e5073326",
+      "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
+      "summary": "The U.S. Navy’s MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
+      "publishedAt": "2026-12-21T18:02:39Z"
+    },
+    {
+      "id": "2bd60e3847a18838fa08ef34",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+      "publishedAt": "2026-12-21T18:00:43Z"
+    },
+    {
+      "id": "10b0e802dabdf53c6a576965",
+      "title": "US troops on frontline with China step up training to repair runways under fire",
+      "summary": "U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by China’s growing missile arsenal.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
+      "publishedAt": "2026-12-21T17:29:28Z"
+    },
+    {
+      "id": "10f6883e8c2d373e4eda8b2b",
+      "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
+      "summary": "The Beastie Boys, an American hip-hop group, likely didn’t realize their 1994 song “Sabotage” would become one of Europe’s defining themes 32 years later.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
+      "publishedAt": "2026-12-21T17:00:00Z"
+    },
+    {
+      "id": "010ec678dc38826d47aa68e7",
+      "title": "Pentagon investigates housing concerns | MOAA Headlines",
+      "summary": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week’s MOAA headlines.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
+      "publishedAt": "2026-12-21T14:36:29Z"
+    },
+    {
+      "id": "5c00dfa3d6355fcf8cf8a9fb",
+      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+      "publishedAt": "2026-12-21T14:34:42Z"
+    },
+    {
+      "id": "948bf07de58bcc21ab3ba766",
+      "title": "Pentagon embraces generative AI but results remain unclear, review says",
+      "summary": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
     {
       "id": "5788925d4969bc119dd4f604",
       "title": "German students, American soldiers fulfill 120 Christmas wishes through Tree of Hope",
@@ -226,141 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581841/united-states-naval-academy-midshipmen-put-strategy-test-wargaming-showcase",
       "publishedAt": "2026-12-18T19:18:08Z"
-    },
-    {
-      "id": "737bae7cf21d7ec93b7651bb",
-      "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-      "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport News Shipbuilding division in Virginia handed over the newest attack sub. The delivery follows builder’s trials earlier this month.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
-      "publishedAt": "2026-12-18T18:46:45Z"
-    },
-    {
-      "id": "38d5512e8a284e3989dc4f48",
-      "title": "627 SFS & AFOSI Detachment 305 host Hustler 6 Memorial Ruck",
-      "summary": "The 627th Security Forces Squadron and U.S. Air Force Office of Special Investigations Detachment 305 hosted a Hustler 6 Memorial Ruck on Joint Base Lewis-McChord, Washington, Dec. 18, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581833/627-sfs-afosi-detachment-305-host-hustler-6-memorial-ruck",
-      "publishedAt": "2026-12-18T18:43:35Z"
-    },
-    {
-      "id": "467c6cde372ea82a56ce1bca",
-      "title": "Ryan Ellis Drives U.S. Naval Academy Racing No. 02 Car in NASCAR’s MillerTech Battery 250 at Pocono Raceway, June 13",
-      "summary": "Young's Motorsports driver Ryan Ellis represented the U.S. Naval Academy behind the wheel of the Navy Racing No. 02 car at Pocono Raceway. Midshipmen at the race connected with professional engineers and saw firsthand how the teamwork and technical skills behind motorsports mirror those of military service.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581832/ryan-ellis-drives-us-naval-academy-racing-no-02-car-nascars-millertech-battery-250-pocono-raceway-june-13",
-      "publishedAt": "2026-12-18T18:36:08Z"
-    },
-    {
-      "id": "3afad9f7555d48f78422fddb",
-      "title": "Grissom Marines Distribute Over 16,000 Toys in 2026 Toys for Tots Campaign",
-      "summary": "U.S. Marine Corps reservists based at Grissom Air Reserve Base ended another successful Toys for Tots campaign this December, distributing 16,594 toys to assist more than 1,376 families across North Central Indiana.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581822/grissom-marines-distribute-over-16000-toys-2026-toys-tots-campaign",
-      "publishedAt": "2026-12-18T18:34:46Z"
-    },
-    {
-      "id": "8964d648776945af6d2e0206",
-      "title": "Stony Point resident promoted to lieutenant colonel in the New York Army National Guard",
-      "summary": "U.S. Army Lt. Col. James Jean-Baptiste, a Stony Point resident, was promoted on Dec. 13, 2026, during a ceremony at Camp Smith Training Site.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581831/stony-point-resident-promoted-lieutenant-colonel-new-york-army-national-guard",
-      "publishedAt": "2026-12-18T18:22:55Z"
-    },
-    {
-      "id": "aaaeff0ffa49dcbfa62fdff1",
-      "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
-      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
-      "publishedAt": "2026-12-18T17:33:02Z"
-    },
-    {
-      "id": "9d6699d52df39984a6ddc41b",
-      "title": "Army researchers pioneer design for future energy-efficient AI chips on the battlefield",
-      "summary": "Researchers at the U.S. Army Combat Capabilities Development Command, known as DEVCOM, Army Research Laboratory collaborated with the University of Maryland and Sandia National Laboratories to design, fabricate and assess DEVCOM ARL’s first electrochemical random-access memory devices, known as ECRAM.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581821/army-researchers-pioneer-design-future-energy-efficient-ai-chips-battlefield",
-      "publishedAt": "2026-12-18T16:59:56Z"
-    },
-    {
-      "id": "885e5c33de6718922840ba39",
-      "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
-      "summary": "Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 billion).",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
-      "publishedAt": "2026-12-18T16:31:25Z"
-    },
-    {
-      "id": "4bf8bde8bab6af14adee4062",
-      "title": "How the U.S. Navy Turns the World's Largest Water Tunnel into Maritime Power",
-      "summary": "Why move a river’s worth of water inside a giant industrial warehouse on Presidents Island in Memphis, Tennessee? In an era of renewed great-power competition—where peer adversaries have built large cavitation channels of their own—this capability is non-negotiable.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581815/us-navy-turns-worlds-largest-water-tunnel-into-maritime-power",
-      "publishedAt": "2026-12-18T16:22:01Z"
-    },
-    {
-      "id": "7e247929b2db8c7c42f7b20c",
-      "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
-      "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
-      "publishedAt": "2026-12-18T15:09:00Z"
-    },
-    {
-      "id": "d827f87002029ae8aad78acc",
-      "title": "2nd Combat Aviation Brigade integrates air assault into ROK Army Warfighter exercise",
-      "summary": "SEOUL, Republic of Korea — Soldiers assigned to the 2nd Combat Aviation Brigade, 2nd Infantry Division/Republic of Korea-U.S. Combined Division, supported the Republic of Korea Army’s 17th Infantry Division Warfighter exercise Dec. 15, integrating U.S.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581786/2nd-combat-aviation-brigade-integrates-air-assault-into-rok-army-warfighter-exercise",
-      "publishedAt": "2026-12-18T11:24:57Z"
-    },
-    {
-      "id": "35c6fbcc7f38e05fa25c8507",
-      "title": "U.S. Troops Help Kaiserslautern Students Push Past Comfort Zone in Fitness Test",
-      "summary": "At Kaiserslautern Middle School, more than 300 students braved cold rain to complete the Presidential Physical Fitness Test with encouragement and support from Soldiers and Airmen across the Kaiserslautern Military Community.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581784/us-troops-help-kaiserslautern-students-push-past-comfort-zone-fitness-test",
-      "publishedAt": "2026-12-18T11:15:57Z"
-    },
-    {
-      "id": "94248bcbc988d841c8bbe613",
-      "title": "USS Higgins (DDG 76) returns to Yokosuka following 10-month combat deployment supporting Operation Epic Fury",
-      "summary": "Forward-deployed U.S. Navy Arleigh Burke-class guided-missile destroyer USS Higgins (DDG 76) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 18, following a multi-theater 316-day deployment across the U.S. 7th and 5th Fleet areas of operations.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581782/uss-higgins-ddg-76-returns-yokosuka-following-10-month-combat-deployment-supporting-operation-epic-fury",
-      "publishedAt": "2026-12-18T10:28:29Z"
-    },
-    {
-      "id": "f0f3c9ed11891cb49a3112c2",
-      "title": "Warrior Division Soldiers deliver holiday toys to Camp Humphreys families",
-      "summary": "CAMP HUMPHREYS, South Korea – Soldiers and family members of the 2nd Infantry Division/ROK-U.S. Combined Division packed their rucksacks with donated toys Dec. 4, marching from division headquarters to the Warrior Food Pantry.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581781/warrior-division-soldiers-deliver-holiday-toys-camp-humphreys-families",
-      "publishedAt": "2026-12-18T10:22:05Z"
-    },
-    {
-      "id": "d7348f7000384887e3d4b57d",
-      "title": "U.S. Marine with 3rd Marine Division aids in Chatan Hotel Fire",
-      "summary": "U.S. Marine Corps Lance Cpl. Anthony Hastings, a warehouse clerk with 3rd Battalion, 12th Marines, 3rd Marine Division, aids in the evacuation of occupants from a burning hotel in Chatan, Okinawa, Japan, Aug. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581767/us-marine-with-3rd-marine-division-aids-chatan-hotel-fire",
-      "publishedAt": "2026-12-18T07:10:33Z"
     }
   ],
   "nextPage": "pages/page-2.json"

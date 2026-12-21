@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T10:42:06Z",
+  "generatedAt": "2026-12-21T21:06:05Z",
   "articles": [
+    {
+      "id": "19f06aac52de029392aa1f3e",
+      "title": "Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Force Command",
+      "summary": "The following are Lt. Gen. David Miller Jr.’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Miller to be the commander of U.S. Space Command.",
+      "category": "Space Force",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command",
+      "publishedAt": "2026-12-17T15:20:45Z"
+    },
+    {
+      "id": "6d3bcb5668d2cd87172a4043",
+      "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+      "summary": "The DoD is looking for engineers to serve as a direct link between technologists and Pentagon senior leadership to recommend investments in critical technology.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
+      "publishedAt": "2026-12-17T13:00:00Z"
+    },
+    {
+      "id": "e5ab37d17c4e921849e8f102",
+      "title": "U.S. and German Soldiers Stand Together to Honor Fallen",
+      "summary": "Members of the U.S. Army NATO Brigade joined soldiers from the German Bundeswehr and local residents in the towns of Sembach and Mehlingen to observe Volkstrauertag, Germany’s National Day of Mourning Nov. 15.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581663/us-and-german-soldiers-stand-together-honor-fallen",
+      "publishedAt": "2026-12-17T09:43:31Z"
+    },
+    {
+      "id": "86765b3a4582ad7a102df718",
+      "title": "“Renegade” DDSB heads home after shortened but successful deployment",
+      "summary": "Personnel from the 1398th Deployment and Distribution Support Battalion, assigned to the 595th Transportation Surface Brigade, head home to Maryland after their successful deployment into the U.S. Central Command area of responsibility.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581659/renegade-ddsb-heads-home-after-shortened-but-successful-deployment",
+      "publishedAt": "2026-12-17T09:20:06Z"
+    },
+    {
+      "id": "de3e326381df5651fe11b6d6",
+      "title": "Iron Sharpens Iron: Mentorship Forges NATO Brigade NCO of the Year",
+      "summary": "For Staff Sgt. Adonis Bravo, Human Resources specialist with Allied Forces South Battalion, U.S. Army NATO Brigade, that crucible culminated in the highest echelon of brigade-level achievement. Bravo was named the U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581660/iron-sharpens-iron-mentorship-forges-nato-brigade-nco-year",
+      "publishedAt": "2026-12-17T09:01:37Z"
+    },
+    {
+      "id": "3053e1b55ee164f672b0ba12",
+      "title": "USAG Stuttgart Command Sgt. Maj. Tommy Snyder is ready to serve community",
+      "summary": "U.S. Army Garrison Stuttgart Command Sgt. Maj. Tommy Snyder emphasized service and support for the community during his first-ever radio interview Dec. 16 on American Forces Network Stuttgart.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581661/usag-stuttgart-command-sgt-maj-tommy-snyder-ready-serve-community",
+      "publishedAt": "2026-12-17T08:59:21Z"
+    },
+    {
+      "id": "b38d491d85bd655662b2a982",
+      "title": "The Indispensable Alliance: Ambassador in charge of Okinawan Affairs addresses senior U.S. military personnel",
+      "summary": "Dec 15, 2026 – U.S. Marine Corps Lt. Gen. Benjamin T. Watson, commanding general of III Marine Expeditionary Force, and Ambassador for Okinawa Affairs Masahiko Kiya, of the Ministry of Foreign Affairs, delivered remarks to approximately 250 senior U.S. military personnel stationed in Okinawa at Kadena Air Base.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581653/indispensable-alliance-ambassador-charge-okinawan-affairs-addresses-senior-us-military-personnel",
+      "publishedAt": "2026-12-17T03:55:03Z"
+    },
+    {
+      "id": "c835c14599215c4856868965",
+      "title": "11th Annual SANS Services Cup – 2027 Bragging Rights",
+      "summary": "WASHINGTON – The 11th Annual SANS Services Cup is underway in Washington, D.C. as part of SANS Cyber Defense Initiative 2026, pitting 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581651/11th-annual-sans-services-cup-2027-bragging-rights",
+      "publishedAt": "2026-12-17T02:46:16Z"
+    },
+    {
+      "id": "d58def8ae1526b89d9806669",
+      "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
+      "summary": "New York Army National Guard Sgt. Maj. Annette Laffosse, a Yonkers resident, was promoted to the rank of sergeant major during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581650/yonkers-resident-promoted-sergeant-major-new-york-army-national-guard",
+      "publishedAt": "2026-12-17T01:34:13Z"
+    },
+    {
+      "id": "f40820920a773bb0cfcc4bd2",
+      "title": "Fueling the Fight: 1st MLG Food Service Marines master tactical feeding during Exercise Steel Knight 26 and W.P.T. Hill evaluation",
+      "summary": "U.S. Marines with Food Service Company, Headquarters and Service Battalion, 1st Marine Logistics Group, established a Class I Production Site in support of Exercise Steel Knight 26 at Marine Corps Base Camp Pendleton, California, Dec. 7, 2026.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581644/fueling-fight-1st-mlg-food-service-marines-master-tactical-feeding-during-exercise-steel-knight-26-and-wpt-hill-evaluation",
+      "publishedAt": "2026-12-17T00:25:41Z"
+    },
+    {
+      "id": "d7061065e53c5c4145d412ca",
+      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
+      "summary": "An advocacy group says an Air Force officer has become the first U.S. service member to successfully apply for a conscientious objector discharge since the Iran war began. The post Air Force student pilot discharged as conscientious objector to the Iran War appeared first on Task & Purpose .",
+      "category": "Air Force",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
+      "publishedAt": "2026-12-16T22:57:33Z"
+    },
+    {
+      "id": "674e17efba0403681d7d2d96",
+      "title": "NC Guard 2026 Tarheel Homecoming",
+      "summary": "Over 150 retired North Carolina National Guard Soldiers and Airmen returned for a day of friendship and camaraderie at the 2026 Tarheel Homecoming held at NCNG Joint Force Headquarters in Raleigh, N.C., on Dec. 4, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
+      "publishedAt": "2026-12-16T22:02:32Z"
+    },
+    {
+      "id": "ae934cfea92b4cd95703a8ca",
+      "title": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, assumes responsibility for 1569th Medium Truck Company",
+      "summary": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, took over as top enlisted leader for the 1569th Medium Truck Company during a Dec. 12 ceremony at the Armed Forces Reserve Center.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581631/new-york-army-national-guard-1st-sgt-marcos-ozuna-bronx-native-assumes-responsibility-1569th-medium-truck-company",
+      "publishedAt": "2026-12-16T21:28:29Z"
+    },
+    {
+      "id": "72ea1d1acfadb97fc4317c98",
+      "title": "Unconventional challenges put chemical Soldiers to the test",
+      "summary": "More than 100 Soldiers from across the United States gathered at Fort Hood, Texas, Dec. 9, 2026, for the 48th Chemical Brigade’s Spartan Crucible 27.1. The exercise combined tactical assessments with unconventional team-building challenges, including constructing and racing improvised chariots with limited resources.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581623/unconventional-challenges-put-chemical-soldiers-test",
+      "publishedAt": "2026-12-16T21:08:35Z"
+    },
+    {
+      "id": "86ff80981b2b88f849c99cb5",
+      "title": "From Critical Infrastructure to the Digital Battlefield: INL and ARCYBER Launch New Intelligence Training Capability",
+      "summary": "Idaho National Laboratory (INL), in partnership with U.S. Army Cyber Command (ARCYBER), and the ARCYBER Foundry Program[SG1.1][MF1.2], has developed and pilotedare offering a first-of-its-kind course to prepare Army intelligence and cyber operations professionals to support operational technology (OT) and industrial control system (ICS)…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581624/critical-infrastructure-digital-battlefield-inl-and-arcyber-launch-new-intelligence-training-capability",
+      "publishedAt": "2026-12-16T20:34:13Z"
+    },
     {
       "id": "9dd865c9935389a96c67b61e",
       "title": "NH National Guard, State Employees' Association partner for Operation Santa Claus",
@@ -226,141 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581536/building-trust-wire-washington-guard-aviators-train-with-pacific-northwest-partners-complex-rescues",
       "publishedAt": "2026-12-15T22:30:15Z"
-    },
-    {
-      "id": "8dc2857b4e527f113a3c31ab",
-      "title": "Final UH-1N sendoff marks end of Huey helicopters assigned to Malmstrom AFB",
-      "summary": "The final operational departure of Malmstrom Air Force Base’s last UH-1N Huey December 14, 2026, marked a historic milestone in the United States Air Force’s rotary-wing history, as 20th Air Force’s 582nd Helicopter Group formally transitions to the modern MH-139A Grey Wolf.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581530/final-uh-1n-sendoff-marks-end-huey-helicopters-assigned-malmstrom-afb",
-      "publishedAt": "2026-12-15T21:38:59Z"
-    },
-    {
-      "id": "fa16cc8f4b8bf654ea16efcf",
-      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
-      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the waters off Luzon.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
-      "publishedAt": "2026-12-15T21:25:36Z"
-    },
-    {
-      "id": "06174281af91637e2598474c",
-      "title": "ILLINOIS ARMY NATIONAL GUARD’S DEPUTY ASSISTANT ADJUTANT GENERAL NAMED DEPUTY COMMANDING GENERAL AT MANEUVER CENTER OF EXCELLENCE",
-      "summary": "Illinois Army National Guard Brig. Gen. Michael Eastridge has been named as the Deputy Commanding General – Army National Guard at the U.S. Army Maneuver Center of Excellence (MCoE) at Fort Benning, Georgia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581532/illinois-army-national-guards-deputy-assistant-adjutant-general-named-deputy-commanding-general-maneuver-center-excellence",
-      "publishedAt": "2026-12-15T21:01:47Z"
-    },
-    {
-      "id": "c9a2bf3b1f3cf70349f104ed",
-      "title": "Automatic draft registration set to begin",
-      "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
-      "publishedAt": "2026-12-15T18:03:17Z"
-    },
-    {
-      "id": "82d57d3448c6e2365fac32c0",
-      "title": "USS John Finn Returns to Japan After 11 Months",
-      "summary": "U.S. Navy destroyer USS John Finn (DDG-113) is home after a three-month patrol turned into 11 months at sea. John Finn concluded a 337-day patrol across the U.S. 7th and 5th fleets, including participation in Operation Epic Fury, returning on Saturday to Yokosuka, Japan.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
-      "publishedAt": "2026-12-15T17:20:46Z"
-    },
-    {
-      "id": "8932fac58267cd110d00808b",
-      "title": "South Korea considers new military command amid wartime control talks with US",
-      "summary": "South Korea is considering establishing a new joint operations command, as Seoul and Washington discuss transferring wartime operational control of South Korean troops from the U.S.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
-      "publishedAt": "2026-12-15T16:12:29Z"
-    },
-    {
-      "id": "23bfc337c129a272a173b711",
-      "title": "Report to Congress on U.S. Southern Command",
-      "summary": "The following is the Dec. 4, 2026, Congressional Research Service report, U.S. Southern Command. From the Report U.S.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command",
-      "publishedAt": "2026-12-15T14:24:49Z"
-    },
-    {
-      "id": "3f4ba127365366c3e17bfcd5",
-      "title": "Congress kicked the budget fight to March. Here’s what to know.",
-      "summary": "Some Pentagon projects got extra cash in the CR, though well short of what the department says it needs.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know/",
-      "publishedAt": "2026-12-15T14:06:40Z"
-    },
-    {
-      "id": "214c84a182c3d127dcf506be",
-      "title": "Several states are pulling National Guard troops from DC",
-      "summary": "The number of military personnel in the capital has been nearly halved since July, with hundreds leaving in the past week. The post Several states are pulling National Guard troops from DC appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/dc-national-guard-drawdown/",
-      "publishedAt": "2026-12-15T13:20:00Z"
-    },
-    {
-      "id": "8979bb13eda0d356a4def765",
-      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-      "summary": "President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter jets to Ankara.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-      "publishedAt": "2026-12-15T08:52:47Z"
-    },
-    {
-      "id": "883ea6113a085323c9599759",
-      "title": "Duckworth Questions Trump Administration’s Treatment of U.S. Navy Personnel Amid Extended Deployments During Iran War, Pointing to USS Abraham Lincoln’s Nearly Yearlong Absence From Homeport — “They Are Not Taking Care o",
-      "summary": "Duckworth Questions Trump Administration’s Treatment of U.S. Navy Personnel Amid Extended Deployments During Iran War, Pointing to USS Abraham Lincoln’s Nearly Yearlong Absence From Homeport — “They Are Not Taking Care of Their Sailors the Wa NewsBreak: Local News & Alerts",
-      "category": "Navy",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPNkhaSlBtdG1PR1hNYm5aQ0QzZ1J1eHB4Sm45TU5lWElqV0YwVEF0N2JKVXdMNnBBaEEwMDdLN1ZqVVZ4bTluUFVPdV9fRmpWbWVRQ1NzTTBfMnFFQXNiWEFzdlJsZzF2MXVYcFY5RmR0dENuVnhpbHdiNEFjMUpfUVRwczEzUHpUVlZJaXZXRGFVbHFrcldVUjhRRFNISEFYMXBlWGIwbmZIelpuREZYNXdfZzhIMjJSV0Fza3JkUzBodUlueEFMRUEtT2tlOTJMenVzeDA5UXVRZkdhMDhEX0oya0o4VDdJMjVIeHlWdWctVlBpYkJHRFBad1VSTm9TMzBmZ2RvU3hOSGxGUDlMbEtQX2dkaDRQamlScTZJWjdLeGFQbHo1S1dqN1JoVWY3YjRwd2tETnF6TGpTX0ZIaTlHZ3FEdzZHdVlXLUVBRk1wRHNjTXp3QzNSZUNYM2FBb0lQdHJjSG53UlhmcWVZWTBlWDByM0FjeXl0RURhd3V3NXpxNE42cm5oUmI2aW5KRHJlR3F3T1JvVjF0aW5RNlJwT3NVa3lnOXd4MEphRmtfUnM5WHFmQTRqSWViZDA?oc=5",
-      "publishedAt": "2026-12-15T04:56:13Z"
-    },
-    {
-      "id": "0013dee9267414b55f0ce9a3",
-      "title": "Maggie Goodlander Says Trump and Hegseth Failed to Intimidate Democratic Lawmakers After Federal Appeals Court Upholds Block on Pentagon Efforts to Reduce Sen. Mark Kelly’s Military Rank and Retirement Pay — “They Tried",
-      "summary": "Maggie Goodlander Says Trump and Hegseth Failed to Intimidate Democratic Lawmakers After Federal Appeals Court Upholds Block on Pentagon Efforts to Reduce Sen. Mark Kelly’s Military Rank and Retirement Pay — “They Tried to Intimidate Us. It Didn’t NewsBreak: Local News & Alerts",
-      "category": "Defense",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNWTl6YXN2SlhPZlhDaFhOOGpHR0pYREdkNWlWR092RVpQeWIxemJibVV2dDdRTDdpX0RiMWtRNmlYQnRJUVl2Vk1naFdBa0NoSHVVLWZyOTljOEpTejc0dFhBM2Z0TVh2RVVtYnFWRFFOX09xczNOUG4xSWVWMHVkYWdrMlpBd2ZObFVfODZWbFk4Qm5hQ2p4aWpTWkJpRDNvWU0tMmwwQ2ozZWw5ZHJIWlViWHQtczRtWkgtVE9SdDZpY1VqNFZ5SkVETTg1WXAxUEdRMzdLbVZoNzUxaHpOT1dDY2sxUTNTQXF3RVQ5LUZQcTVDZ25zSmhWTnk5ejZaZXNWS2hocE5KU1pBZnFBOXBrQUFKQWtJNmFDZ1NqVnE1SXdEanNzNC14YVlRd1VsVjg5aXBxYkZranZhOVhweVNMaW5EWGFhSzhseWVnR2hqV25jSGNNS3ZyQXdhM1haTXpyQkthb0NRa2lBeWpueU5mYmtSUmpvSHBjcGxOdmxRSWR4SlBCaGZBaWRQX1Vqc25ScGFONjhDMkVSYnpLVHJfUm5WNWFDaGl5VDFFOF9SRWRVc1N3M2lR?oc=5",
-      "publishedAt": "2026-12-15T02:33:02Z"
-    },
-    {
-      "id": "a9c06a5b456385215555f275",
-      "title": "The Devils Never Left: 1st Special Forces Group (Airborne) celebrates Menton Week 2026",
-      "summary": "Before there was a First Group, there was a First Special Service Force (FSSF), and neither is known for doing things the conventional way. Long before earning the nickname the “Devil's Brigade,” the FSSF formed as a bination unit of American and Canadian volunteer Soldiers to perform the Allied Forces most daring missions of World War II.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581456/devils-never-left-1st-special-forces-group-airborne-celebrates-menton-week-2026",
-      "publishedAt": "2026-12-15T00:42:29Z"
-    },
-    {
-      "id": "09f97be6079c6b650c0373c2",
-      "title": "CNFJ/RJ Celebrates 100 Years of Headquarters Heritage at Japan Airport",
-      "summary": "TOKYO – Commander, U.S. Naval Forces Japan/Navy Region Japan (CNFJ/RJ) participated in a Japanese Heritage display at Haneda Airport Terminal 2 from Dec. 11-13, 2026, celebrating the 100th anniversary of the completion of CNFJ/RJ Headquarters Building C-1 on board Fleet Activities Yokosuka.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581453/cnfj-rj-celebrates-100-years-headquarters-heritage-japan-airport",
-      "publishedAt": "2026-12-14T23:44:39Z"
-    },
-    {
-      "id": "a213a4de1f3fb1444e515fb2",
-      "title": "NORAD TO CONDUCT LONG-PLANNED AIR DEFENSE EXERCISE IN NATIONAL CAPITAL REGION",
-      "summary": "The North American Aerospace Defense Command (NORAD) will conduct Exercise FALCON VIRGO, a long-planned monthly live-fly air defense exercise on Dec.16, 2026, between midnight and 2 a.m. EST in the National Capital Region.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581452/norad-conduct-long-planned-air-defense-exercise-national-capital-region",
-      "publishedAt": "2026-12-14T23:35:16Z"
     }
   ],
   "nextPage": "page-4.json"

@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T10:42:06Z",
+  "generatedAt": "2026-12-21T21:06:05Z",
   "articles": [
+    {
+      "id": "737bae7cf21d7ec93b7651bb",
+      "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
+      "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport News Shipbuilding division in Virginia handed over the newest attack sub. The delivery follows builder’s trials earlier this month.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+      "publishedAt": "2026-12-18T18:46:45Z"
+    },
+    {
+      "id": "38d5512e8a284e3989dc4f48",
+      "title": "627 SFS & AFOSI Detachment 305 host Hustler 6 Memorial Ruck",
+      "summary": "The 627th Security Forces Squadron and U.S. Air Force Office of Special Investigations Detachment 305 hosted a Hustler 6 Memorial Ruck on Joint Base Lewis-McChord, Washington, Dec. 18, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581833/627-sfs-afosi-detachment-305-host-hustler-6-memorial-ruck",
+      "publishedAt": "2026-12-18T18:43:35Z"
+    },
+    {
+      "id": "467c6cde372ea82a56ce1bca",
+      "title": "Ryan Ellis Drives U.S. Naval Academy Racing No. 02 Car in NASCAR’s MillerTech Battery 250 at Pocono Raceway, June 13",
+      "summary": "Young's Motorsports driver Ryan Ellis represented the U.S. Naval Academy behind the wheel of the Navy Racing No. 02 car at Pocono Raceway. Midshipmen at the race connected with professional engineers and saw firsthand how the teamwork and technical skills behind motorsports mirror those of military service.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581832/ryan-ellis-drives-us-naval-academy-racing-no-02-car-nascars-millertech-battery-250-pocono-raceway-june-13",
+      "publishedAt": "2026-12-18T18:36:08Z"
+    },
+    {
+      "id": "3afad9f7555d48f78422fddb",
+      "title": "Grissom Marines Distribute Over 16,000 Toys in 2026 Toys for Tots Campaign",
+      "summary": "U.S. Marine Corps reservists based at Grissom Air Reserve Base ended another successful Toys for Tots campaign this December, distributing 16,594 toys to assist more than 1,376 families across North Central Indiana.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581822/grissom-marines-distribute-over-16000-toys-2026-toys-tots-campaign",
+      "publishedAt": "2026-12-18T18:34:46Z"
+    },
+    {
+      "id": "8964d648776945af6d2e0206",
+      "title": "Stony Point resident promoted to lieutenant colonel in the New York Army National Guard",
+      "summary": "U.S. Army Lt. Col. James Jean-Baptiste, a Stony Point resident, was promoted on Dec. 13, 2026, during a ceremony at Camp Smith Training Site.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581831/stony-point-resident-promoted-lieutenant-colonel-new-york-army-national-guard",
+      "publishedAt": "2026-12-18T18:22:55Z"
+    },
+    {
+      "id": "aaaeff0ffa49dcbfa62fdff1",
+      "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
+      "publishedAt": "2026-12-18T17:33:02Z"
+    },
+    {
+      "id": "9d6699d52df39984a6ddc41b",
+      "title": "Army researchers pioneer design for future energy-efficient AI chips on the battlefield",
+      "summary": "Researchers at the U.S. Army Combat Capabilities Development Command, known as DEVCOM, Army Research Laboratory collaborated with the University of Maryland and Sandia National Laboratories to design, fabricate and assess DEVCOM ARL’s first electrochemical random-access memory devices, known as ECRAM.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581821/army-researchers-pioneer-design-future-energy-efficient-ai-chips-battlefield",
+      "publishedAt": "2026-12-18T16:59:56Z"
+    },
+    {
+      "id": "885e5c33de6718922840ba39",
+      "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+      "summary": "Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 billion).",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+      "publishedAt": "2026-12-18T16:31:25Z"
+    },
+    {
+      "id": "4bf8bde8bab6af14adee4062",
+      "title": "How the U.S. Navy Turns the World's Largest Water Tunnel into Maritime Power",
+      "summary": "Why move a river’s worth of water inside a giant industrial warehouse on Presidents Island in Memphis, Tennessee? In an era of renewed great-power competition—where peer adversaries have built large cavitation channels of their own—this capability is non-negotiable.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581815/us-navy-turns-worlds-largest-water-tunnel-into-maritime-power",
+      "publishedAt": "2026-12-18T16:22:01Z"
+    },
+    {
+      "id": "7e247929b2db8c7c42f7b20c",
+      "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+      "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
+      "publishedAt": "2026-12-18T15:09:00Z"
+    },
+    {
+      "id": "d827f87002029ae8aad78acc",
+      "title": "2nd Combat Aviation Brigade integrates air assault into ROK Army Warfighter exercise",
+      "summary": "SEOUL, Republic of Korea — Soldiers assigned to the 2nd Combat Aviation Brigade, 2nd Infantry Division/Republic of Korea-U.S. Combined Division, supported the Republic of Korea Army’s 17th Infantry Division Warfighter exercise Dec. 15, integrating U.S.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581786/2nd-combat-aviation-brigade-integrates-air-assault-into-rok-army-warfighter-exercise",
+      "publishedAt": "2026-12-18T11:24:57Z"
+    },
+    {
+      "id": "35c6fbcc7f38e05fa25c8507",
+      "title": "U.S. Troops Help Kaiserslautern Students Push Past Comfort Zone in Fitness Test",
+      "summary": "At Kaiserslautern Middle School, more than 300 students braved cold rain to complete the Presidential Physical Fitness Test with encouragement and support from Soldiers and Airmen across the Kaiserslautern Military Community.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581784/us-troops-help-kaiserslautern-students-push-past-comfort-zone-fitness-test",
+      "publishedAt": "2026-12-18T11:15:57Z"
+    },
+    {
+      "id": "94248bcbc988d841c8bbe613",
+      "title": "USS Higgins (DDG 76) returns to Yokosuka following 10-month combat deployment supporting Operation Epic Fury",
+      "summary": "Forward-deployed U.S. Navy Arleigh Burke-class guided-missile destroyer USS Higgins (DDG 76) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 18, following a multi-theater 316-day deployment across the U.S. 7th and 5th Fleet areas of operations.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581782/uss-higgins-ddg-76-returns-yokosuka-following-10-month-combat-deployment-supporting-operation-epic-fury",
+      "publishedAt": "2026-12-18T10:28:29Z"
+    },
+    {
+      "id": "f0f3c9ed11891cb49a3112c2",
+      "title": "Warrior Division Soldiers deliver holiday toys to Camp Humphreys families",
+      "summary": "CAMP HUMPHREYS, South Korea – Soldiers and family members of the 2nd Infantry Division/ROK-U.S. Combined Division packed their rucksacks with donated toys Dec. 4, marching from division headquarters to the Warrior Food Pantry.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581781/warrior-division-soldiers-deliver-holiday-toys-camp-humphreys-families",
+      "publishedAt": "2026-12-18T10:22:05Z"
+    },
+    {
+      "id": "d7348f7000384887e3d4b57d",
+      "title": "U.S. Marine with 3rd Marine Division aids in Chatan Hotel Fire",
+      "summary": "U.S. Marine Corps Lance Cpl. Anthony Hastings, a warehouse clerk with 3rd Battalion, 12th Marines, 3rd Marine Division, aids in the evacuation of occupants from a burning hotel in Chatan, Okinawa, Japan, Aug. 15, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581767/us-marine-with-3rd-marine-division-aids-chatan-hotel-fire",
+      "publishedAt": "2026-12-18T07:10:33Z"
+    },
     {
       "id": "713a4b9071c8ccde43e35ecb",
       "title": "11th Annual SANS Services Cup Champion is…",
@@ -226,141 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581690/ohio-university-students-tackle-disaster-response-hands-simulation",
       "publishedAt": "2026-12-17T15:55:18Z"
-    },
-    {
-      "id": "19f06aac52de029392aa1f3e",
-      "title": "Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Force Command",
-      "summary": "The following are Lt. Gen. David Miller Jr.’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Miller to be the commander of U.S. Space Command.",
-      "category": "Space Force",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command",
-      "publishedAt": "2026-12-17T15:20:45Z"
-    },
-    {
-      "id": "6d3bcb5668d2cd87172a4043",
-      "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
-      "summary": "The DoD is looking for engineers to serve as a direct link between technologists and Pentagon senior leadership to recommend investments in critical technology.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
-      "publishedAt": "2026-12-17T13:00:00Z"
-    },
-    {
-      "id": "e5ab37d17c4e921849e8f102",
-      "title": "U.S. and German Soldiers Stand Together to Honor Fallen",
-      "summary": "Members of the U.S. Army NATO Brigade joined soldiers from the German Bundeswehr and local residents in the towns of Sembach and Mehlingen to observe Volkstrauertag, Germany’s National Day of Mourning Nov. 15.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581663/us-and-german-soldiers-stand-together-honor-fallen",
-      "publishedAt": "2026-12-17T09:43:31Z"
-    },
-    {
-      "id": "86765b3a4582ad7a102df718",
-      "title": "“Renegade” DDSB heads home after shortened but successful deployment",
-      "summary": "Personnel from the 1398th Deployment and Distribution Support Battalion, assigned to the 595th Transportation Surface Brigade, head home to Maryland after their successful deployment into the U.S. Central Command area of responsibility.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581659/renegade-ddsb-heads-home-after-shortened-but-successful-deployment",
-      "publishedAt": "2026-12-17T09:20:06Z"
-    },
-    {
-      "id": "de3e326381df5651fe11b6d6",
-      "title": "Iron Sharpens Iron: Mentorship Forges NATO Brigade NCO of the Year",
-      "summary": "For Staff Sgt. Adonis Bravo, Human Resources specialist with Allied Forces South Battalion, U.S. Army NATO Brigade, that crucible culminated in the highest echelon of brigade-level achievement. Bravo was named the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581660/iron-sharpens-iron-mentorship-forges-nato-brigade-nco-year",
-      "publishedAt": "2026-12-17T09:01:37Z"
-    },
-    {
-      "id": "3053e1b55ee164f672b0ba12",
-      "title": "USAG Stuttgart Command Sgt. Maj. Tommy Snyder is ready to serve community",
-      "summary": "U.S. Army Garrison Stuttgart Command Sgt. Maj. Tommy Snyder emphasized service and support for the community during his first-ever radio interview Dec. 16 on American Forces Network Stuttgart.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581661/usag-stuttgart-command-sgt-maj-tommy-snyder-ready-serve-community",
-      "publishedAt": "2026-12-17T08:59:21Z"
-    },
-    {
-      "id": "b38d491d85bd655662b2a982",
-      "title": "The Indispensable Alliance: Ambassador in charge of Okinawan Affairs addresses senior U.S. military personnel",
-      "summary": "Dec 15, 2026 – U.S. Marine Corps Lt. Gen. Benjamin T. Watson, commanding general of III Marine Expeditionary Force, and Ambassador for Okinawa Affairs Masahiko Kiya, of the Ministry of Foreign Affairs, delivered remarks to approximately 250 senior U.S. military personnel stationed in Okinawa at Kadena Air Base.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581653/indispensable-alliance-ambassador-charge-okinawan-affairs-addresses-senior-us-military-personnel",
-      "publishedAt": "2026-12-17T03:55:03Z"
-    },
-    {
-      "id": "c835c14599215c4856868965",
-      "title": "11th Annual SANS Services Cup – 2027 Bragging Rights",
-      "summary": "WASHINGTON – The 11th Annual SANS Services Cup is underway in Washington, D.C. as part of SANS Cyber Defense Initiative 2026, pitting 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581651/11th-annual-sans-services-cup-2027-bragging-rights",
-      "publishedAt": "2026-12-17T02:46:16Z"
-    },
-    {
-      "id": "d58def8ae1526b89d9806669",
-      "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
-      "summary": "New York Army National Guard Sgt. Maj. Annette Laffosse, a Yonkers resident, was promoted to the rank of sergeant major during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581650/yonkers-resident-promoted-sergeant-major-new-york-army-national-guard",
-      "publishedAt": "2026-12-17T01:34:13Z"
-    },
-    {
-      "id": "f40820920a773bb0cfcc4bd2",
-      "title": "Fueling the Fight: 1st MLG Food Service Marines master tactical feeding during Exercise Steel Knight 26 and W.P.T. Hill evaluation",
-      "summary": "U.S. Marines with Food Service Company, Headquarters and Service Battalion, 1st Marine Logistics Group, established a Class I Production Site in support of Exercise Steel Knight 26 at Marine Corps Base Camp Pendleton, California, Dec. 7, 2026.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581644/fueling-fight-1st-mlg-food-service-marines-master-tactical-feeding-during-exercise-steel-knight-26-and-wpt-hill-evaluation",
-      "publishedAt": "2026-12-17T00:25:41Z"
-    },
-    {
-      "id": "d7061065e53c5c4145d412ca",
-      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
-      "summary": "An advocacy group says an Air Force officer has become the first U.S. service member to successfully apply for a conscientious objector discharge since the Iran war began. The post Air Force student pilot discharged as conscientious objector to the Iran War appeared first on Task & Purpose .",
-      "category": "Air Force",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
-      "publishedAt": "2026-12-16T22:57:33Z"
-    },
-    {
-      "id": "674e17efba0403681d7d2d96",
-      "title": "NC Guard 2026 Tarheel Homecoming",
-      "summary": "Over 150 retired North Carolina National Guard Soldiers and Airmen returned for a day of friendship and camaraderie at the 2026 Tarheel Homecoming held at NCNG Joint Force Headquarters in Raleigh, N.C., on Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
-      "publishedAt": "2026-12-16T22:02:32Z"
-    },
-    {
-      "id": "ae934cfea92b4cd95703a8ca",
-      "title": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, assumes responsibility for 1569th Medium Truck Company",
-      "summary": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, took over as top enlisted leader for the 1569th Medium Truck Company during a Dec. 12 ceremony at the Armed Forces Reserve Center.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581631/new-york-army-national-guard-1st-sgt-marcos-ozuna-bronx-native-assumes-responsibility-1569th-medium-truck-company",
-      "publishedAt": "2026-12-16T21:28:29Z"
-    },
-    {
-      "id": "72ea1d1acfadb97fc4317c98",
-      "title": "Unconventional challenges put chemical Soldiers to the test",
-      "summary": "More than 100 Soldiers from across the United States gathered at Fort Hood, Texas, Dec. 9, 2026, for the 48th Chemical Brigade’s Spartan Crucible 27.1. The exercise combined tactical assessments with unconventional team-building challenges, including constructing and racing improvised chariots with limited resources.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581623/unconventional-challenges-put-chemical-soldiers-test",
-      "publishedAt": "2026-12-16T21:08:35Z"
-    },
-    {
-      "id": "86ff80981b2b88f849c99cb5",
-      "title": "From Critical Infrastructure to the Digital Battlefield: INL and ARCYBER Launch New Intelligence Training Capability",
-      "summary": "Idaho National Laboratory (INL), in partnership with U.S. Army Cyber Command (ARCYBER), and the ARCYBER Foundry Program[SG1.1][MF1.2], has developed and pilotedare offering a first-of-its-kind course to prepare Army intelligence and cyber operations professionals to support operational technology (OT) and industrial control system (ICS)…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581624/critical-infrastructure-digital-battlefield-inl-and-arcyber-launch-new-intelligence-training-capability",
-      "publishedAt": "2026-12-16T20:34:13Z"
     }
   ],
   "nextPage": "page-3.json"
