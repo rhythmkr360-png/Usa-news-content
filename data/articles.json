@@ -1,5 +1,95 @@
 [
   {
+    "id": "031a712ad5464109e6db4f93",
+    "title": "Hawaiʻi National Guard Concludes Operation Hoʻopauahi 2026",
+    "summary": "The Hawaiʻi National Guard (HING) has concluded Operation Hoʻopauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies across the state.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582039/hawaii-national-guard-concludes-operation-hoopauahi-2026",
+    "publishedAt": "2026-12-22T19:11:58Z"
+  },
+  {
+    "id": "9bbe2e4ceda76950eed05f2a",
+    "title": "Corps of Engineers, City of La Crosse Partner on $3 Million Flood Risk Feasibility Study",
+    "summary": "The U.S. Army Corps of Engineers, St. Paul District, and the city of La Crosse officially launched a three-year, $3 million joint feasibility study to identify long-term solutions to riverine flood risk within the city’s north side.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582040/corps-engineers-city-la-crosse-partner-3-million-flood-risk-feasibility-study",
+    "publishedAt": "2026-12-22T18:53:33Z"
+  },
+  {
+    "id": "282ccde6a2499acf38a9a824",
+    "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+    "summary": "Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy as local firms find ways to scale up to cope with rising demand.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+    "publishedAt": "2026-12-22T18:00:00Z"
+  },
+  {
+    "id": "cc1c47fceac801a5d716f5d7",
+    "title": "U.S. Marine Creates GY6Lift App To Mitigate Drunk Driving",
+    "summary": "SEYMOUR JOHNSON AIR FORCE BASE, N.C. – In the military, “got your six” is a way to let your fellow service members know that you have their back. Driven by the simple motto to “take care of your own,” one active-duty Marine is proving that promise extends far past the field and directly onto your iPhone screen.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582028/us-marine-creates-gy6lift-app-mitigate-drunk-driving",
+    "publishedAt": "2026-12-22T17:45:21Z"
+  },
+  {
+    "id": "ae59a69c7cfd9b37c51476f0",
+    "title": "Rooted in service: Natick’s Trees for Soldiers continues to grow",
+    "summary": "U.S. Army Garrison Natick partnered with Operation Service and VFW Massachusetts to distribute 200 Christmas trees to service members, veterans and their families at the third annual Trees for Soldiers giveaway Dec. 4, 2026.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582023/rooted-service-naticks-trees-soldiers-continues-grow",
+    "publishedAt": "2026-12-22T17:22:29Z"
+  },
+  {
+    "id": "4d7338a1324ec684350118ab",
+    "title": "From training to reality: Tennessee National Guard medic renders aid in Memphis",
+    "summary": "Tennessee Army National Guard Spc. William Fite applied his combat medic training to render emergency medical aid to three shooting victims in Memphis, Tennessee, Dec. 20, 2026, while supporting the Memphis Safe Task Force.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582020/training-reality-tennessee-national-guard-medic-renders-aid-memphis",
+    "publishedAt": "2026-12-22T17:20:44Z"
+  },
+  {
+    "id": "6c02a60ea088ad2e2b4a7099",
+    "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
+    "summary": "The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.",
+    "category": "Navy",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
+    "publishedAt": "2026-12-22T15:31:28Z"
+  },
+  {
+    "id": "c0fd4418fad521cde4a6691b",
+    "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+    "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+    "publishedAt": "2026-12-22T14:42:00Z"
+  },
+  {
+    "id": "a758873b83c9cd05a09b6e97",
+    "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
+    "summary": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
+    "category": "Space Force",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+    "publishedAt": "2026-12-22T13:42:24Z"
+  },
+  {
+    "id": "49704a88426448906e0a53bb",
+    "title": "What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue?",
+    "summary": "U.S. Africa Command sent an autonomous Cessna 208B flying more than 687 miles over Morocco to demonstrate a new option in the world of aerial medevac missions. The post What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue? appeared first on Task & Purpose .",
+    "category": "Defense",
+    "sourceName": "Task & Purpose",
+    "sourceUrl": "https://taskandpurpose.com/news/autonomous-cessna-medevac-africa-command/",
+    "publishedAt": "2026-12-22T13:00:00Z"
+  },
+  {
     "id": "dd38ac2c8185e763a5f6a448",
     "title": "US, African partners continue planning for African Lion 2027",
     "summary": "AGADIR, Morocco — U.S. Army Southern European Task Force, Africa (SETAF-AF) and the Royal Moroccan Armed Forces (Forces Armées Royales or \"FAR\") hosted the African Lion 2027 Main Planning Event in Agadir, Dec.",
@@ -79,6 +169,15 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/581957/beyond-lens-navy-optician-reflects-pacific-partnership-2026",
     "publishedAt": "2026-12-21T22:00:17Z"
+  },
+  {
+    "id": "75704b14b148ed6697741462",
+    "title": "While the oldest aircraft carrier in the US Navy waits in Virginia to be retired in March, her 100,000-ton sister built 34 years later has been at sea for 265 days, just lost her holiday port call in Thailand, and the Na",
+    "summary": "While the oldest aircraft carrier in the US Navy waits in Virginia to be retired in March, her 100,000-ton sister built 34 years later has been at sea for 265 days, just lost her holiday port call in Thailand, and the Navy has told families she could stay out a full year Autonocion.com",
+    "category": "Navy",
+    "sourceName": "Autonocion.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTFPMGtqclRKdkVsa0dnaWgxWmJJbTBFZXhPVjhmMzNnVHNoU0JVLTRvMnZ3VV81TE1VMkd2MGpuYkMwcmVDLW84ZjQ3UXZpQWJxWU8wWWUyQnVIVnZYblJVVHltX3RxWm44dHcxZ0xZWTNlaHlhTXZsQ0VBeUpCQzNOZnRYUzZw?oc=5",
+    "publishedAt": "2026-12-21T22:00:00Z"
   },
   {
     "id": "52f76ed5b34df49331b1ec2a",
@@ -1483,23 +1582,5 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/581352/georgia-national-guard-units-home-holidays",
     "publishedAt": "2026-12-12T22:34:30Z"
-  },
-  {
-    "id": "4d43a5e6866b2960451bb7df",
-    "title": "JTF-DC Soldiers save a young life!",
-    "summary": "WASHINGTON – U.S. National Guardsmen with the Arkansas National Guard (ARNG), assigned to Joint Task Force-District of Columbia (JTF-DC) in support of the DC Safe and Beautiful mission, render medical aid to unresponsive child at the intersection of Georgia Ave NW and New Hampshire Ave NW near the Petworth Metro Station in Washington, Dec. 5, 2026.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581341/jtf-dc-soldiers-save-young-life",
-    "publishedAt": "2026-12-12T15:05:04Z"
-  },
-  {
-    "id": "141b9450f408c9110dd87586",
-    "title": "Orange High School hosts Army-Navy STEM Day, bringing science and military technology to more than 300 students",
-    "summary": "ORANGE, N.J. — More than 300 students at Orange High School explored the worlds of science, technology, engineering and mathematics (STEM) during an Army-Navy STEM Day on December 9, as the U.S. Army and U.S. Navy joined forces to provide hands-on learning experiences and showcase the science and technology behind today's military.",
-    "category": "Navy",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581351/orange-high-school-hosts-army-navy-stem-day-bringing-science-and-military-technology-more-than-300-students",
-    "publishedAt": "2026-12-12T14:30:44Z"
   }
 ]

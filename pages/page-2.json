@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:20:19Z",
+  "generatedAt": "2026-12-22T19:23:08Z",
   "articles": [
+    {
+      "id": "dc44821321320618cf902d7c",
+      "title": "Boxer Amphibious Ready Group arrives in Thailand",
+      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit (MEU) arrived in Map Ta Phut and the Sattahip naval area for a scheduled port visit, Dec. 21, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
+      "publishedAt": "2026-12-21T07:21:54Z"
+    },
+    {
+      "id": "64c797386178fca2f8b6ef0e",
+      "title": "USO delivers holiday cheer to single Sailors in Western Australia",
+      "summary": "Thousands of miles from family and friends, single U.S. Navy Sailors assigned to Naval Support Activity (NSA) Stirling in Western Australia received a welcome reminder of home this week as leadership delivered holiday care packages donated by the USO.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
+      "publishedAt": "2026-12-21T07:05:24Z"
+    },
+    {
+      "id": "0b1696e544573f37d30961c7",
+      "title": "A quiet tribute: Indiana chaplain honors late husband who inspired her National Guard service",
+      "summary": "Following the Wreaths Across America ceremony in Madison, Chaplain (Maj.) Martha Lasher brings her late husband’s favorite ceremonial horse to his headstone.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581888/quiet-tribute-indiana-chaplain-honors-late-husband-who-inspired-her-national-guard-service",
+      "publishedAt": "2026-12-21T04:21:41Z"
+    },
+    {
+      "id": "2ad65dab5cad1b16723acd22",
+      "title": "Echo Battery, 6-52 ADA, 35th ADA BDE and ROK 122nd Mechanized Infantry BN Soldiers Deliver Holiday Cheer to Pocheon Orphanage",
+      "summary": "U.S. Army Soldiers assigned to Echo Battery, 6th Battalion, 52nd Air Defense Artillery Regiment, 35th Air Defense Artillery Brigade, join Republic of Korea Army Soldiers from the 122nd Mechanized Infantry Battalion for a Christmas celebration at Pocheon Dream Village Orphanage, Republic of Korea, Dec. 12, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581886/echo-battery-6-52-ada-35th-ada-bde-and-rok-122nd-mechanized-infantry-bn-soldiers-deliver-holiday-cheer-pocheon",
+      "publishedAt": "2026-12-21T02:25:59Z"
+    },
+    {
+      "id": "4951a8c9d289857053f26ad0",
+      "title": "Peace through strength: The people and capabilities behind the U.S.-Vietnam partnership",
+      "summary": "American and Vietnamese service members exchanged perspectives on military capabilities, training and culture during the 2026 Vietnam International Defense Expo (VIDEX), held Dec. 10-13.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581885/peace-through-strength-people-and-capabilities-behind-us-vietnam-partnership",
+      "publishedAt": "2026-12-21T01:37:57Z"
+    },
+    {
+      "id": "13abd3e92e981f01475dd4e5",
+      "title": "Picatinny Arsenal lays 186 wreaths in expanded tribute to the fallen",
+      "summary": "PICATINNY ARSENAL, N.J. - U.S. Army Garrison Picatinny Arsenal officials, along with the assistance of the Picatinny Arsenal Historical Society (PAHS) and community volunteers, conducted a wreath laying ceremony Dec. 17 in coordination with the nation’s annual Wreaths Across America observances.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581883/picatinny-arsenal-lays-186-wreaths-expanded-tribute-fallen",
+      "publishedAt": "2026-12-20T13:42:21Z"
+    },
+    {
+      "id": "4aaa36726ff43226e212509f",
+      "title": "169th Fighter Wing makes final four in U.S. Air Force strategic basing decision for the F-35",
+      "summary": "The U.S. Air Force announced this week that McEntire Joint National Guard Base, home of the South Carolina Air National Guard’s 169th Fighter Wing, is one of four Air National Guard locations under consideration in the next strategic basing decision for the F-35A Lightning II.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581882/169th-fighter-wing-makes-final-four-us-air-force-strategic-basing-decision-f-35",
+      "publishedAt": "2026-12-20T01:07:54Z"
+    },
+    {
+      "id": "82e8959962f4d52d856fdc7d",
+      "title": "Davis-Monthan mourns loss of two Airmen, spouse",
+      "summary": "U.S. Air Force 1st Lt. Dillon Bronzoulis and 1st Lt. Evan Patterson, assigned to the 79th Rescue Squadron at Davis-Monthan Air Force Base, died following a multi-vehicle accident in Tucson, Arizona, Dec. 18, 2026.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581881/davis-monthan-mourns-loss-two-airmen-spouse",
+      "publishedAt": "2026-12-19T23:44:39Z"
+    },
+    {
+      "id": "027e6f9039f3f370c819e3a8",
+      "title": "U.S. Army Yuma Proving Ground commander keynotes event honoring veterans",
+      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry served as keynote speaker at Yuma’s local Wreaths Across America ceremony at Sunset Vista Cemetery on December 19, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
+      "publishedAt": "2026-12-19T21:40:00Z"
+    },
+    {
+      "id": "bdca0cc6164bd2a9d1e959d6",
+      "title": "Army air defenders return to Germany after U.S. Central Command deployment",
+      "summary": "RAMSTEIN, Germany – U.S. Army Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment, 52nd Air Defense Artillery Brigade, 10th Army Air and Missile Defense Command, began returning to Germany on Dec. 19 after completing a 10-month deployment in support of operations in the U.S. Central Command area of responsibility.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
+      "publishedAt": "2026-12-19T08:06:00Z"
+    },
+    {
+      "id": "65b77d62a4acc66f31006530",
+      "title": "Team Vandenberg Observes Space Force’s Seventh Birthday",
+      "summary": "Guardians, Airmen and civilians from across Team Vandenberg gathered at the Pacific Coast Center to commemorate the U.S. Space Force's seventh birthday during an official ceremony, Dec. 18, 2026.",
+      "category": "Space Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581873/team-vandenberg-observes-space-forces-seventh-birthday",
+      "publishedAt": "2026-12-19T03:50:19Z"
+    },
     {
       "id": "00e210baffd74d378d7efedb",
       "title": "Off-duty Navy Sailors help injured motorists after Yuma crash",
@@ -262,105 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581772/mustang-week-airman-1st-class-trejon-collins-shepherd",
       "publishedAt": "2026-12-18T01:37:15Z"
-    },
-    {
-      "id": "78d6648a6eeb8e50186cbc4b",
-      "title": "New mobile app simplifies pay access in Hawaii",
-      "summary": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii — U.S. military personnel, retirees, annuitants, and Department of War (DoW) civilian employees in Hawaii now have immediate, on-the-go access to their personal financial records following the Pentagon’s launch of a new smartphone application Dec. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581769/new-mobile-app-simplifies-pay-access-hawaii",
-      "publishedAt": "2026-12-18T00:48:55Z"
-    },
-    {
-      "id": "89cafb6cb19d825c3fc7fef3",
-      "title": "Travis, Beale Airmen help shape future of contingency contracting",
-      "summary": "U.S. contracting Airmen from Travis and Beale Air Force Bases put a new Contingency Contracting Officer training curriculum to the test during an exercise at Travis AFB, Dec. 9-10, 2026, designed to strengthen expeditionary readiness and prepare Airmen for operations in austere environments.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581765/travis-beale-airmen-help-shape-future-contingency-contracting",
-      "publishedAt": "2026-12-18T00:03:40Z"
-    },
-    {
-      "id": "fd0a7130e7deb7d8ba98d285",
-      "title": "Hawaii-based Marines advance maritime sensing through Project Dynamis",
-      "summary": "From Dec. 8-10, U.S. Marines with 3rd Marine Littoral Regiment’s Maritime Sensing Platoon successfully transmitted radar data across the Pacific from Joint Base Pearl Harbor-Hickam, Hawaii, to Marine Corps Base Camp Pendleton, California, marking the first time 3rd MLR integrated sensor data into the Project Dynamis data-flow effort.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581756/hawaii-based-marines-advance-maritime-sensing-through-project-dynamis",
-      "publishedAt": "2026-12-17T22:20:21Z"
-    },
-    {
-      "id": "97c68485fde53e106342a0f1",
-      "title": "Planes, trains, buses, automobiles - CASCOM AIT Soldiers head home for the holidays",
-      "summary": "Whether by plane, train, bus or automobile, the air was filled with excitement as Soldiers attending training at U.S. Army Combined Arms Support Command (CASCOM) schools, Fort Lee, Va., headed home on holiday block Dec. 17 and 18.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581759/planes-trains-buses-automobiles-cascom-ait-soldiers-head-home-holidays",
-      "publishedAt": "2026-12-17T22:16:35Z"
-    },
-    {
-      "id": "b7bcae73f5517335faf2e955",
-      "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
-      "summary": "CONCORD, Mass. — The U.S. Army Corps of Engineers New England District has long been defined by its mission to deliver vital engineering solutions while safeguarding critical natural resources.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581751/new-england-district-regulator-zachary-normile-honored-with-prestigious-steel-de-fleury-medal",
-      "publishedAt": "2026-12-17T21:18:48Z"
-    },
-    {
-      "id": "a3b0285c95073e01bab76568",
-      "title": "Cadet Command Hosts 2026 NCO of the Year Competition at Fort Knox",
-      "summary": "Selected from across the country, nine noncommissioned officers gathered at Fort Knox, Kentucky, Dec. 8-11, to compete for the title of U.S. Army Cadet Command NCO of the Year.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581749/cadet-command-hosts-2026-nco-year-competition-fort-knox",
-      "publishedAt": "2026-12-17T21:02:54Z"
-    },
-    {
-      "id": "5fde32b16c3b0d5287139e89",
-      "title": "Beyond the Kitchen: 593rd CSC Tactical Field Feeding Specialists Win USARPAC-Level Philip A. Connelly Competition",
-      "summary": "Tactical field feeding specialists assigned to the 593rd Corps Sustainment Command won the Philip A. Connelly Competition at the USARPAC level in Sept. 29, 2026. They were tested on establishing a field feeding site, featuring an assault kitchen, multi-kitchen trailer, and food sanitation center.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581746/beyond-kitchen-593rd-csc-tactical-field-feeding-specialists-win-usarpac-level-philip-connelly-competition",
-      "publishedAt": "2026-12-17T20:48:15Z"
-    },
-    {
-      "id": "4a94bd197620abee5b3b6d68",
-      "title": "Back-to-Back Excellence: 780th MIB Career Counselors Earn Consecutive INSCOM Victories",
-      "summary": "FORT BELVOIR, Va. – Staff Sgt. Ambria T. Crooks, a career counselor with the 781st Military Intelligence Battalion (Cyber), won the Fiscal Year 2027 U.S. Army Intelligence and Security Command (INSCOM) Career Counselor of the Year Board.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581744/back-back-excellence-780th-mib-career-counselors-earn-consecutive-inscom-victories",
-      "publishedAt": "2026-12-17T20:36:44Z"
-    },
-    {
-      "id": "e1d7d0318434dbd648147f44",
-      "title": "New England District’s Nationwide Permit Team named USACE National Regulatory Team of the Year",
-      "summary": "CONCORD, Mass. – The New England District’s Nationwide Permit Project Delivery Team has been named the U.S. Army Corps of Engineers National Regulatory Team of the Year for 2026. The team received its award during the District’s holiday awards ceremony, Dec. 11, at the Concord Park headquarters in Concord.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581737/new-england-districts-nationwide-permit-team-named-usace-national-regulatory-team-year",
-      "publishedAt": "2026-12-17T20:08:15Z"
-    },
-    {
-      "id": "5c88ab865d6476e54872eb58",
-      "title": "Washington Air National Guard officer assists passengers during commercial aircraft emergency evacuation",
-      "summary": "When an American Eagle flight returned to St. Louis Lambert International Airport for an emergency evacuation Oct. 17, Washington Air National Guard Col. Rebecca Bissette drew on her military training and experience to help fellow passengers reach safety.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581731/washington-air-national-guard-officer-assists-passengers-during-commercial-aircraft-emergency-evacuation",
-      "publishedAt": "2026-12-17T20:01:22Z"
-    },
-    {
-      "id": "d2d8c212e227feb5c8411bfe",
-      "title": "Washington National Guard History: A Penny Per Pound and the Baker’s Bay Fishing Strike of 1896",
-      "summary": "In April 1896, a dispute over salmon prices and fishing rights along the Columbia River escalated into violence, prompting Gov. John McGraw to activate the Washington National Guard. What began as an anticipated 10-day mission became nearly three months of waterfront security, armed boat patrols and harsh weather conditions.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581735/washington-national-guard-history-penny-per-pound-and-bakers-bay-fishing-strike-1896",
-      "publishedAt": "2026-12-17T20:01:13Z"
     }
   ],
   "nextPage": "page-3.json"

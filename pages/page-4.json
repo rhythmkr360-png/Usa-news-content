@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:20:19Z",
+  "generatedAt": "2026-12-22T19:23:08Z",
   "articles": [
+    {
+      "id": "3a35154ab0914ba0938b0608",
+      "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+      "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
+      "category": "Air Force",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+      "publishedAt": "2026-12-16T19:50:00Z"
+    },
+    {
+      "id": "2a58b350641e0f6d7bb2b7e2",
+      "title": "Charleston Honors Veterans During Annual Veterans Day Parade",
+      "summary": "Veterans, military families and community members gathered in downtown Charleston or the city's annual Veterans Day Parade, honoring the men and women who have served in the U.S. armed forces on Sunday, Nov. 8, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581616/charleston-honors-veterans-during-annual-veterans-day-parade",
+      "publishedAt": "2026-12-16T19:01:17Z"
+    },
+    {
+      "id": "8a12a6e08a95a1e0f35fedb3",
+      "title": "Maryland National Guard and the Office of the Under Secretary of War (Acquisitions and Sustainment) Cyber Warfare Directorate join forces to host third state of Maryland transportation sector Critical Infrastructure Cybe",
+      "summary": "More than a 100 cybersecurity and critical infrastructure leaders and experts gathered at the Technology Advancement Center in Howard County for the third state-led critical infrastructure cyber resilience workshop focused on the transportation sector, December 02-04, 2026, co-organized by the Maryland National Guard and the Office of the Under…",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581614/maryland-national-guard-and-office-under-secretary-war-acquisitions-and-sustainment-cyber-warfare-directorate-join-forces",
+      "publishedAt": "2026-12-16T18:49:48Z"
+    },
+    {
+      "id": "6c9041c15ee8ba1d9b02d97d",
+      "title": "From Student to Steward: A Park Ranger’s Full-Circle Journey at Albeni Falls Dam",
+      "summary": "More than a decade after U.S. Army Corps of Engineers (USACE) Park Ranger Taylor Johnson inspired fourth-grader McKinley Leslie during a classroom visit, the two now work together at Albeni Falls Dam in Oldtown, Idaho, where Johnson serves as Leslie’s supervisor.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581613/student-steward-park-rangers-full-circle-journey-albeni-falls-dam",
+      "publishedAt": "2026-12-16T18:41:15Z"
+    },
+    {
+      "id": "d8f156e4e73f829a506bd536",
+      "title": "83rd CSSB Transfers Authority to 835th CSSB in Poland",
+      "summary": "Task Force Phoenix, 83rd Combat Sustainment Support Battalion, transferred authority of its mission and subordinate units to Task Force Badger, 835th CSSB, during a Dec. 4, 2026, ceremony attended by Soldiers and Polish partners.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581610/83rd-cssb-transfers-authority-835th-cssb-poland",
+      "publishedAt": "2026-12-16T18:30:20Z"
+    },
+    {
+      "id": "b46cff6e041facfad2b2c1f0",
+      "title": "US Army sends crewless cargo ship on 90-day logistics trial",
+      "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+      "publishedAt": "2026-12-16T18:19:22Z"
+    },
+    {
+      "id": "b1e4ea070f923bf03689ae62",
+      "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
+      "summary": "Comanche Nation elders visited Fort Sill to honor their ancestors, reconnect with their cultural heritage and share knowledge across generations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
+      "publishedAt": "2026-12-16T18:00:51Z"
+    },
+    {
+      "id": "9243a5ecbc91275127c235ad",
+      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+      "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "publishedAt": "2026-12-16T17:59:53Z"
+    },
+    {
+      "id": "b098d22b207da3b844d0425a",
+      "title": "1st TSC and ARTRANS support rapid force projection with large port operation in Jordan",
+      "summary": "In coordination with 1st Theater Sustainment Command, U.S. Army Transportation Command's CENTCOM AOR branch, the 595th Transportation Surface Brigade, conducts debarkation operations on the MV Cape Kennedy at the Port of Aqaba, in Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
+      "publishedAt": "2026-12-16T17:45:40Z"
+    },
+    {
+      "id": "c36a9e1fc283b58c6a634fe7",
+      "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
+      "summary": "Members of the U.S. Army Corps of Engineers Sacramento District joined Utah partner agencies in Moab this October to assess flash flood risks and develop safety signage for vulnerable local trails.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+      "publishedAt": "2026-12-16T17:44:22Z"
+    },
+    {
+      "id": "726e9f7d4a20cad375405429",
+      "title": "USAMU Soldiers, Veteran Help Team USA Earn 35 Medals and Eight Olympic Quotas at Championship of the Americas",
+      "summary": "Soldiers and a veteran of the U.S. Army Marksmanship Unit played a pivotal role in Team USA's success at the 15th Championship of the Americas, combining for 24 medals, four Olympic quota places and two world-record-equaling performances as the United States captured 35 medals and secured eight quota spots for the Los Angeles 2028 Olympic Games.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581592/usamu-soldiers-veteran-help-team-usa-earn-35-medals-and-eight-olympic-quotas-championship-americas",
+      "publishedAt": "2026-12-16T17:39:27Z"
+    },
     {
       "id": "c8df2aa10c5de8110dbde705",
       "title": "General Atomics to spend around $600 million to resume Reaper drone production",
@@ -262,105 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581448/new-york-army-national-guard-1st-sgt-pedro-quinones-henrietta-resident-assumes-responsibility-alpha-company-119th-division-sustainment",
       "publishedAt": "2026-12-14T22:37:24Z"
-    },
-    {
-      "id": "23d0587749206bc2ed9e9990",
-      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
-      "summary": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
-      "publishedAt": "2026-12-14T21:58:25Z"
-    },
-    {
-      "id": "349f69f82954e3c86e1e52af",
-      "title": "Maxwell first sergeant receives Bronze Star for deployed service",
-      "summary": "U.S. Air Force Master Sgt. Scott E. Brakefield received the Bronze Star Medal during a presentation at Maxwell Air Force Base, Alabama, Dec. 8, 2026, for meritorious achievement while deployed to the U.S. Central Command area of responsibility.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581440/maxwell-first-sergeant-receives-bronze-star-deployed-service",
-      "publishedAt": "2026-12-14T21:09:21Z"
-    },
-    {
-      "id": "082cc112337920f07b38387d",
-      "title": "TACOM teammate spotlight: Lloyd Burns, award-winning auditor and athlete",
-      "summary": "In the gym and at the office, Lloyd Burns maximizes efficiency and tries to “keep the small problems small.” It’s an approach that led to a silver medal at the 2026 Adaptive CrossFit Games and one of the Army’s top risk management honors. In October, Burns received the Superior Risk Management and Internal Control Program Support Award.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581435/tacom-teammate-spotlight-lloyd-burns-award-winning-auditor-and-athlete",
-      "publishedAt": "2026-12-14T20:30:55Z"
-    },
-    {
-      "id": "8dab79e6cf44747f8f78e831",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
-      "publishedAt": "2026-12-14T19:00:33Z"
-    },
-    {
-      "id": "c6d6e1482b013f2458ca0c6a",
-      "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
-      "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
-      "publishedAt": "2026-12-14T17:16:49Z"
-    },
-    {
-      "id": "8fde3441097964d6eed80443",
-      "title": "The Pentagon’s next base needs more than land",
-      "summary": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
-      "publishedAt": "2026-12-14T17:09:57Z"
-    },
-    {
-      "id": "283fdfe38e1d1b0e535a67f6",
-      "title": "Buzz off: US Army wants uniforms to repel insects",
-      "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
-      "publishedAt": "2026-12-14T15:56:37Z"
-    },
-    {
-      "id": "a2e38b4bbb445bd2bc859ebb",
-      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-      "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
-      "publishedAt": "2026-12-14T11:34:35Z"
-    },
-    {
-      "id": "b6b5b7161b21a21d836c723a",
-      "title": "A Soldiers' Holiday Tip",
-      "summary": "However, that isn't the case for everyone. Let’s take Spc. Riley Fischer for example, a Soldier with the South Carolina National Guard and currently deployed to the District of Columbia (DC) in support of the Safe and Beautiful mission.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581374/soldiers-holiday-tip",
-      "publishedAt": "2026-12-13T21:50:55Z"
-    },
-    {
-      "id": "84f0fc4bf45b6a7604e00f34",
-      "title": "Colonel Brian Cooper Receives Bronze Star Medal",
-      "summary": "ATLANTIC CITY AIR NATIONAL GUARD BASE, N.J. -- U.S. Air Force Colonel Brian T. Cooper, Deputy Commander of the 177th Fighter Wing, received the Bronze Star Medal at the Atlantic City Air National Guard Base, New Jersey, Dec. 12, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581372/colonel-brian-cooper-receives-bronze-star-medal",
-      "publishedAt": "2026-12-13T21:09:28Z"
-    },
-    {
-      "id": "8c4b717afd050048c61295f7",
-      "title": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Hard",
-      "summary": "Former Marine Corps Fighter Pilot Amy McGrath Questions Potential Pentagon Cuts to Education Benefits for Military Personnel — “We Tell Young Americans to Join the Military to Better Themselves. Why Would We Make It Harder for Them to Do Exactly That NewsBreak: Local News & Alerts",
-      "category": "Marine Corps",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gVBVV95cUxNQjJxN3FxenVTZVhzY2dESTFEb2F2Unc0cmlzYkZseHMzVmhtRmFDXzhiZkRyeUVRVTNrT3Y4bjdjTEdlZ1NVOTJha3BsRGppeUxVYUlDd2ROWDNQOGczTEpzak94bFZUWm13YjUzRFdNSmxod2JtdnJtYXBsV1hRTGNkbXctMU9VZm5GVXRidEtCNnVIUTRzdnl5SlgwODBNNWdWeEhQZE56YXMybC1lZ0FxWUIyZTFTMWRqMGFqTDUtMUp3Z2ZLQW5SZ3JjcG5kbWQyeVU1ajV1ZGlYeTR3dnpZc2o0WGVCem5OZzFDZm9hQzE2eGhKckVuTXpTczJFMGd5am9fam1WMk44eHVHRl9COWxjOHp4VFgtai1wSHdjZDRnUjQwODhjN21rXzM5TlRFZTZjUXJwNWtQaVBVVXl3UDE2SmlkQ1RiZGdnbmpkd1ZqbWlfSnhlMDFyTVotUGxEYUtzclVIUUY4cjRoeUFUaHRYZzJsOVRtdTdOZ3BiaG5jdThEM3B3T3pTYTZ0NllTb1pHZkNmNTZUWmVtLUdiSDBNVGs1WTNqRUNCXzFyY1VIQlR4dnBYb1U1d29NLUdVUElwb3FuUnFGemNoTGNZdzdnTjBBdzBINHctU0FSTENaOE5hUlg3bzBPU0tocUliczYyOW5xRzdGb0o3Qk5tUXFCT2dmcDVycjNScEpwcVVjbEVfdWI3MFY3NFZlaTFNMXlEYl9IYmpSRW1xb1FGdW00a1RlVWstZFZkZ0k2SGdJTUd0M0ZCYks2czlJVzVBTXRrcEpnbGpOYWE0MHEyejRjaUVDemp5ak9fd0VCeUlzam9CLWlaN2VVbGIxOHRWQlJ4SVJLNWNDS09BWlBGT2o2QldJT1p6WlBTRHVNY242TzVmSlEybXpmOGNyNTFnM1N4ZXJhUGxoUG83bHVVUW83T0EyV2FELTN3Q0ZGZWJNZFBmNFRZczRSSW1zN0FkYmh5TVBNUQ?oc=5",
-      "publishedAt": "2026-12-13T06:42:23Z"
     }
   ],
   "nextPage": "page-5.json"

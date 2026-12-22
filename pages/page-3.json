@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:20:19Z",
+  "generatedAt": "2026-12-22T19:23:08Z",
   "articles": [
+    {
+      "id": "78d6648a6eeb8e50186cbc4b",
+      "title": "New mobile app simplifies pay access in Hawaii",
+      "summary": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii — U.S. military personnel, retirees, annuitants, and Department of War (DoW) civilian employees in Hawaii now have immediate, on-the-go access to their personal financial records following the Pentagon’s launch of a new smartphone application Dec. 15, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581769/new-mobile-app-simplifies-pay-access-hawaii",
+      "publishedAt": "2026-12-18T00:48:55Z"
+    },
+    {
+      "id": "89cafb6cb19d825c3fc7fef3",
+      "title": "Travis, Beale Airmen help shape future of contingency contracting",
+      "summary": "U.S. contracting Airmen from Travis and Beale Air Force Bases put a new Contingency Contracting Officer training curriculum to the test during an exercise at Travis AFB, Dec. 9-10, 2026, designed to strengthen expeditionary readiness and prepare Airmen for operations in austere environments.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581765/travis-beale-airmen-help-shape-future-contingency-contracting",
+      "publishedAt": "2026-12-18T00:03:40Z"
+    },
+    {
+      "id": "fd0a7130e7deb7d8ba98d285",
+      "title": "Hawaii-based Marines advance maritime sensing through Project Dynamis",
+      "summary": "From Dec. 8-10, U.S. Marines with 3rd Marine Littoral Regiment’s Maritime Sensing Platoon successfully transmitted radar data across the Pacific from Joint Base Pearl Harbor-Hickam, Hawaii, to Marine Corps Base Camp Pendleton, California, marking the first time 3rd MLR integrated sensor data into the Project Dynamis data-flow effort.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581756/hawaii-based-marines-advance-maritime-sensing-through-project-dynamis",
+      "publishedAt": "2026-12-17T22:20:21Z"
+    },
+    {
+      "id": "97c68485fde53e106342a0f1",
+      "title": "Planes, trains, buses, automobiles - CASCOM AIT Soldiers head home for the holidays",
+      "summary": "Whether by plane, train, bus or automobile, the air was filled with excitement as Soldiers attending training at U.S. Army Combined Arms Support Command (CASCOM) schools, Fort Lee, Va., headed home on holiday block Dec. 17 and 18.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581759/planes-trains-buses-automobiles-cascom-ait-soldiers-head-home-holidays",
+      "publishedAt": "2026-12-17T22:16:35Z"
+    },
+    {
+      "id": "b7bcae73f5517335faf2e955",
+      "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
+      "summary": "CONCORD, Mass. — The U.S. Army Corps of Engineers New England District has long been defined by its mission to deliver vital engineering solutions while safeguarding critical natural resources.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581751/new-england-district-regulator-zachary-normile-honored-with-prestigious-steel-de-fleury-medal",
+      "publishedAt": "2026-12-17T21:18:48Z"
+    },
+    {
+      "id": "a3b0285c95073e01bab76568",
+      "title": "Cadet Command Hosts 2026 NCO of the Year Competition at Fort Knox",
+      "summary": "Selected from across the country, nine noncommissioned officers gathered at Fort Knox, Kentucky, Dec. 8-11, to compete for the title of U.S. Army Cadet Command NCO of the Year.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581749/cadet-command-hosts-2026-nco-year-competition-fort-knox",
+      "publishedAt": "2026-12-17T21:02:54Z"
+    },
+    {
+      "id": "5fde32b16c3b0d5287139e89",
+      "title": "Beyond the Kitchen: 593rd CSC Tactical Field Feeding Specialists Win USARPAC-Level Philip A. Connelly Competition",
+      "summary": "Tactical field feeding specialists assigned to the 593rd Corps Sustainment Command won the Philip A. Connelly Competition at the USARPAC level in Sept. 29, 2026. They were tested on establishing a field feeding site, featuring an assault kitchen, multi-kitchen trailer, and food sanitation center.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581746/beyond-kitchen-593rd-csc-tactical-field-feeding-specialists-win-usarpac-level-philip-connelly-competition",
+      "publishedAt": "2026-12-17T20:48:15Z"
+    },
+    {
+      "id": "4a94bd197620abee5b3b6d68",
+      "title": "Back-to-Back Excellence: 780th MIB Career Counselors Earn Consecutive INSCOM Victories",
+      "summary": "FORT BELVOIR, Va. – Staff Sgt. Ambria T. Crooks, a career counselor with the 781st Military Intelligence Battalion (Cyber), won the Fiscal Year 2027 U.S. Army Intelligence and Security Command (INSCOM) Career Counselor of the Year Board.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581744/back-back-excellence-780th-mib-career-counselors-earn-consecutive-inscom-victories",
+      "publishedAt": "2026-12-17T20:36:44Z"
+    },
+    {
+      "id": "e1d7d0318434dbd648147f44",
+      "title": "New England District’s Nationwide Permit Team named USACE National Regulatory Team of the Year",
+      "summary": "CONCORD, Mass. – The New England District’s Nationwide Permit Project Delivery Team has been named the U.S. Army Corps of Engineers National Regulatory Team of the Year for 2026. The team received its award during the District’s holiday awards ceremony, Dec. 11, at the Concord Park headquarters in Concord.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581737/new-england-districts-nationwide-permit-team-named-usace-national-regulatory-team-year",
+      "publishedAt": "2026-12-17T20:08:15Z"
+    },
+    {
+      "id": "5c88ab865d6476e54872eb58",
+      "title": "Washington Air National Guard officer assists passengers during commercial aircraft emergency evacuation",
+      "summary": "When an American Eagle flight returned to St. Louis Lambert International Airport for an emergency evacuation Oct. 17, Washington Air National Guard Col. Rebecca Bissette drew on her military training and experience to help fellow passengers reach safety.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581731/washington-air-national-guard-officer-assists-passengers-during-commercial-aircraft-emergency-evacuation",
+      "publishedAt": "2026-12-17T20:01:22Z"
+    },
+    {
+      "id": "d2d8c212e227feb5c8411bfe",
+      "title": "Washington National Guard History: A Penny Per Pound and the Baker’s Bay Fishing Strike of 1896",
+      "summary": "In April 1896, a dispute over salmon prices and fishing rights along the Columbia River escalated into violence, prompting Gov. John McGraw to activate the Washington National Guard. What began as an anticipated 10-day mission became nearly three months of waterfront security, armed boat patrols and harsh weather conditions.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581735/washington-national-guard-history-penny-per-pound-and-bakers-bay-fishing-strike-1896",
+      "publishedAt": "2026-12-17T20:01:13Z"
+    },
     {
       "id": "9a3a7c3fa31446fd1db9bfcb",
       "title": "Montgomery resident promoted to master sergeant in the New York Army National Guard",
@@ -262,105 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581620/army-deserter-sentenced-more-than-nine-years-prison-child-pornography-during-court-martial-fort-leonard-wood",
       "publishedAt": "2026-12-16T19:54:40Z"
-    },
-    {
-      "id": "3a35154ab0914ba0938b0608",
-      "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
-      "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
-      "category": "Air Force",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
-      "publishedAt": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2a58b350641e0f6d7bb2b7e2",
-      "title": "Charleston Honors Veterans During Annual Veterans Day Parade",
-      "summary": "Veterans, military families and community members gathered in downtown Charleston or the city's annual Veterans Day Parade, honoring the men and women who have served in the U.S. armed forces on Sunday, Nov. 8, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581616/charleston-honors-veterans-during-annual-veterans-day-parade",
-      "publishedAt": "2026-12-16T19:01:17Z"
-    },
-    {
-      "id": "8a12a6e08a95a1e0f35fedb3",
-      "title": "Maryland National Guard and the Office of the Under Secretary of War (Acquisitions and Sustainment) Cyber Warfare Directorate join forces to host third state of Maryland transportation sector Critical Infrastructure Cybe",
-      "summary": "More than a 100 cybersecurity and critical infrastructure leaders and experts gathered at the Technology Advancement Center in Howard County for the third state-led critical infrastructure cyber resilience workshop focused on the transportation sector, December 02-04, 2026, co-organized by the Maryland National Guard and the Office of the Under…",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581614/maryland-national-guard-and-office-under-secretary-war-acquisitions-and-sustainment-cyber-warfare-directorate-join-forces",
-      "publishedAt": "2026-12-16T18:49:48Z"
-    },
-    {
-      "id": "6c9041c15ee8ba1d9b02d97d",
-      "title": "From Student to Steward: A Park Ranger’s Full-Circle Journey at Albeni Falls Dam",
-      "summary": "More than a decade after U.S. Army Corps of Engineers (USACE) Park Ranger Taylor Johnson inspired fourth-grader McKinley Leslie during a classroom visit, the two now work together at Albeni Falls Dam in Oldtown, Idaho, where Johnson serves as Leslie’s supervisor.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581613/student-steward-park-rangers-full-circle-journey-albeni-falls-dam",
-      "publishedAt": "2026-12-16T18:41:15Z"
-    },
-    {
-      "id": "d8f156e4e73f829a506bd536",
-      "title": "83rd CSSB Transfers Authority to 835th CSSB in Poland",
-      "summary": "Task Force Phoenix, 83rd Combat Sustainment Support Battalion, transferred authority of its mission and subordinate units to Task Force Badger, 835th CSSB, during a Dec. 4, 2026, ceremony attended by Soldiers and Polish partners.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581610/83rd-cssb-transfers-authority-835th-cssb-poland",
-      "publishedAt": "2026-12-16T18:30:20Z"
-    },
-    {
-      "id": "b46cff6e041facfad2b2c1f0",
-      "title": "US Army sends crewless cargo ship on 90-day logistics trial",
-      "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
-      "publishedAt": "2026-12-16T18:19:22Z"
-    },
-    {
-      "id": "b1e4ea070f923bf03689ae62",
-      "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
-      "summary": "Comanche Nation elders visited Fort Sill to honor their ancestors, reconnect with their cultural heritage and share knowledge across generations.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
-      "publishedAt": "2026-12-16T18:00:51Z"
-    },
-    {
-      "id": "9243a5ecbc91275127c235ad",
-      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
-      "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
-      "publishedAt": "2026-12-16T17:59:53Z"
-    },
-    {
-      "id": "b098d22b207da3b844d0425a",
-      "title": "1st TSC and ARTRANS support rapid force projection with large port operation in Jordan",
-      "summary": "In coordination with 1st Theater Sustainment Command, U.S. Army Transportation Command's CENTCOM AOR branch, the 595th Transportation Surface Brigade, conducts debarkation operations on the MV Cape Kennedy at the Port of Aqaba, in Jordan.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
-      "publishedAt": "2026-12-16T17:45:40Z"
-    },
-    {
-      "id": "c36a9e1fc283b58c6a634fe7",
-      "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
-      "summary": "Members of the U.S. Army Corps of Engineers Sacramento District joined Utah partner agencies in Moab this October to assess flash flood risks and develop safety signage for vulnerable local trails.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
-      "publishedAt": "2026-12-16T17:44:22Z"
-    },
-    {
-      "id": "726e9f7d4a20cad375405429",
-      "title": "USAMU Soldiers, Veteran Help Team USA Earn 35 Medals and Eight Olympic Quotas at Championship of the Americas",
-      "summary": "Soldiers and a veteran of the U.S. Army Marksmanship Unit played a pivotal role in Team USA's success at the 15th Championship of the Americas, combining for 24 medals, four Olympic quota places and two world-record-equaling performances as the United States captured 35 medals and secured eight quota spots for the Los Angeles 2028 Olympic Games.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581592/usamu-soldiers-veteran-help-team-usa-earn-35-medals-and-eight-olympic-quotas-championship-americas",
-      "publishedAt": "2026-12-16T17:39:27Z"
     }
   ],
   "nextPage": "page-4.json"
