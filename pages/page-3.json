@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T19:23:08Z",
+  "generatedAt": "2026-12-23T01:26:13Z",
   "articles": [
+    {
+      "id": "885e5c33de6718922840ba39",
+      "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+      "summary": "Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 billion).",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+      "publishedAt": "2026-12-18T16:31:25Z"
+    },
+    {
+      "id": "4bf8bde8bab6af14adee4062",
+      "title": "How the U.S. Navy Turns the World's Largest Water Tunnel into Maritime Power",
+      "summary": "Why move a river’s worth of water inside a giant industrial warehouse on Presidents Island in Memphis, Tennessee? In an era of renewed great-power competition—where peer adversaries have built large cavitation channels of their own—this capability is non-negotiable.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581815/us-navy-turns-worlds-largest-water-tunnel-into-maritime-power",
+      "publishedAt": "2026-12-18T16:22:01Z"
+    },
+    {
+      "id": "7e247929b2db8c7c42f7b20c",
+      "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+      "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
+      "publishedAt": "2026-12-18T15:09:00Z"
+    },
+    {
+      "id": "d827f87002029ae8aad78acc",
+      "title": "2nd Combat Aviation Brigade integrates air assault into ROK Army Warfighter exercise",
+      "summary": "SEOUL, Republic of Korea — Soldiers assigned to the 2nd Combat Aviation Brigade, 2nd Infantry Division/Republic of Korea-U.S. Combined Division, supported the Republic of Korea Army’s 17th Infantry Division Warfighter exercise Dec. 15, integrating U.S.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581786/2nd-combat-aviation-brigade-integrates-air-assault-into-rok-army-warfighter-exercise",
+      "publishedAt": "2026-12-18T11:24:57Z"
+    },
+    {
+      "id": "35c6fbcc7f38e05fa25c8507",
+      "title": "U.S. Troops Help Kaiserslautern Students Push Past Comfort Zone in Fitness Test",
+      "summary": "At Kaiserslautern Middle School, more than 300 students braved cold rain to complete the Presidential Physical Fitness Test with encouragement and support from Soldiers and Airmen across the Kaiserslautern Military Community.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581784/us-troops-help-kaiserslautern-students-push-past-comfort-zone-fitness-test",
+      "publishedAt": "2026-12-18T11:15:57Z"
+    },
+    {
+      "id": "94248bcbc988d841c8bbe613",
+      "title": "USS Higgins (DDG 76) returns to Yokosuka following 10-month combat deployment supporting Operation Epic Fury",
+      "summary": "Forward-deployed U.S. Navy Arleigh Burke-class guided-missile destroyer USS Higgins (DDG 76) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 18, following a multi-theater 316-day deployment across the U.S. 7th and 5th Fleet areas of operations.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581782/uss-higgins-ddg-76-returns-yokosuka-following-10-month-combat-deployment-supporting-operation-epic-fury",
+      "publishedAt": "2026-12-18T10:28:29Z"
+    },
+    {
+      "id": "f0f3c9ed11891cb49a3112c2",
+      "title": "Warrior Division Soldiers deliver holiday toys to Camp Humphreys families",
+      "summary": "CAMP HUMPHREYS, South Korea – Soldiers and family members of the 2nd Infantry Division/ROK-U.S. Combined Division packed their rucksacks with donated toys Dec. 4, marching from division headquarters to the Warrior Food Pantry.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581781/warrior-division-soldiers-deliver-holiday-toys-camp-humphreys-families",
+      "publishedAt": "2026-12-18T10:22:05Z"
+    },
+    {
+      "id": "d7348f7000384887e3d4b57d",
+      "title": "U.S. Marine with 3rd Marine Division aids in Chatan Hotel Fire",
+      "summary": "U.S. Marine Corps Lance Cpl. Anthony Hastings, a warehouse clerk with 3rd Battalion, 12th Marines, 3rd Marine Division, aids in the evacuation of occupants from a burning hotel in Chatan, Okinawa, Japan, Aug. 15, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581767/us-marine-with-3rd-marine-division-aids-chatan-hotel-fire",
+      "publishedAt": "2026-12-18T07:10:33Z"
+    },
+    {
+      "id": "713a4b9071c8ccde43e35ecb",
+      "title": "11th Annual SANS Services Cup Champion is…",
+      "summary": "WASHINGTON – The 11th Annual SANS Services Cup, part of SANS Cyber Defense Initiative 2026, pitted 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17, and the winning team is… Ten teams, two nights, one trophy…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581775/11th-annual-sans-services-cup-champion",
+      "publishedAt": "2026-12-18T04:59:40Z"
+    },
+    {
+      "id": "8fee60790e45755212890703",
+      "title": "Pride of the Pack: Tech. Sgt. Christopher Brimage",
+      "summary": "U.S. Air Force Tech. Sgt. Christopher Brimage, 8th Maintenance Group quality assurance inspector and Lafayette, Louisiana, native, was recognized as the wing’s Pride of the Pack for the week of Dec. 14-18, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581774/pride-pack-tech-sgt-christopher-brimage",
+      "publishedAt": "2026-12-18T04:42:21Z"
+    },
+    {
+      "id": "96c857e303a3541ae06c52da",
+      "title": "Mustang of the Week: Airman 1st Class Trejon Collins-Shepherd",
+      "summary": "U.S. Air Force Airman 1st Class Trejon Collins-Shepherd, 51st Logistics Readiness Squadron fuels distribution operator, was selected as Mustang of the Week for his vital role in keeping aircraft fueled and ready to support Osan Air Base’s “Fight Tonight” mission.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581772/mustang-week-airman-1st-class-trejon-collins-shepherd",
+      "publishedAt": "2026-12-18T01:37:15Z"
+    },
     {
       "id": "78d6648a6eeb8e50186cbc4b",
       "title": "New mobile app simplifies pay access in Hawaii",
@@ -262,105 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581653/indispensable-alliance-ambassador-charge-okinawan-affairs-addresses-senior-us-military-personnel",
       "publishedAt": "2026-12-17T03:55:03Z"
-    },
-    {
-      "id": "c835c14599215c4856868965",
-      "title": "11th Annual SANS Services Cup – 2027 Bragging Rights",
-      "summary": "WASHINGTON – The 11th Annual SANS Services Cup is underway in Washington, D.C. as part of SANS Cyber Defense Initiative 2026, pitting 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581651/11th-annual-sans-services-cup-2027-bragging-rights",
-      "publishedAt": "2026-12-17T02:46:16Z"
-    },
-    {
-      "id": "d58def8ae1526b89d9806669",
-      "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
-      "summary": "New York Army National Guard Sgt. Maj. Annette Laffosse, a Yonkers resident, was promoted to the rank of sergeant major during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581650/yonkers-resident-promoted-sergeant-major-new-york-army-national-guard",
-      "publishedAt": "2026-12-17T01:34:13Z"
-    },
-    {
-      "id": "f40820920a773bb0cfcc4bd2",
-      "title": "Fueling the Fight: 1st MLG Food Service Marines master tactical feeding during Exercise Steel Knight 26 and W.P.T. Hill evaluation",
-      "summary": "U.S. Marines with Food Service Company, Headquarters and Service Battalion, 1st Marine Logistics Group, established a Class I Production Site in support of Exercise Steel Knight 26 at Marine Corps Base Camp Pendleton, California, Dec. 7, 2026.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581644/fueling-fight-1st-mlg-food-service-marines-master-tactical-feeding-during-exercise-steel-knight-26-and-wpt-hill-evaluation",
-      "publishedAt": "2026-12-17T00:25:41Z"
-    },
-    {
-      "id": "d7061065e53c5c4145d412ca",
-      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
-      "summary": "An advocacy group says an Air Force officer has become the first U.S. service member to successfully apply for a conscientious objector discharge since the Iran war began. The post Air Force student pilot discharged as conscientious objector to the Iran War appeared first on Task & Purpose .",
-      "category": "Air Force",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
-      "publishedAt": "2026-12-16T22:57:33Z"
-    },
-    {
-      "id": "674e17efba0403681d7d2d96",
-      "title": "NC Guard 2026 Tarheel Homecoming",
-      "summary": "Over 150 retired North Carolina National Guard Soldiers and Airmen returned for a day of friendship and camaraderie at the 2026 Tarheel Homecoming held at NCNG Joint Force Headquarters in Raleigh, N.C., on Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
-      "publishedAt": "2026-12-16T22:02:32Z"
-    },
-    {
-      "id": "ae934cfea92b4cd95703a8ca",
-      "title": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, assumes responsibility for 1569th Medium Truck Company",
-      "summary": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, took over as top enlisted leader for the 1569th Medium Truck Company during a Dec. 12 ceremony at the Armed Forces Reserve Center.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581631/new-york-army-national-guard-1st-sgt-marcos-ozuna-bronx-native-assumes-responsibility-1569th-medium-truck-company",
-      "publishedAt": "2026-12-16T21:28:29Z"
-    },
-    {
-      "id": "72ea1d1acfadb97fc4317c98",
-      "title": "Unconventional challenges put chemical Soldiers to the test",
-      "summary": "More than 100 Soldiers from across the United States gathered at Fort Hood, Texas, Dec. 9, 2026, for the 48th Chemical Brigade’s Spartan Crucible 27.1. The exercise combined tactical assessments with unconventional team-building challenges, including constructing and racing improvised chariots with limited resources.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581623/unconventional-challenges-put-chemical-soldiers-test",
-      "publishedAt": "2026-12-16T21:08:35Z"
-    },
-    {
-      "id": "86ff80981b2b88f849c99cb5",
-      "title": "From Critical Infrastructure to the Digital Battlefield: INL and ARCYBER Launch New Intelligence Training Capability",
-      "summary": "Idaho National Laboratory (INL), in partnership with U.S. Army Cyber Command (ARCYBER), and the ARCYBER Foundry Program[SG1.1][MF1.2], has developed and pilotedare offering a first-of-its-kind course to prepare Army intelligence and cyber operations professionals to support operational technology (OT) and industrial control system (ICS)…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581624/critical-infrastructure-digital-battlefield-inl-and-arcyber-launch-new-intelligence-training-capability",
-      "publishedAt": "2026-12-16T20:34:13Z"
-    },
-    {
-      "id": "9dd865c9935389a96c67b61e",
-      "title": "NH National Guard, State Employees' Association partner for Operation Santa Claus",
-      "summary": "New Hampshire National Guardsmen and state employees teamed up to load and haul thousands of donated Christmas gifts out of the state military reservation in Concord Dec. 16, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581618/nh-national-guard-state-employees-association-partner-operation-santa-claus",
-      "publishedAt": "2026-12-16T20:25:03Z"
-    },
-    {
-      "id": "5e88f4eab38210b386877108",
-      "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-      "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-      "publishedAt": "2026-12-16T20:10:17Z"
-    },
-    {
-      "id": "322657c33c995d00bcafce18",
-      "title": "Army deserter sentenced to more than nine years in prison for child pornography during court-martial at Fort Leonard Wood",
-      "summary": "FORT LEONARD WOOD, Mo. – A Soldier who fled to the United Kingdom to avoid prosecution pleaded guilty to child pornography crimes at the conclusion of his court-martial Dec. 10 at the Fort Leonard Wood courtroom. Pvt. Oliver E. Board, 33, a combat medic assigned to the U.S.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581620/army-deserter-sentenced-more-than-nine-years-prison-child-pornography-during-court-martial-fort-leonard-wood",
-      "publishedAt": "2026-12-16T19:54:40Z"
     }
   ],
   "nextPage": "page-4.json"

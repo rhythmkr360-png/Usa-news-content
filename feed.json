@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T19:23:08Z",
+  "generatedAt": "2026-12-23T01:26:13Z",
   "articles": [
+    {
+      "id": "f4acbd337c8842500cbf604f",
+      "title": "Operation Santa Claus marks 70 years of bringing holiday cheer to rural Alaska",
+      "summary": "Celebrating 70 years of a holiday tradition rooted in Alaskans helping Alaskans, the Alaska National Guard partnered with The Salvation Army and community volunteers to deliver gifts for 262 children across five rural Alaska communities during the 2026 Operation Santa Claus season.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582085/operation-santa-claus-marks-70-years-bringing-holiday-cheer-rural-alaska",
+      "publishedAt": "2026-12-23T01:14:31Z"
+    },
+    {
+      "id": "fdd9e7c023c3f63fbfcf5d17",
+      "title": "102nd CERFP partners with Providence Medical Center hospitals on decontamination procedures",
+      "summary": "The Oregon National Guard's 102nd CERFP Team, in partnership with Providence Medical Center Hospitals, conducted a series of training sessions across Oregon in 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582083/102nd-cerfp-partners-with-providence-medical-center-hospitals-decontamination-procedures",
+      "publishedAt": "2026-12-23T00:58:25Z"
+    },
+    {
+      "id": "8536902f97c667d9ead8b6d0",
+      "title": "The Trump administration is planning to send additional personnel and resources to the U.S. naval base at Guantanamo Bay for military exercises, according to American officials, as questions swirl about potential U.S. ac",
+      "summary": "The Trump administration is planning to send additional personnel and resources to the U.S. naval base at Guantanamo Bay for military exercises, according to American officials, as questions swirl about potential U.S. action against Cuba. It is not necessarily related to any military operation against Havana, according to a U.S.",
+      "category": "Navy",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ092bk9Yb3EteEVmWXNrbUJha1hRUW53WkdCODhkSThmOG1kcnRydlN1SjcxckFiVVhTWU1VTUtFRWxNQy1EX3pYOVBCejVZOUY5cUxzUXpDSGhrZGxtcEc4Rkh0UVNhZHhSQ1JxbGRrcWZFWHhaRlhZeWZoYjktZEpqTWdBWWVqemRVOEo5VExRcWRoUDhGeXhmSFdfT3pmeVQ5VEphYWV1ME1nS2V4TzUzb3daY1pHNjljc3JxbjZFdXFXdlFrYlFIMmdQNE5qeFFUdFpPTzBwNmdBeGhn?oc=5",
+      "publishedAt": "2026-12-22T23:40:41Z"
+    },
+    {
+      "id": "f5b0294cc9d3882ecbe1eb90",
+      "title": "DENTAC-HI and SRU Hawaii Bring Holiday Cheer to Military Families Through Toy Ruck Drive",
+      "summary": "WHEELER ARMY AIRFIELD, HAWAII — Approximately 65 U.S. Soldiers and civilians participated in a toy ruck drive at Wheeler Army Airfield, Hawaii on Dec. 11, collectively donating over 220 toys to the Armed Services YMCA at Wheeler Army Airfield. The toy drive was hosted by U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582078/dentac-hi-and-sru-hawaii-bring-holiday-cheer-military-families-through-toy-ruck-drive",
+      "publishedAt": "2026-12-22T22:41:56Z"
+    },
+    {
+      "id": "6c7fdc97a532fcbad3662ece",
+      "title": "Class 57 graduates from the Wisconsin Challenge Academy",
+      "summary": "Wisconsin National Guard leaders, state congressional representatives, academy staff, families and friends gathered at Lincoln High School Dec. 19, 2026, to witness the Wisconsin Challenge Academy’s Class 57 commencement ceremony.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582075/class-57-graduates-wisconsin-challenge-academy",
+      "publishedAt": "2026-12-22T21:52:47Z"
+    },
+    {
+      "id": "710583c1b766155e95dbe14b",
+      "title": "Celebrating 250 years of service with Christmas carols and cookies",
+      "summary": "CAMP WILLIAMS, Utah — On a snowy December 12th, chaplains from the Utah National Guard sang Christmas carols in Sunrise Hall on Camp Williams, 2026. The annual Chaplain Christmas Caroling and Cookies event invited all servicemembers and their families for a warm celebration of the season.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582064/celebrating-250-years-service-with-christmas-carols-and-cookies",
+      "publishedAt": "2026-12-22T21:41:39Z"
+    },
+    {
+      "id": "5ec0921afb72b6b79ed97435",
+      "title": "South Dakota National Guard Logistics Team Earns Back-to-Back National Recognition",
+      "summary": "The South Dakota National Guard earned national recognition this month, receiving the fiscal year 2026 Command Maintenance Discipline Program Award during the Logistics National Workshop in North Little Rock, Ark., Dec. 10. Col.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582070/south-dakota-national-guard-logistics-team-earns-back-back-national-recognition",
+      "publishedAt": "2026-12-22T21:41:18Z"
+    },
+    {
+      "id": "a6c5cd0fa05fe0c99edb663b",
+      "title": "Inaugural data forum focuses on building a more lethal, interoperable, data-driven force",
+      "summary": "Senior U.S. Army and allied leaders convened at the inaugural Armed Forces Communications and Electronics Association Annual Data Forum in Alexandria, Virginia, Nov. 19–20, 2026, to advance the Army’s transition from a network-centric to a secure, data-centric force. Honoring the legacy of retired U.S. Army Lt. Gen.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582067/inaugural-data-forum-focuses-building-more-lethal-interoperable-data-driven-force",
+      "publishedAt": "2026-12-22T21:00:20Z"
+    },
+    {
+      "id": "6e0fd1df2b297ef75238f23a",
+      "title": "South Dakota National Guard Soldier Captures World Endurance Title in Texas",
+      "summary": "South Dakota Army National Guard Master Sgt. Paul Hoffman captured a world title at the 2026 DEKA FIT World Championship at the Fort Worth Convention Center, Dec. 10, before immediately returning to his hotel room to complete a paper for the U.S. Army Sergeants Major Academy.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582065/south-dakota-national-guard-soldier-captures-world-endurance-title-texas",
+      "publishedAt": "2026-12-22T20:51:21Z"
+    },
+    {
+      "id": "c841b5f7fb14f2756b6e819b",
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+      "publishedAt": "2026-12-22T20:49:26Z"
+    },
+    {
+      "id": "a4cea3d563fc96be49baf496",
+      "title": "Kentucky National Guard Celebrates Promotion of Col. Noy Boriboune",
+      "summary": "U.S. Army Col. Noy Boriboune was promoted after more than 30 years of service in the Kentucky National Guard. During the ceremony, she reflected on the mentorship, challenges and relationships that shaped her career, encouraging young Soldiers and leaders to embrace opportunities for growth, seek mentorship and remain open to constructive feedback.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582057/kentucky-national-guard-celebrates-promotion-col-noy-boriboune",
+      "publishedAt": "2026-12-22T20:11:56Z"
+    },
     {
       "id": "031a712ad5464109e6db4f93",
       "title": "Hawaiʻi National Guard Concludes Operation Hoʻopauahi 2026",
@@ -262,105 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581931/different-stages-same-determination-tinker-officer-pursues-excellence-and-out-uniform",
       "publishedAt": "2026-12-21T18:43:00Z"
-    },
-    {
-      "id": "5612fff2c47f33f30cad2798",
-      "title": "Mobile District reopens Holt Lock following $30 million in structural repairs",
-      "summary": "The U.S. Army Corps of Engineers, Mobile District, has fully reopened Holt Lock and Dam to navigation following a $30 million repair project completed ahead of schedule and within budget.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581928/mobile-district-reopens-holt-lock-following-30-million-structural-repairs",
-      "publishedAt": "2026-12-21T18:04:42Z"
-    },
-    {
-      "id": "97183cb8c5172dc1e5073326",
-      "title": "US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight",
-      "summary": "The U.S. Navy’s MQ-25A Stingray has notched another milestone, completing its first ferry flight on Dec. 20, the sea service announced.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/",
-      "publishedAt": "2026-12-21T18:02:39Z"
-    },
-    {
-      "id": "2bd60e3847a18838fa08ef34",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 21, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
-      "publishedAt": "2026-12-21T18:00:43Z"
-    },
-    {
-      "id": "10b0e802dabdf53c6a576965",
-      "title": "US troops on frontline with China step up training to repair runways under fire",
-      "summary": "U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by China’s growing missile arsenal.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
-      "publishedAt": "2026-12-21T17:29:28Z"
-    },
-    {
-      "id": "10f6883e8c2d373e4eda8b2b",
-      "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
-      "summary": "The Beastie Boys, an American hip-hop group, likely didn’t realize their 1994 song “Sabotage” would become one of Europe’s defining themes 32 years later.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
-      "publishedAt": "2026-12-21T17:00:00Z"
-    },
-    {
-      "id": "010ec678dc38826d47aa68e7",
-      "title": "Pentagon investigates housing concerns | MOAA Headlines",
-      "summary": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week’s MOAA headlines.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
-      "publishedAt": "2026-12-21T14:36:29Z"
-    },
-    {
-      "id": "5c00dfa3d6355fcf8cf8a9fb",
-      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
-      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-      "publishedAt": "2026-12-21T14:34:42Z"
-    },
-    {
-      "id": "948bf07de58bcc21ab3ba766",
-      "title": "Pentagon embraces generative AI but results remain unclear, review says",
-      "summary": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
-      "publishedAt": "2026-12-21T13:00:00Z"
-    },
-    {
-      "id": "5788925d4969bc119dd4f604",
-      "title": "German students, American soldiers fulfill 120 Christmas wishes through Tree of Hope",
-      "summary": "Members of the Rheinland-Pfalz Sergeant Morales Club and students from Kaiserslautern BurgGymnasium presented Christmas gifts to CJD Wolfstein during the annual Tree of Hope initiative Dec. 18, 2026, in Kaiserslautern, Germany. The initiative brought together German students and U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581893/german-students-american-soldiers-fulfill-120-christmas-wishes-through-tree-hope",
-      "publishedAt": "2026-12-21T08:57:58Z"
-    },
-    {
-      "id": "c2f7c24c92e39c841fd51cc4",
-      "title": "NAVSUP FLC Puget Sound supports USS Abraham Lincoln homeport shift",
-      "summary": "Naval Supply Systems Command (NAVSUP) Fleet Logistics Center Puget Sound (FLCPS) supported the complex homeport shift of the nuclear aircraft carrier USS Abraham Lincoln (CVN 72) to Naval Base Kitsap-Bremerton on December 12, 2026. This transition directly followed the carrier’s demanding 10-month combat deployment to the U.S.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581892/navsup-flc-puget-sound-supports-uss-abraham-lincoln-homeport-shift",
-      "publishedAt": "2026-12-21T08:36:00Z"
-    },
-    {
-      "id": "fe096a1d8c5eef207b7b11b3",
-      "title": "A wreath and kadomatsu exchange affirms U.S.-Japan ties in Yokosuka",
-      "summary": "Naval logistics partners in Yokosuka exchange holiday decorations and plan the return of a shared sporting tradition.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581890/wreath-and-kadomatsu-exchange-affirms-us-japan-ties-yokosuka",
-      "publishedAt": "2026-12-21T07:35:28Z"
     }
   ],
   "nextPage": "pages/page-2.json"

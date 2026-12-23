@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T19:23:08Z",
+  "generatedAt": "2026-12-23T01:26:13Z",
   "articles": [
+    {
+      "id": "c835c14599215c4856868965",
+      "title": "11th Annual SANS Services Cup – 2027 Bragging Rights",
+      "summary": "WASHINGTON – The 11th Annual SANS Services Cup is underway in Washington, D.C. as part of SANS Cyber Defense Initiative 2026, pitting 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581651/11th-annual-sans-services-cup-2027-bragging-rights",
+      "publishedAt": "2026-12-17T02:46:16Z"
+    },
+    {
+      "id": "d58def8ae1526b89d9806669",
+      "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
+      "summary": "New York Army National Guard Sgt. Maj. Annette Laffosse, a Yonkers resident, was promoted to the rank of sergeant major during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581650/yonkers-resident-promoted-sergeant-major-new-york-army-national-guard",
+      "publishedAt": "2026-12-17T01:34:13Z"
+    },
+    {
+      "id": "f40820920a773bb0cfcc4bd2",
+      "title": "Fueling the Fight: 1st MLG Food Service Marines master tactical feeding during Exercise Steel Knight 26 and W.P.T. Hill evaluation",
+      "summary": "U.S. Marines with Food Service Company, Headquarters and Service Battalion, 1st Marine Logistics Group, established a Class I Production Site in support of Exercise Steel Knight 26 at Marine Corps Base Camp Pendleton, California, Dec. 7, 2026.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581644/fueling-fight-1st-mlg-food-service-marines-master-tactical-feeding-during-exercise-steel-knight-26-and-wpt-hill-evaluation",
+      "publishedAt": "2026-12-17T00:25:41Z"
+    },
+    {
+      "id": "d7061065e53c5c4145d412ca",
+      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
+      "summary": "An advocacy group says an Air Force officer has become the first U.S. service member to successfully apply for a conscientious objector discharge since the Iran war began. The post Air Force student pilot discharged as conscientious objector to the Iran War appeared first on Task & Purpose .",
+      "category": "Air Force",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
+      "publishedAt": "2026-12-16T22:57:33Z"
+    },
+    {
+      "id": "674e17efba0403681d7d2d96",
+      "title": "NC Guard 2026 Tarheel Homecoming",
+      "summary": "Over 150 retired North Carolina National Guard Soldiers and Airmen returned for a day of friendship and camaraderie at the 2026 Tarheel Homecoming held at NCNG Joint Force Headquarters in Raleigh, N.C., on Dec. 4, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
+      "publishedAt": "2026-12-16T22:02:32Z"
+    },
+    {
+      "id": "ae934cfea92b4cd95703a8ca",
+      "title": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, assumes responsibility for 1569th Medium Truck Company",
+      "summary": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, took over as top enlisted leader for the 1569th Medium Truck Company during a Dec. 12 ceremony at the Armed Forces Reserve Center.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581631/new-york-army-national-guard-1st-sgt-marcos-ozuna-bronx-native-assumes-responsibility-1569th-medium-truck-company",
+      "publishedAt": "2026-12-16T21:28:29Z"
+    },
+    {
+      "id": "72ea1d1acfadb97fc4317c98",
+      "title": "Unconventional challenges put chemical Soldiers to the test",
+      "summary": "More than 100 Soldiers from across the United States gathered at Fort Hood, Texas, Dec. 9, 2026, for the 48th Chemical Brigade’s Spartan Crucible 27.1. The exercise combined tactical assessments with unconventional team-building challenges, including constructing and racing improvised chariots with limited resources.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581623/unconventional-challenges-put-chemical-soldiers-test",
+      "publishedAt": "2026-12-16T21:08:35Z"
+    },
+    {
+      "id": "86ff80981b2b88f849c99cb5",
+      "title": "From Critical Infrastructure to the Digital Battlefield: INL and ARCYBER Launch New Intelligence Training Capability",
+      "summary": "Idaho National Laboratory (INL), in partnership with U.S. Army Cyber Command (ARCYBER), and the ARCYBER Foundry Program[SG1.1][MF1.2], has developed and pilotedare offering a first-of-its-kind course to prepare Army intelligence and cyber operations professionals to support operational technology (OT) and industrial control system (ICS)…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581624/critical-infrastructure-digital-battlefield-inl-and-arcyber-launch-new-intelligence-training-capability",
+      "publishedAt": "2026-12-16T20:34:13Z"
+    },
+    {
+      "id": "9dd865c9935389a96c67b61e",
+      "title": "NH National Guard, State Employees' Association partner for Operation Santa Claus",
+      "summary": "New Hampshire National Guardsmen and state employees teamed up to load and haul thousands of donated Christmas gifts out of the state military reservation in Concord Dec. 16, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581618/nh-national-guard-state-employees-association-partner-operation-santa-claus",
+      "publishedAt": "2026-12-16T20:25:03Z"
+    },
+    {
+      "id": "5e88f4eab38210b386877108",
+      "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+      "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "publishedAt": "2026-12-16T20:10:17Z"
+    },
+    {
+      "id": "322657c33c995d00bcafce18",
+      "title": "Army deserter sentenced to more than nine years in prison for child pornography during court-martial at Fort Leonard Wood",
+      "summary": "FORT LEONARD WOOD, Mo. – A Soldier who fled to the United Kingdom to avoid prosecution pleaded guilty to child pornography crimes at the conclusion of his court-martial Dec. 10 at the Fort Leonard Wood courtroom. Pvt. Oliver E. Board, 33, a combat medic assigned to the U.S.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581620/army-deserter-sentenced-more-than-nine-years-prison-child-pornography-during-court-martial-fort-leonard-wood",
+      "publishedAt": "2026-12-16T19:54:40Z"
+    },
     {
       "id": "3a35154ab0914ba0938b0608",
       "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
@@ -262,105 +361,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command",
       "publishedAt": "2026-12-15T14:24:49Z"
-    },
-    {
-      "id": "3f4ba127365366c3e17bfcd5",
-      "title": "Congress kicked the budget fight to March. Here’s what to know.",
-      "summary": "Some Pentagon projects got extra cash in the CR, though well short of what the department says it needs.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know/",
-      "publishedAt": "2026-12-15T14:06:40Z"
-    },
-    {
-      "id": "214c84a182c3d127dcf506be",
-      "title": "Several states are pulling National Guard troops from DC",
-      "summary": "The number of military personnel in the capital has been nearly halved since July, with hundreds leaving in the past week. The post Several states are pulling National Guard troops from DC appeared first on Task & Purpose .",
-      "category": "Army",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/dc-national-guard-drawdown/",
-      "publishedAt": "2026-12-15T13:20:00Z"
-    },
-    {
-      "id": "8979bb13eda0d356a4def765",
-      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-      "summary": "President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter jets to Ankara.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-      "publishedAt": "2026-12-15T08:52:47Z"
-    },
-    {
-      "id": "883ea6113a085323c9599759",
-      "title": "Duckworth Questions Trump Administration’s Treatment of U.S. Navy Personnel Amid Extended Deployments During Iran War, Pointing to USS Abraham Lincoln’s Nearly Yearlong Absence From Homeport — “They Are Not Taking Care o",
-      "summary": "Duckworth Questions Trump Administration’s Treatment of U.S. Navy Personnel Amid Extended Deployments During Iran War, Pointing to USS Abraham Lincoln’s Nearly Yearlong Absence From Homeport — “They Are Not Taking Care of Their Sailors the Wa NewsBreak: Local News & Alerts",
-      "category": "Navy",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPNkhaSlBtdG1PR1hNYm5aQ0QzZ1J1eHB4Sm45TU5lWElqV0YwVEF0N2JKVXdMNnBBaEEwMDdLN1ZqVVZ4bTluUFVPdV9fRmpWbWVRQ1NzTTBfMnFFQXNiWEFzdlJsZzF2MXVYcFY5RmR0dENuVnhpbHdiNEFjMUpfUVRwczEzUHpUVlZJaXZXRGFVbHFrcldVUjhRRFNISEFYMXBlWGIwbmZIelpuREZYNXdfZzhIMjJSV0Fza3JkUzBodUlueEFMRUEtT2tlOTJMenVzeDA5UXVRZkdhMDhEX0oya0o4VDdJMjVIeHlWdWctVlBpYkJHRFBad1VSTm9TMzBmZ2RvU3hOSGxGUDlMbEtQX2dkaDRQamlScTZJWjdLeGFQbHo1S1dqN1JoVWY3YjRwd2tETnF6TGpTX0ZIaTlHZ3FEdzZHdVlXLUVBRk1wRHNjTXp3QzNSZUNYM2FBb0lQdHJjSG53UlhmcWVZWTBlWDByM0FjeXl0RURhd3V3NXpxNE42cm5oUmI2aW5KRHJlR3F3T1JvVjF0aW5RNlJwT3NVa3lnOXd4MEphRmtfUnM5WHFmQTRqSWViZDA?oc=5",
-      "publishedAt": "2026-12-15T04:56:13Z"
-    },
-    {
-      "id": "0013dee9267414b55f0ce9a3",
-      "title": "Maggie Goodlander Says Trump and Hegseth Failed to Intimidate Democratic Lawmakers After Federal Appeals Court Upholds Block on Pentagon Efforts to Reduce Sen. Mark Kelly’s Military Rank and Retirement Pay — “They Tried",
-      "summary": "Maggie Goodlander Says Trump and Hegseth Failed to Intimidate Democratic Lawmakers After Federal Appeals Court Upholds Block on Pentagon Efforts to Reduce Sen. Mark Kelly’s Military Rank and Retirement Pay — “They Tried to Intimidate Us. It Didn’t NewsBreak: Local News & Alerts",
-      "category": "Defense",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNWTl6YXN2SlhPZlhDaFhOOGpHR0pYREdkNWlWR092RVpQeWIxemJibVV2dDdRTDdpX0RiMWtRNmlYQnRJUVl2Vk1naFdBa0NoSHVVLWZyOTljOEpTejc0dFhBM2Z0TVh2RVVtYnFWRFFOX09xczNOUG4xSWVWMHVkYWdrMlpBd2ZObFVfODZWbFk4Qm5hQ2p4aWpTWkJpRDNvWU0tMmwwQ2ozZWw5ZHJIWlViWHQtczRtWkgtVE9SdDZpY1VqNFZ5SkVETTg1WXAxUEdRMzdLbVZoNzUxaHpOT1dDY2sxUTNTQXF3RVQ5LUZQcTVDZ25zSmhWTnk5ejZaZXNWS2hocE5KU1pBZnFBOXBrQUFKQWtJNmFDZ1NqVnE1SXdEanNzNC14YVlRd1VsVjg5aXBxYkZranZhOVhweVNMaW5EWGFhSzhseWVnR2hqV25jSGNNS3ZyQXdhM1haTXpyQkthb0NRa2lBeWpueU5mYmtSUmpvSHBjcGxOdmxRSWR4SlBCaGZBaWRQX1Vqc25ScGFONjhDMkVSYnpLVHJfUm5WNWFDaGl5VDFFOF9SRWRVc1N3M2lR?oc=5",
-      "publishedAt": "2026-12-15T02:33:02Z"
-    },
-    {
-      "id": "a9c06a5b456385215555f275",
-      "title": "The Devils Never Left: 1st Special Forces Group (Airborne) celebrates Menton Week 2026",
-      "summary": "Before there was a First Group, there was a First Special Service Force (FSSF), and neither is known for doing things the conventional way. Long before earning the nickname the “Devil's Brigade,” the FSSF formed as a bination unit of American and Canadian volunteer Soldiers to perform the Allied Forces most daring missions of World War II.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581456/devils-never-left-1st-special-forces-group-airborne-celebrates-menton-week-2026",
-      "publishedAt": "2026-12-15T00:42:29Z"
-    },
-    {
-      "id": "09f97be6079c6b650c0373c2",
-      "title": "CNFJ/RJ Celebrates 100 Years of Headquarters Heritage at Japan Airport",
-      "summary": "TOKYO – Commander, U.S. Naval Forces Japan/Navy Region Japan (CNFJ/RJ) participated in a Japanese Heritage display at Haneda Airport Terminal 2 from Dec. 11-13, 2026, celebrating the 100th anniversary of the completion of CNFJ/RJ Headquarters Building C-1 on board Fleet Activities Yokosuka.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581453/cnfj-rj-celebrates-100-years-headquarters-heritage-japan-airport",
-      "publishedAt": "2026-12-14T23:44:39Z"
-    },
-    {
-      "id": "a213a4de1f3fb1444e515fb2",
-      "title": "NORAD TO CONDUCT LONG-PLANNED AIR DEFENSE EXERCISE IN NATIONAL CAPITAL REGION",
-      "summary": "The North American Aerospace Defense Command (NORAD) will conduct Exercise FALCON VIRGO, a long-planned monthly live-fly air defense exercise on Dec.16, 2026, between midnight and 2 a.m. EST in the National Capital Region.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581452/norad-conduct-long-planned-air-defense-exercise-national-capital-region",
-      "publishedAt": "2026-12-14T23:35:16Z"
-    },
-    {
-      "id": "36da0d9e71e232c05ec1e191",
-      "title": "U.S. Army Central & Third Army Hosts Community Open House",
-      "summary": "U.S. Army Central & Third Army welcomed local and state community officials and partners during an open house on Saturday, Dec. 12, highlighting the relationship between “Patton’s Own” and the Sumter community.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581439/us-army-central-third-army-hosts-community-open-house",
-      "publishedAt": "2026-12-14T22:52:31Z"
-    },
-    {
-      "id": "c0829c9f5e587e5a973a4363",
-      "title": "The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working",
-      "summary": "A Government Accountability Office report found that the Pentagon has few concrete objectives in its southern border mission and fewer metrics to gauge its progress towards achieving them. The post The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/military-southern-border-mission-success/",
-      "publishedAt": "2026-12-14T22:38:52Z"
-    },
-    {
-      "id": "f551545803344542b2fbe9c7",
-      "title": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumes responsibility for Alpha Company 119th Division Sustainment Support Battalion",
-      "summary": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumed responsibility as the senior enlisted leader for Alpha Company, 119th Division Sustainment Support Battalion, during a Dec. 12 ceremony at the Staten Island Armory.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581448/new-york-army-national-guard-1st-sgt-pedro-quinones-henrietta-resident-assumes-responsibility-alpha-company-119th-division-sustainment",
-      "publishedAt": "2026-12-14T22:37:24Z"
     }
   ],
   "nextPage": "page-5.json"
