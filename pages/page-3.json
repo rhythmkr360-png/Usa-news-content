@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T01:26:13Z",
+  "generatedAt": "2026-12-23T10:12:04Z",
   "articles": [
+    {
+      "id": "8964d648776945af6d2e0206",
+      "title": "Stony Point resident promoted to lieutenant colonel in the New York Army National Guard",
+      "summary": "U.S. Army Lt. Col. James Jean-Baptiste, a Stony Point resident, was promoted on Dec. 13, 2026, during a ceremony at Camp Smith Training Site.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581831/stony-point-resident-promoted-lieutenant-colonel-new-york-army-national-guard",
+      "publishedAt": "2026-12-18T18:22:55Z"
+    },
+    {
+      "id": "aaaeff0ffa49dcbfa62fdff1",
+      "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+      "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
+      "publishedAt": "2026-12-18T17:33:02Z"
+    },
+    {
+      "id": "9d6699d52df39984a6ddc41b",
+      "title": "Army researchers pioneer design for future energy-efficient AI chips on the battlefield",
+      "summary": "Researchers at the U.S. Army Combat Capabilities Development Command, known as DEVCOM, Army Research Laboratory collaborated with the University of Maryland and Sandia National Laboratories to design, fabricate and assess DEVCOM ARL’s first electrochemical random-access memory devices, known as ECRAM.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581821/army-researchers-pioneer-design-future-energy-efficient-ai-chips-battlefield",
+      "publishedAt": "2026-12-18T16:59:56Z"
+    },
     {
       "id": "885e5c33de6718922840ba39",
       "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581659/renegade-ddsb-heads-home-after-shortened-but-successful-deployment",
       "publishedAt": "2026-12-17T09:20:06Z"
-    },
-    {
-      "id": "de3e326381df5651fe11b6d6",
-      "title": "Iron Sharpens Iron: Mentorship Forges NATO Brigade NCO of the Year",
-      "summary": "For Staff Sgt. Adonis Bravo, Human Resources specialist with Allied Forces South Battalion, U.S. Army NATO Brigade, that crucible culminated in the highest echelon of brigade-level achievement. Bravo was named the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581660/iron-sharpens-iron-mentorship-forges-nato-brigade-nco-year",
-      "publishedAt": "2026-12-17T09:01:37Z"
-    },
-    {
-      "id": "3053e1b55ee164f672b0ba12",
-      "title": "USAG Stuttgart Command Sgt. Maj. Tommy Snyder is ready to serve community",
-      "summary": "U.S. Army Garrison Stuttgart Command Sgt. Maj. Tommy Snyder emphasized service and support for the community during his first-ever radio interview Dec. 16 on American Forces Network Stuttgart.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581661/usag-stuttgart-command-sgt-maj-tommy-snyder-ready-serve-community",
-      "publishedAt": "2026-12-17T08:59:21Z"
-    },
-    {
-      "id": "b38d491d85bd655662b2a982",
-      "title": "The Indispensable Alliance: Ambassador in charge of Okinawan Affairs addresses senior U.S. military personnel",
-      "summary": "Dec 15, 2026 – U.S. Marine Corps Lt. Gen. Benjamin T. Watson, commanding general of III Marine Expeditionary Force, and Ambassador for Okinawa Affairs Masahiko Kiya, of the Ministry of Foreign Affairs, delivered remarks to approximately 250 senior U.S. military personnel stationed in Okinawa at Kadena Air Base.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581653/indispensable-alliance-ambassador-charge-okinawan-affairs-addresses-senior-us-military-personnel",
-      "publishedAt": "2026-12-17T03:55:03Z"
     }
   ],
   "nextPage": "page-4.json"

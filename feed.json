@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T01:26:13Z",
+  "generatedAt": "2026-12-23T10:12:04Z",
   "articles": [
+    {
+      "id": "572c8568e0d4d2d46f805483",
+      "title": "’Tis the season of giving: Warrior Division, ROK Soldiers share the gift of warmth",
+      "summary": "American and Korean Soldiers continue an enduring tradition of friendship, compassion and selfless service during the holidays. DONGDUCHEON, Republic of Korea — Not every Christmas gift comes wrapped in colorful paper or tied with a ribbon.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582087/tis-season-giving-warrior-division-rok-soldiers-share-gift-warmth",
+      "publishedAt": "2026-12-23T05:46:16Z"
+    },
+    {
+      "id": "045f64e75d427860409ff7b8",
+      "title": "Mustang of the Week: Senior Airman Jessica Mun",
+      "summary": "U.S. Air Force Senior Airman Jessica Mun, 51st Fighter Wing public affairs journeyman, was recognized as Mustang of the Week at Osan Air Base, Republic of Korea, Dec. 18, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582086/mustang-week-senior-airman-jessica-mun",
+      "publishedAt": "2026-12-23T03:35:04Z"
+    },
     {
       "id": "f4acbd337c8842500cbf604f",
       "title": "Operation Santa Claus marks 70 years of bringing holiday cheer to rural Alaska",
@@ -72,6 +90,15 @@
       "category": "Defense",
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582067/inaugural-data-forum-focuses-building-more-lethal-interoperable-data-driven-force",
+      "publishedAt": "2026-12-22T21:00:20Z"
+    },
+    {
+      "id": "87a6a69900c1b1edc175de4e",
+      "title": "Inaugural data forum drives interoperable, data-driven, lethal Army",
+      "summary": "Senior U.S. Army and allied leaders convened at the inaugural Armed Forces Communications and Electronics Association Annual Data Forum in Alexandria, Virginia, Nov. 19–20, 2026, to advance the Army’s transition from a network-centric to a secure, data-centric force. Honoring the legacy of retired U.S. Army Lt. Gen.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582067/inaugural-data-forum-drives-interoperable-data-driven-lethal-army",
       "publishedAt": "2026-12-22T21:00:20Z"
     },
     {
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581938/partners-shipyard-australian-trainees-learn-submarine-sustainment-pearl-harbor",
       "publishedAt": "2026-12-21T19:02:40Z"
-    },
-    {
-      "id": "91f0958e43a891782df4fefa",
-      "title": "Carts, Community, and Christmas Cheer: Sub for Santa supports Utah Guard families",
-      "summary": "On Dec. 9, 2026, more than 20 volunteers from Goldman Sachs and the Utah National Guard teamed up at a downtown Salt Lake City Target to shop for Utah National Guard families through the Sub for Santa program, spending well over $10,000 on gifts.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581936/carts-community-and-christmas-cheer-sub-santa-supports-utah-guard-families",
-      "publishedAt": "2026-12-21T19:02:15Z"
-    },
-    {
-      "id": "2de8dd6f0a1a95b3e6b5ab59",
-      "title": "USACE Heavy Equipment Crew Works to Reopen Lake Okeechobee Channel",
-      "summary": "Excavator and push-boat operators clear floating tussocks from Route 2 as winds keep moving the mats OKEECHOBEE, Fla. – On Lake Okeechobee, a team of U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581933/usace-heavy-equipment-crew-works-reopen-lake-okeechobee-channel",
-      "publishedAt": "2026-12-21T18:59:08Z"
-    },
-    {
-      "id": "034062b20b59327c73606b82",
-      "title": "Different stages, same determination: Tinker officer pursues excellence in and out of uniform",
-      "summary": "The first time she applied to become a U.S. Air Force Medical Service Corps officer, she fell short. Years later, standing on a pageant stage as first runner-up, she experienced a familiar disappointment. Different stages. Different ambitions. The same decision to make. Would she accept how far she had come or find the determination to try again?",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581931/different-stages-same-determination-tinker-officer-pursues-excellence-and-out-uniform",
-      "publishedAt": "2026-12-21T18:43:00Z"
     }
   ],
   "nextPage": "pages/page-2.json"
