@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T10:12:04Z",
+  "generatedAt": "2026-12-23T19:02:56Z",
   "articles": [
+    {
+      "id": "acf98cefea1b6020e48ce774",
+      "title": "Registration Now Open for 2027 U.S. Army Small Arms Championships",
+      "summary": "The U.S. Army Marksmanship Unit (USAMU) announces that registration is now open for the 2027 U.S. Army Small Arms Championships, commonly known as \"All Army,\" scheduled for March 16-18, 2027, at Fort Benning, Georgia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582114/registration-now-open-2027-us-army-small-arms-championships",
+      "publishedAt": "2026-12-23T18:35:37Z"
+    },
+    {
+      "id": "efe89e97d2b40d6c5e57635e",
+      "title": "Kentucky Army National Guard flight surgeon promoted to colonel",
+      "summary": "U.S. Army Lt. Col. Ronald Shashy was promoted to colonel during a ceremony Dec. 5 at the Army Aviation Support Facility in Frankfort. After a 24-year break in service, Shashy returned to the Kentucky Army National Guard, where he serves as the 63rd Theater Aviation Brigade flight surgeon and Kentucky state medical review officer.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582108/kentucky-army-national-guard-flight-surgeon-promoted-colonel",
+      "publishedAt": "2026-12-23T17:10:02Z"
+    },
+    {
+      "id": "497898fdd4ad8c6869a3e820",
+      "title": "Analysis: 2027, the year of unfinished wars?",
+      "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "publishedAt": "2026-12-23T16:47:15Z"
+    },
+    {
+      "id": "88bc968b0ed58532aa0b456c",
+      "title": "Tropic Thunder 2026: Puerto Rico strengthens contingency response and joint, multinational military readiness",
+      "summary": "Bringing together military capabilities from across the National Guard and multinational partners, Puerto Rico served as the strategic hub for Exercise Tropic Thunder 2026, a joint contingency response exercise successfully conducted Dec. 14-18, 2026, across Puerto Rico, the U.S. Virgin Islands and the Dominican Republic. Story by Siul R.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582100/tropic-thunder-2026-puerto-rico-strengthens-contingency-response-and-joint-multinational-military-readiness",
+      "publishedAt": "2026-12-23T15:58:51Z"
+    },
+    {
+      "id": "9d771b3e2b55bb051d76153e",
+      "title": "River Restoration Program Marks 40 Years of Innovation, Science, and Partnership",
+      "summary": "The U.S. Army Corps of Engineers, in partnership with the U.S. Geological Survey, U.S. Fish and Wildlife Service, and five Upper Midwest states, marks the 40th anniversary of the Upper Mississippi River Restoration (UMRR) Program this year.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582098/river-restoration-program-marks-40-years-innovation-science-and-partnership",
+      "publishedAt": "2026-12-23T15:09:37Z"
+    },
+    {
+      "id": "36150ce640a4f87bbb9754b8",
+      "title": "Building aviation readiness where it matters most",
+      "summary": "As regional conflict continues to challenge security across the Middle East, the mission of the Office of the Program Manager-Saudi Arabian National Guard (OPM-SANG) Aviation Division has become increasingly relevant. The division’s work is not limited to aircraft, equipment, or individual training events.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582093/building-aviation-readiness-matters-most",
+      "publishedAt": "2026-12-23T14:22:45Z"
+    },
+    {
+      "id": "5d029987714b7349afb11d0a",
+      "title": "Report: Assessment of Senior Service College Effectiveness",
+      "summary": "The following is an Assessment of Senior Service College Effectiveness, released Dec. 18, 2026, by the Department of Defense. The report was prepared by U.S. Air Force retired Col. Rob Maness and U.S. Army retired colonels Thomas Anderson and Kurt Schlichter for Defense Secretary Pete Hegseth.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness",
+      "publishedAt": "2026-12-23T14:10:40Z"
+    },
+    {
+      "id": "8624a1c2f686700aaa1d56fe",
+      "title": "EMPLOYEE SPOTLIGHT: Marshall Plumley, Regional Program Manager",
+      "summary": "In 25 years with the U.S. Army Corps of Engineers, Rock Island District, Marshall Plumley’s desk hasn’t moved more than 20 feet from where he started on the second floor of the Clock Tower Building in October 2001.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582095/employee-spotlight-marshall-plumley-regional-program-manager",
+      "publishedAt": "2026-12-23T14:10:17Z"
+    },
+    {
+      "id": "a6587222644d101714d62f39",
+      "title": "A Legacy in Formation: From First Steps to the Fleet",
+      "summary": "The toddler Cmdr. Cory Flament once watched stumbling around his kitchen is now the same young woman marching into the Great Lakes Drill Hall, ready to serve her country.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582094/legacy-formation-first-steps-fleet",
+      "publishedAt": "2026-12-23T13:59:50Z"
+    },
+    {
+      "id": "77c783de7c48906eb63672c6",
+      "title": "Driving a Culture of Safety Across a Multinational Force",
+      "summary": "Multinational exercises such as U.S. Army Europe and Africa’s SWORD 27 demand more than tactical proficiency. They require disciplined, modern risk management integrated into every movement, decision, and phase of a commander’s planning cycle.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582088/driving-culture-safety-across-multinational-force",
+      "publishedAt": "2026-12-23T10:13:27Z"
+    },
     {
       "id": "572c8568e0d4d2d46f805483",
       "title": "’Tis the season of giving: Warrior Division, ROK Soldiers share the gift of warmth",
@@ -271,96 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581960/169th-fighter-wing-airmen-return-deployment-centcom",
       "publishedAt": "2026-12-22T01:13:18Z"
-    },
-    {
-      "id": "60833c073903314d5ba3117e",
-      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
-      "summary": "Adm. Brad Skillman was sworn in as the Navy’s second-highest-ranking officer in a ceremony on Sunday. Skillman was confirmed by the Senate in an early Sunday morning vote and was sworn in by Chief of Naval Operations Adm. Daryl Caudle later that day, according to a video posted on social media. He follows VCNO Adm. Jim Kilby, who retired on Dec.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
-      "publishedAt": "2026-12-21T23:08:16Z"
-    },
-    {
-      "id": "96fca8dd1a95616f9f69cd4c",
-      "title": "South Carolina Army National Guard announces promotion of U.S. Army Colonel Alan Wilson to Brigadier General",
-      "summary": "The South Carolina Army National Guard announces the promotion of U.S. Army Col. Alan Wilson to the rank of Brigadier General during an official military ceremony conducted on Monday, Dec. 21, at 10:00 a.m. at the Bluff Road Armory in Columbia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581958/south-carolina-army-national-guard-announces-promotion-us-army-colonel-alan-wilson-brigadier-general",
-      "publishedAt": "2026-12-21T22:31:22Z"
-    },
-    {
-      "id": "5bfa11a601a04332deb9349e",
-      "title": "Beyond the lens: Navy optician reflects on Pacific Partnership 2026",
-      "summary": "Hospital Corpsman 2nd Class Vincent A. Stanley, an optician assigned to Navy Medicine Readiness and Training Command Twentynine Palms, reflects on his experience supporting Pacific Partnership 2026 from June to September. Working alongside U.S.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581957/beyond-lens-navy-optician-reflects-pacific-partnership-2026",
-      "publishedAt": "2026-12-21T22:00:17Z"
-    },
-    {
-      "id": "75704b14b148ed6697741462",
-      "title": "While the oldest aircraft carrier in the US Navy waits in Virginia to be retired in March, her 100,000-ton sister built 34 years later has been at sea for 265 days, just lost her holiday port call in Thailand, and the Na",
-      "summary": "While the oldest aircraft carrier in the US Navy waits in Virginia to be retired in March, her 100,000-ton sister built 34 years later has been at sea for 265 days, just lost her holiday port call in Thailand, and the Navy has told families she could stay out a full year Autonocion.com",
-      "category": "Navy",
-      "sourceName": "Autonocion.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTFPMGtqclRKdkVsa0dnaWgxWmJJbTBFZXhPVjhmMzNnVHNoU0JVLTRvMnZ3VV81TE1VMkd2MGpuYkMwcmVDLW84ZjQ3UXZpQWJxWU8wWWUyQnVIVnZYblJVVHltX3RxWm44dHcxZ0xZWTNlaHlhTXZsQ0VBeUpCQzNOZnRYUzZw?oc=5",
-      "publishedAt": "2026-12-21T22:00:00Z"
-    },
-    {
-      "id": "52f76ed5b34df49331b1ec2a",
-      "title": "Dam Week 2026: Seven dams, five days highlighting flood-risk management across the South Pacific region",
-      "summary": "SACRAMENTO, Calif. – “Big dam energy!” became a lighthearted refrain as U.S. Army Corps of Engineers – South Pacific Division leaders visited dams in Arizona and California during Dam Week 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581956/dam-week-2026-seven-dams-five-days-highlighting-flood-risk-management-across-south-pacific-region",
-      "publishedAt": "2026-12-21T21:43:24Z"
-    },
-    {
-      "id": "125d61e0b7ea1fd7ef00edcd",
-      "title": "Mission Advancement Lab turns Washington National Guard ingenuity into practical solutions",
-      "summary": "The Mission Advancement Lab, located at the Western Regional Counterdrug Training Center on Camp Murray, is empowering Washington National Guard soldiers and airmen to turn everyday challenges into practical solutions.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581950/mission-advancement-lab-turns-washington-national-guard-ingenuity-into-practical-solutions",
-      "publishedAt": "2026-12-21T20:38:33Z"
-    },
-    {
-      "id": "f0869e9bcd277a1dedab114d",
-      "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
-      "summary": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber’s role in operations over the last year.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
-      "publishedAt": "2026-12-21T20:00:00Z"
-    },
-    {
-      "id": "b22f34acb8fe288aa9374139",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Mayport from Deployment",
-      "summary": "USS Delbert D. Black (DDG 119) returned to Naval Station Mayport, Florida, Dec. 21, 2026, following a 353-day deployment to the U.S. 5th and 6th Fleet areas of operation. During the deployment, the guided-missile destroyer supported maritime security and air and missile defense operations and trained with allied and partner navies.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581944/uss-delbert-d-black-ddg-119-returns-mayport-deployment",
-      "publishedAt": "2026-12-21T19:37:32Z"
-    },
-    {
-      "id": "3f8e3fe4e6157623e0810ae8",
-      "title": "Inaugural ARL Science and Technology Symposium fosters collaboration, strategic vision critical to Army readiness",
-      "summary": "The U.S. Army Combat Capabilities Development Command, known as DEVCOM, Army Research Laboratory recently hosted its first ARL Science and Technology Symposium at Aberdeen Proving Ground.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581937/inaugural-arl-science-and-technology-symposium-fosters-collaboration-strategic-vision-critical-army-readiness",
-      "publishedAt": "2026-12-21T19:09:50Z"
-    },
-    {
-      "id": "4e359e493d19ac46e185cec0",
-      "title": "Partners in the Shipyard: Australian Trainees Learn Submarine Sustainment at Pearl Harbor",
-      "summary": "In a maintenance shop at Pearl Harbor Naval Shipyard & Intermediate Maintenance Facility, Australian accents mingle easily with American voices. Side by side with U.S. shipyard workers, more than 230 Australian trainees from ASC Pty.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581938/partners-shipyard-australian-trainees-learn-submarine-sustainment-pearl-harbor",
-      "publishedAt": "2026-12-21T19:02:40Z"
     }
   ],
   "nextPage": "pages/page-2.json"

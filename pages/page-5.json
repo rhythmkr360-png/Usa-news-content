@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T10:12:04Z",
+  "generatedAt": "2026-12-23T19:02:56Z",
   "articles": [
+    {
+      "id": "1b1316563d8eaee0c3ea2b00",
+      "title": "Appreciation, Connection and Teamwork",
+      "summary": "Over the past year, the U.S. Army Corps of Engineers Chicago District employees have continued to deliver critical work while navigating change, transition and sustained workloads. Change can bring uncertainty and require additional effort from employees at every level.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581546/appreciation-connection-and-teamwork",
+      "publishedAt": "2026-12-16T03:42:44Z"
+    },
+    {
+      "id": "823813419adcf01578271100",
+      "title": "When the body comes home, but the mind stays",
+      "summary": "U.S. Air Force Senior Airman Travis Knauss, an aerial photographer assigned to the 1st Combat Camera Squadron, shares his experience navigating the psychological challenges of documenting and experiencing an active conflict.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581545/body-comes-home-but-mind-stays",
+      "publishedAt": "2026-12-16T02:38:13Z"
+    },
+    {
+      "id": "8af585607336a31c259dee53",
+      "title": "The 2026 NHARNG State Awards Ceremony",
+      "summary": "The New Hampshire National Guard (NHNG) Adjutant General, Maj. Gen. David Mikolaities, alongside N.H. Governor Kelley Ayotte recognized exceptional service amongst guardsmen and state employees during the 2026 NHARNG state awards ceremony at the Edward Cross Training Center in New Hampshire, Dec. 15, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581541/2026-nharng-state-awards-ceremony",
+      "publishedAt": "2026-12-16T00:26:20Z"
+    },
+    {
+      "id": "4856cd89ffb480ceeb741cf2",
+      "title": "Bronx resident promoted to master sergeant in the New York Army National Guard",
+      "summary": "U.S. Army Master Sgt. Kevin Graham, a Bronx native serving with the New York Army National Guard's 53rd Troop Command, was promoted to his current rank during a Dec. 12, 2026 ceremony at Camp Smith Training Site.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581539/bronx-resident-promoted-master-sergeant-new-york-army-national-guard",
+      "publishedAt": "2026-12-15T23:47:00Z"
+    },
+    {
+      "id": "56337dfba4bda60dbfc3b853",
+      "title": "Salotti Takes Command of Wyoming's 153rd Airlift Wing",
+      "summary": "Col. John Salotti took command of the Wyoming Air National Guard's 153rd Airlift Wing from Col. Bret Trippel during a change of command ceremony Dec. 5, 2026, in Cheyenne, Wyo. Brig. Gen.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581537/salotti-takes-command-wyomings-153rd-airlift-wing",
+      "publishedAt": "2026-12-15T23:08:24Z"
+    },
+    {
+      "id": "2b82927202ab156388070cdb",
+      "title": "Building Trust on the Wire: Washington Guard aviators train with Pacific Northwest partners for complex rescues",
+      "summary": "Hanging beneath the rotor wash of a hovering Black Hawk helicopter requires absolute trust between the aircrew operating the winch and the person strapped to the cable below.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581536/building-trust-wire-washington-guard-aviators-train-with-pacific-northwest-partners-complex-rescues",
+      "publishedAt": "2026-12-15T22:30:15Z"
+    },
+    {
+      "id": "8dc2857b4e527f113a3c31ab",
+      "title": "Final UH-1N sendoff marks end of Huey helicopters assigned to Malmstrom AFB",
+      "summary": "The final operational departure of Malmstrom Air Force Base’s last UH-1N Huey December 14, 2026, marked a historic milestone in the United States Air Force’s rotary-wing history, as 20th Air Force’s 582nd Helicopter Group formally transitions to the modern MH-139A Grey Wolf.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581530/final-uh-1n-sendoff-marks-end-huey-helicopters-assigned-malmstrom-afb",
+      "publishedAt": "2026-12-15T21:38:59Z"
+    },
+    {
+      "id": "fa16cc8f4b8bf654ea16efcf",
+      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
+      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the waters off Luzon.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
+      "publishedAt": "2026-12-15T21:25:36Z"
+    },
+    {
+      "id": "06174281af91637e2598474c",
+      "title": "ILLINOIS ARMY NATIONAL GUARD’S DEPUTY ASSISTANT ADJUTANT GENERAL NAMED DEPUTY COMMANDING GENERAL AT MANEUVER CENTER OF EXCELLENCE",
+      "summary": "Illinois Army National Guard Brig. Gen. Michael Eastridge has been named as the Deputy Commanding General – Army National Guard at the U.S. Army Maneuver Center of Excellence (MCoE) at Fort Benning, Georgia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581532/illinois-army-national-guards-deputy-assistant-adjutant-general-named-deputy-commanding-general-maneuver-center-excellence",
+      "publishedAt": "2026-12-15T21:01:47Z"
+    },
+    {
+      "id": "c9a2bf3b1f3cf70349f104ed",
+      "title": "Automatic draft registration set to begin",
+      "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
+      "publishedAt": "2026-12-15T18:03:17Z"
+    },
     {
       "id": "82d57d3448c6e2365fac32c0",
       "title": "USS John Finn Returns to Japan After 11 Months",

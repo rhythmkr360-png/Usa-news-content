@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T10:12:04Z",
+  "generatedAt": "2026-12-23T19:02:56Z",
   "articles": [
+    {
+      "id": "96cacf1b85480fc340193b91",
+      "title": "621 CRW Supports Exercise Steel Knight 26",
+      "summary": "SAN DIEGO – Airmen from the 621st Mobility Support Operations Squadron and the 921st Contingency Response Squadron integrated with U.S. Marines, Sailors and fellow Airmen during Exercise Steel Knight 26, Nov. 30-Dec. 11, 2026, to rehearse air mobility support for a distributed force across Southern California, Arizona and Florida.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581699/621-crw-supports-exercise-steel-knight-26",
+      "publishedAt": "2026-12-17T17:01:41Z"
+    },
+    {
+      "id": "701db0960dc076b6a76b1356",
+      "title": "621 CRW Supports Exercise Steel Knight 26",
+      "summary": "SAN DIEGO – Airmen from the 621st Mobility Support Operations Squadron and the 921st Contingency Response Squadron integrated with U.S. Marines, Sailors and fellow Airmen during Exercise Steel Knight 26, Nov. 30-Dec. 11, 2026, to rehearse air mobility support for a distributed force across Southern California, Arizona and Florida.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581695/621-crw-supports-exercise-steel-knight-26",
+      "publishedAt": "2026-12-17T17:00:47Z"
+    },
+    {
+      "id": "81336af733e1b5a504daf05c",
+      "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+      "summary": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition stalled it in the House of Representatives.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "publishedAt": "2026-12-17T16:59:43Z"
+    },
+    {
+      "id": "bb6d76e05e29314220929c03",
+      "title": "Sound Survey Helps Plan Breakwater Repairs Below the Surface of Lake Erie",
+      "summary": "U.S. Army Corps of Engineers, Buffalo District geotechnical engineer Cedric Wrobel explains how acoustic sub-bottom profiling maps sediment beneath the lake floor to support breakwater repair planning.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581693/sound-survey-helps-plan-breakwater-repairs-below-surface-lake-erie",
+      "publishedAt": "2026-12-17T16:15:24Z"
+    },
+    {
+      "id": "3274ef8f9cb8c7811f1a5424",
+      "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
+      "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8,” and include a wide range of systems.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+      "publishedAt": "2026-12-17T16:00:02Z"
+    },
+    {
+      "id": "453c668d57a2cc3521eb820c",
+      "title": "Ohio University Students Tackle Disaster Response in Hands-On Simulation",
+      "summary": "The U.S. Army Corps of Engineers (USACE) Pittsburgh District conducted an interactive \"Extreme Gaming\" disaster simulation on December 4, 2026 for Ohio University students and faculty, placing multidisciplinary teams into an escalating crisis scenario to hone real-world decision-making, resource negotiation and cross-agency leadership.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581690/ohio-university-students-tackle-disaster-response-hands-simulation",
+      "publishedAt": "2026-12-17T15:55:18Z"
+    },
+    {
+      "id": "19f06aac52de029392aa1f3e",
+      "title": "Opening Remarks from Lt. Gen. David Miller to Lead U.S. Space Force Command",
+      "summary": "The following are Lt. Gen. David Miller Jr.’s opening remarks, provided to the U.S. Senate Committee on Armed Services during a Dec. 14, 2026, hearing to consider Miller to be the commander of U.S. Space Command.",
+      "category": "Space Force",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/17/opening-remarks-from-lt-gen-david-miller-to-lead-u-s-space-force-command",
+      "publishedAt": "2026-12-17T15:20:45Z"
+    },
+    {
+      "id": "6d3bcb5668d2cd87172a4043",
+      "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+      "summary": "The DoD is looking for engineers to serve as a direct link between technologists and Pentagon senior leadership to recommend investments in critical technology.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
+      "publishedAt": "2026-12-17T13:00:00Z"
+    },
+    {
+      "id": "e5ab37d17c4e921849e8f102",
+      "title": "U.S. and German Soldiers Stand Together to Honor Fallen",
+      "summary": "Members of the U.S. Army NATO Brigade joined soldiers from the German Bundeswehr and local residents in the towns of Sembach and Mehlingen to observe Volkstrauertag, Germany’s National Day of Mourning Nov. 15.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581663/us-and-german-soldiers-stand-together-honor-fallen",
+      "publishedAt": "2026-12-17T09:43:31Z"
+    },
+    {
+      "id": "86765b3a4582ad7a102df718",
+      "title": "“Renegade” DDSB heads home after shortened but successful deployment",
+      "summary": "Personnel from the 1398th Deployment and Distribution Support Battalion, assigned to the 595th Transportation Surface Brigade, head home to Maryland after their successful deployment into the U.S. Central Command area of responsibility.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581659/renegade-ddsb-heads-home-after-shortened-but-successful-deployment",
+      "publishedAt": "2026-12-17T09:20:06Z"
+    },
     {
       "id": "de3e326381df5651fe11b6d6",
       "title": "Iron Sharpens Iron: Mentorship Forges NATO Brigade NCO of the Year",
@@ -271,96 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581547/jasdf-maintainers-experience-13th-amu-operations-roll-call-recovery",
       "publishedAt": "2026-12-16T04:35:52Z"
-    },
-    {
-      "id": "1b1316563d8eaee0c3ea2b00",
-      "title": "Appreciation, Connection and Teamwork",
-      "summary": "Over the past year, the U.S. Army Corps of Engineers Chicago District employees have continued to deliver critical work while navigating change, transition and sustained workloads. Change can bring uncertainty and require additional effort from employees at every level.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581546/appreciation-connection-and-teamwork",
-      "publishedAt": "2026-12-16T03:42:44Z"
-    },
-    {
-      "id": "823813419adcf01578271100",
-      "title": "When the body comes home, but the mind stays",
-      "summary": "U.S. Air Force Senior Airman Travis Knauss, an aerial photographer assigned to the 1st Combat Camera Squadron, shares his experience navigating the psychological challenges of documenting and experiencing an active conflict.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581545/body-comes-home-but-mind-stays",
-      "publishedAt": "2026-12-16T02:38:13Z"
-    },
-    {
-      "id": "8af585607336a31c259dee53",
-      "title": "The 2026 NHARNG State Awards Ceremony",
-      "summary": "The New Hampshire National Guard (NHNG) Adjutant General, Maj. Gen. David Mikolaities, alongside N.H. Governor Kelley Ayotte recognized exceptional service amongst guardsmen and state employees during the 2026 NHARNG state awards ceremony at the Edward Cross Training Center in New Hampshire, Dec. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581541/2026-nharng-state-awards-ceremony",
-      "publishedAt": "2026-12-16T00:26:20Z"
-    },
-    {
-      "id": "4856cd89ffb480ceeb741cf2",
-      "title": "Bronx resident promoted to master sergeant in the New York Army National Guard",
-      "summary": "U.S. Army Master Sgt. Kevin Graham, a Bronx native serving with the New York Army National Guard's 53rd Troop Command, was promoted to his current rank during a Dec. 12, 2026 ceremony at Camp Smith Training Site.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581539/bronx-resident-promoted-master-sergeant-new-york-army-national-guard",
-      "publishedAt": "2026-12-15T23:47:00Z"
-    },
-    {
-      "id": "56337dfba4bda60dbfc3b853",
-      "title": "Salotti Takes Command of Wyoming's 153rd Airlift Wing",
-      "summary": "Col. John Salotti took command of the Wyoming Air National Guard's 153rd Airlift Wing from Col. Bret Trippel during a change of command ceremony Dec. 5, 2026, in Cheyenne, Wyo. Brig. Gen.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581537/salotti-takes-command-wyomings-153rd-airlift-wing",
-      "publishedAt": "2026-12-15T23:08:24Z"
-    },
-    {
-      "id": "2b82927202ab156388070cdb",
-      "title": "Building Trust on the Wire: Washington Guard aviators train with Pacific Northwest partners for complex rescues",
-      "summary": "Hanging beneath the rotor wash of a hovering Black Hawk helicopter requires absolute trust between the aircrew operating the winch and the person strapped to the cable below.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581536/building-trust-wire-washington-guard-aviators-train-with-pacific-northwest-partners-complex-rescues",
-      "publishedAt": "2026-12-15T22:30:15Z"
-    },
-    {
-      "id": "8dc2857b4e527f113a3c31ab",
-      "title": "Final UH-1N sendoff marks end of Huey helicopters assigned to Malmstrom AFB",
-      "summary": "The final operational departure of Malmstrom Air Force Base’s last UH-1N Huey December 14, 2026, marked a historic milestone in the United States Air Force’s rotary-wing history, as 20th Air Force’s 582nd Helicopter Group formally transitions to the modern MH-139A Grey Wolf.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581530/final-uh-1n-sendoff-marks-end-huey-helicopters-assigned-malmstrom-afb",
-      "publishedAt": "2026-12-15T21:38:59Z"
-    },
-    {
-      "id": "fa16cc8f4b8bf654ea16efcf",
-      "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
-      "summary": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies. From Nov. 30 to Friday, participants and vessels from the U.S., Philippines, Japan, Canada, United Kingdom and France worked together at Subic Bay or in the waters off Luzon.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
-      "publishedAt": "2026-12-15T21:25:36Z"
-    },
-    {
-      "id": "06174281af91637e2598474c",
-      "title": "ILLINOIS ARMY NATIONAL GUARD’S DEPUTY ASSISTANT ADJUTANT GENERAL NAMED DEPUTY COMMANDING GENERAL AT MANEUVER CENTER OF EXCELLENCE",
-      "summary": "Illinois Army National Guard Brig. Gen. Michael Eastridge has been named as the Deputy Commanding General – Army National Guard at the U.S. Army Maneuver Center of Excellence (MCoE) at Fort Benning, Georgia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581532/illinois-army-national-guards-deputy-assistant-adjutant-general-named-deputy-commanding-general-maneuver-center-excellence",
-      "publishedAt": "2026-12-15T21:01:47Z"
-    },
-    {
-      "id": "c9a2bf3b1f3cf70349f104ed",
-      "title": "Automatic draft registration set to begin",
-      "summary": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
-      "publishedAt": "2026-12-15T18:03:17Z"
     }
   ],
   "nextPage": "page-5.json"
