@@ -1,5 +1,59 @@
 [
   {
+    "id": "a122a70fbf7384bc5050a03b",
+    "title": "Indiana National Guard generates $1.24 BILLION for Hoosier economy, IU study finds",
+    "summary": "An independent study by Indiana University’s Kelley School of Business reveals that the Indiana National Guard generated $1.24 billion in total economic output and supported 15,784 jobs across Indiana in 2026.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582131/indiana-national-guard-generates-124-billion-hoosier-economy-iu-study-finds",
+    "publishedAt": "2026-12-23T22:54:27Z"
+  },
+  {
+    "id": "75b7582462daf8b3dd0ef9d6",
+    "title": "Hawaii-based Marines strengthen littoral sustainment with parachute operations",
+    "summary": "U.S. Marines and Sailors with 3rd Littoral Logistics Battalion, 3rd Marine Littoral Regiment, 3rd Marine Division, alongside Marine Aircraft Group 24, 1st Marine Aircraft Wing, conducted a series of static-line parachute and cargo aerial delivery operations across Oahu, Hawaii, Dec. 16-18.",
+    "category": "Marine Corps",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582125/hawaii-based-marines-strengthen-littoral-sustainment-with-parachute-operations",
+    "publishedAt": "2026-12-23T20:35:45Z"
+  },
+  {
+    "id": "9d7ba0357e6bfe763fa6eb50",
+    "title": "NY National Guard's Citizen Preparedness Corps reaches audience in all New York counties in 2026",
+    "summary": "LATHAM, New York –Air and Army Guard members assigned to New York’s Citizens Preparedness Corps drove 87,887 miles in 2026 so they could conduct at least two emergency preparedness training classes in each of the state’s 62 counties.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582126/ny-national-guards-citizen-preparedness-corps-reaches-audience-all-new-york-counties-2026",
+    "publishedAt": "2026-12-23T20:30:14Z"
+  },
+  {
+    "id": "177e9f36421d63d6aedee9ca",
+    "title": "Minnesota National Guard to Host Ribbon Cutting for State-of-the-Art Fitness Center",
+    "summary": "The Minnesota National Guard opened its new, 49,000-square-foot indoor physical fitness facility at the Arden Hills Army Training Site (AHATS) last week, celebrating the milestone with a ribbon-cutting ceremony alongside state and local leaders.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582123/minnesota-national-guard-host-ribbon-cutting-state-art-fitness-center",
+    "publishedAt": "2026-12-23T20:07:58Z"
+  },
+  {
+    "id": "a9ffddf01b5de2881c4b1072",
+    "title": "U.S. Army Contracting Command-Redstone Arsenal honors D'Ambrosio's 40 years of federal service",
+    "summary": "REDSTONE ARSENAL, Ala. – Deisy R. D’Ambrosio was honored for 40 years of combined military and federal civilian service during a retirement ceremony on Dec. 16, 2026, at the U.S Army Aviation and Missile Command’s Executive Dining Room in the Sparkman Center Complex.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582119/us-army-contracting-command-redstone-arsenal-honors-dambrosios-40-years-federal-service",
+    "publishedAt": "2026-12-23T20:06:45Z"
+  },
+  {
+    "id": "403509edf9ef3615d90b001e",
+    "title": "Blejski promoted to major general in Fort Huachuca ceremony",
+    "summary": "The commanding general of the U.S. Army Intelligence Center of Excellence was promoted to major general during a ceremony at Fort Huachuca, Dec. 23. Maj. Gen. James T.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582117/blejski-promoted-major-general-fort-huachuca-ceremony",
+    "publishedAt": "2026-12-23T19:16:01Z"
+  },
+  {
     "id": "acf98cefea1b6020e48ce774",
     "title": "Registration Now Open for 2027 U.S. Army Small Arms Championships",
     "summary": "The U.S. Army Marksmanship Unit (USAMU) announces that registration is now open for the 2027 U.S. Army Small Arms Championships, commonly known as \"All Army,\" scheduled for March 16-18, 2027, at Fort Benning, Georgia.",
@@ -1726,23 +1780,5 @@
     "sourceName": "Defense News",
     "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
     "publishedAt": "2026-12-14T11:34:35Z"
-  },
-  {
-    "id": "b6b5b7161b21a21d836c723a",
-    "title": "A Soldiers' Holiday Tip",
-    "summary": "However, that isn't the case for everyone. Let’s take Spc. Riley Fischer for example, a Soldier with the South Carolina National Guard and currently deployed to the District of Columbia (DC) in support of the Safe and Beautiful mission.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581374/soldiers-holiday-tip",
-    "publishedAt": "2026-12-13T21:50:55Z"
-  },
-  {
-    "id": "84f0fc4bf45b6a7604e00f34",
-    "title": "Colonel Brian Cooper Receives Bronze Star Medal",
-    "summary": "ATLANTIC CITY AIR NATIONAL GUARD BASE, N.J. -- U.S. Air Force Colonel Brian T. Cooper, Deputy Commander of the 177th Fighter Wing, received the Bronze Star Medal at the Atlantic City Air National Guard Base, New Jersey, Dec. 12, 2026.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581372/colonel-brian-cooper-receives-bronze-star-medal",
-    "publishedAt": "2026-12-13T21:09:28Z"
   }
 ]

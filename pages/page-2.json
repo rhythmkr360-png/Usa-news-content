@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T19:02:56Z",
+  "generatedAt": "2026-12-24T01:30:13Z",
   "articles": [
+    {
+      "id": "dd38ac2c8185e763a5f6a448",
+      "title": "US, African partners continue planning for African Lion 2027",
+      "summary": "AGADIR, Morocco — U.S. Army Southern European Task Force, Africa (SETAF-AF) and the Royal Moroccan Armed Forces (Forces Armées Royales or \"FAR\") hosted the African Lion 2027 Main Planning Event in Agadir, Dec.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581970/us-african-partners-continue-planning-african-lion-2027",
+      "publishedAt": "2026-12-22T10:10:26Z"
+    },
+    {
+      "id": "53f4100dc1a80508de080138",
+      "title": "USS Mustin returns to Yokosuka following 252-day patrol",
+      "summary": "Forward-deployed U.S. Navy Arleigh Burke-class guided-missile destroyer USS Mustin (DDG 89) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 22, concluding a highly successful 252-day patrol focused on regional stability across the Indo-Pacific.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581969/uss-mustin-returns-yokosuka-following-252-day-patrol",
+      "publishedAt": "2026-12-22T09:50:06Z"
+    },
+    {
+      "id": "f04709292e73ac219e092a58",
+      "title": "Army activates 476th Transportation Company, strengthens maritime capabilities in the Indo-Pacific",
+      "summary": "The U.S. Army activated the 476th Transportation Company (Composite Watercraft Company) during a ceremony Dec. 17, 2026, at Yokohama North Dock, Japan. Assigned to the 765th Transportation (Terminal) Battalion, 45th Sustainment Brigade, the company strengthens U.S.-Japan maritime mobility and logistics capabilities throughout the Indo-Pacific.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581967/army-activates-476th-transportation-company-strengthens-maritime-capabilities-indo-pacific",
+      "publishedAt": "2026-12-22T07:48:02Z"
+    },
+    {
+      "id": "058b5cae7330c808bcb76498",
+      "title": "U.S. Marines with 3rd Distribution Support Battalion conduct Autonomous Low-Profile Vessel training",
+      "summary": "U.S. Marines with Maritime Distribution Company, 3rd Distribution Support Battalion, 3rd Marine Logistics Group, conducted Autonomous Low-Profile Vessel (ALPV) training on Okinawa, Japan, Dec. 9, 2026.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581963/us-marines-with-3rd-distribution-support-battalion-conduct-autonomous-low-profile-vessel-training",
+      "publishedAt": "2026-12-22T01:38:44Z"
+    },
+    {
+      "id": "0900a9127ef5382754ee4419",
+      "title": "JBER honors veterans with Wreaths Across America",
+      "summary": "The Joint Base Elmendorf-Richardson community gathered to remember and honor those who have served during the annual Wreaths Across America event at JBER Dec. 26, 2026. Every December, cemeteries and military burial sites across the country hold a special ceremony to honor deceased U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581962/jber-honors-veterans-with-wreaths-across-america",
+      "publishedAt": "2026-12-22T01:32:11Z"
+    },
+    {
+      "id": "b2e41a48082dc7ba0aa57f7b",
+      "title": "169th Fighter Wing Airmen return from deployment to CENTCOM",
+      "summary": "Airmen assigned to the South Carolina Air National Guard’s 169th Fighter Wing returned home December 21, 2026 after completing a historic deployment to the U.S. Central Command area of responsibility.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581960/169th-fighter-wing-airmen-return-deployment-centcom",
+      "publishedAt": "2026-12-22T01:13:18Z"
+    },
     {
       "id": "60833c073903314d5ba3117e",
       "title": "Skillman Sworn in as Vice Chief of Naval Operations",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
       "publishedAt": "2026-12-19T08:06:00Z"
-    },
-    {
-      "id": "65b77d62a4acc66f31006530",
-      "title": "Team Vandenberg Observes Space Force’s Seventh Birthday",
-      "summary": "Guardians, Airmen and civilians from across Team Vandenberg gathered at the Pacific Coast Center to commemorate the U.S. Space Force's seventh birthday during an official ceremony, Dec. 18, 2026.",
-      "category": "Space Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581873/team-vandenberg-observes-space-forces-seventh-birthday",
-      "publishedAt": "2026-12-19T03:50:19Z"
-    },
-    {
-      "id": "00e210baffd74d378d7efedb",
-      "title": "Off-duty Navy Sailors help injured motorists after Yuma crash",
-      "summary": "YUMA, Ariz. — Two off-duty U.S. Navy Sailors stationed at Marine Corps Air Station Yuma provided first aid to injured motorists after a three-vehicle crash on South Fourth Avenue about 5 p.m. Dec. 9.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581872/off-duty-navy-sailors-help-injured-motorists-after-yuma-crash",
-      "publishedAt": "2026-12-19T02:34:41Z"
-    },
-    {
-      "id": "c8901d7d51a25dc92b8e760c",
-      "title": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defe",
-      "summary": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defense Strategy NewsBreak: Local News & Alerts",
-      "category": "Defense",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQWTBiblhReVF4aUJORWd0ZXh2cDNqbUN6Y0ZFNjFibk5PN0JfZGJUWUdhdnF6NGJWT2FuS2pwV1BsblhDLTVraVg4ZDA1dFpFYlFoVUNXR3FQOHhFc1E0SEpROEF2OExpSVFSYlJhcHZDRTFaTXZZYmZ5aTR4WnRva2pQMklUbnNUbThCNXh0MVBsUDRhc05CMFdFRE41VDFwcU11UGhoc0xoR2JBSURZaS1iV0tfTm03MHhpQ0c2SjBCTVB2ckJGNVd5Z0t2M2FQRVZMbEo4Y09lcTA4U1hXOU1ySy0yaDRxdEU5c2hDWmtXU1RIQWZreVRmbF91NjFIam1kS0p4cFl1NXYtUmlSb1NDNHF2ZGY2Y0dDcERaNy03RUNTMWR1ZDJwRkk1eXhpR2tKVU15NzVTSXpGYmF4SndmdmoxbkxfTjFhNWsyYlc1eVNScGJIb05nUkRlVTE5WWJLUkYxaHRhQXVIRlA5a0U1NFVnZHNvSU1xdWVBMHRkcFA0dVpfN1hnR0ppTVBFS1lMNlBOZWF6VHFvOF83ZG13?oc=5",
-      "publishedAt": "2026-12-19T00:01:00Z"
-    },
-    {
-      "id": "27e3f2d598a6c66cca4872d1",
-      "title": "Recognizing Our Warfighters: 1st MLG Sailor Earns George William ‘Doc’ Piercy Award",
-      "summary": "MARINE CORPS BASE CAMP PENDLETON, Calif. – U.S. Navy Petty Officer 1st Class Ryan M. Bobadilla, a hospital corpsman with 1st Medical Battalion, 1st Marine Logistics Group, was awarded the Chief Hospital Corpsman George William ‘Doc’ Piercy Award on Dec. 14, 2026, Camp Pendleton, California.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581865/recognizing-our-warfighters-1st-mlg-sailor-earns-george-william-doc-piercy-award",
-      "publishedAt": "2026-12-18T23:02:00Z"
-    },
-    {
-      "id": "bea6986220bce71e195a881d",
-      "title": "‘Fulfill the Demands of Our Country’",
-      "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
-      "publishedAt": "2026-12-18T22:43:12Z"
-    },
-    {
-      "id": "b0175a575d5a4d13ce8f488c",
-      "title": "USSPACECOM completes APOLLO INSIGHT wargame series with fourth TTX focused on space support to transregional missile defense",
-      "summary": "U.S. Space Command held its fourth and final APOLLO INSIGHT Commercial Integration Wargame exercise of the year at the Aerospace Corporation in Colorado Springs, Colorado, on December 16, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581861/usspacecom-completes-apollo-insight-wargame-series-with-fourth-ttx-focused-space-support-transregional-missile-defense",
-      "publishedAt": "2026-12-18T21:37:15Z"
     }
   ],
   "nextPage": "page-3.json"

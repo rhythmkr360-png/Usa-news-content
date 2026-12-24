@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T19:02:56Z",
+  "generatedAt": "2026-12-24T01:30:13Z",
   "articles": [
+    {
+      "id": "65b77d62a4acc66f31006530",
+      "title": "Team Vandenberg Observes Space Force’s Seventh Birthday",
+      "summary": "Guardians, Airmen and civilians from across Team Vandenberg gathered at the Pacific Coast Center to commemorate the U.S. Space Force's seventh birthday during an official ceremony, Dec. 18, 2026.",
+      "category": "Space Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581873/team-vandenberg-observes-space-forces-seventh-birthday",
+      "publishedAt": "2026-12-19T03:50:19Z"
+    },
+    {
+      "id": "00e210baffd74d378d7efedb",
+      "title": "Off-duty Navy Sailors help injured motorists after Yuma crash",
+      "summary": "YUMA, Ariz. — Two off-duty U.S. Navy Sailors stationed at Marine Corps Air Station Yuma provided first aid to injured motorists after a three-vehicle crash on South Fourth Avenue about 5 p.m. Dec. 9.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581872/off-duty-navy-sailors-help-injured-motorists-after-yuma-crash",
+      "publishedAt": "2026-12-19T02:34:41Z"
+    },
+    {
+      "id": "c8901d7d51a25dc92b8e760c",
+      "title": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defe",
+      "summary": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defense Strategy NewsBreak: Local News & Alerts",
+      "category": "Defense",
+      "sourceName": "NewsBreak: Local News & Alerts",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQWTBiblhReVF4aUJORWd0ZXh2cDNqbUN6Y0ZFNjFibk5PN0JfZGJUWUdhdnF6NGJWT2FuS2pwV1BsblhDLTVraVg4ZDA1dFpFYlFoVUNXR3FQOHhFc1E0SEpROEF2OExpSVFSYlJhcHZDRTFaTXZZYmZ5aTR4WnRva2pQMklUbnNUbThCNXh0MVBsUDRhc05CMFdFRE41VDFwcU11UGhoc0xoR2JBSURZaS1iV0tfTm03MHhpQ0c2SjBCTVB2ckJGNVd5Z0t2M2FQRVZMbEo4Y09lcTA4U1hXOU1ySy0yaDRxdEU5c2hDWmtXU1RIQWZreVRmbF91NjFIam1kS0p4cFl1NXYtUmlSb1NDNHF2ZGY2Y0dDcERaNy03RUNTMWR1ZDJwRkk1eXhpR2tKVU15NzVTSXpGYmF4SndmdmoxbkxfTjFhNWsyYlc1eVNScGJIb05nUkRlVTE5WWJLUkYxaHRhQXVIRlA5a0U1NFVnZHNvSU1xdWVBMHRkcFA0dVpfN1hnR0ppTVBFS1lMNlBOZWF6VHFvOF83ZG13?oc=5",
+      "publishedAt": "2026-12-19T00:01:00Z"
+    },
+    {
+      "id": "27e3f2d598a6c66cca4872d1",
+      "title": "Recognizing Our Warfighters: 1st MLG Sailor Earns George William ‘Doc’ Piercy Award",
+      "summary": "MARINE CORPS BASE CAMP PENDLETON, Calif. – U.S. Navy Petty Officer 1st Class Ryan M. Bobadilla, a hospital corpsman with 1st Medical Battalion, 1st Marine Logistics Group, was awarded the Chief Hospital Corpsman George William ‘Doc’ Piercy Award on Dec. 14, 2026, Camp Pendleton, California.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581865/recognizing-our-warfighters-1st-mlg-sailor-earns-george-william-doc-piercy-award",
+      "publishedAt": "2026-12-18T23:02:00Z"
+    },
+    {
+      "id": "bea6986220bce71e195a881d",
+      "title": "‘Fulfill the Demands of Our Country’",
+      "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
+      "publishedAt": "2026-12-18T22:43:12Z"
+    },
+    {
+      "id": "b0175a575d5a4d13ce8f488c",
+      "title": "USSPACECOM completes APOLLO INSIGHT wargame series with fourth TTX focused on space support to transregional missile defense",
+      "summary": "U.S. Space Command held its fourth and final APOLLO INSIGHT Commercial Integration Wargame exercise of the year at the Aerospace Corporation in Colorado Springs, Colorado, on December 16, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581861/usspacecom-completes-apollo-insight-wargame-series-with-fourth-ttx-focused-space-support-transregional-missile-defense",
+      "publishedAt": "2026-12-18T21:37:15Z"
+    },
     {
       "id": "cbb1b8b63f8240f295f3151e",
       "title": "Wisconsin Challenge Academy cadets assist Fort McCoy with training area cleanup, resource stewardship",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581731/washington-air-national-guard-officer-assists-passengers-during-commercial-aircraft-emergency-evacuation",
       "publishedAt": "2026-12-17T20:01:22Z"
-    },
-    {
-      "id": "d2d8c212e227feb5c8411bfe",
-      "title": "Washington National Guard History: A Penny Per Pound and the Baker’s Bay Fishing Strike of 1896",
-      "summary": "In April 1896, a dispute over salmon prices and fishing rights along the Columbia River escalated into violence, prompting Gov. John McGraw to activate the Washington National Guard. What began as an anticipated 10-day mission became nearly three months of waterfront security, armed boat patrols and harsh weather conditions.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581735/washington-national-guard-history-penny-per-pound-and-bakers-bay-fishing-strike-1896",
-      "publishedAt": "2026-12-17T20:01:13Z"
-    },
-    {
-      "id": "9a3a7c3fa31446fd1db9bfcb",
-      "title": "Montgomery resident promoted to master sergeant in the New York Army National Guard",
-      "summary": "U.S. Army Master Sgt. Patricia Rios, a Montgomery resident, was promoted to her current rank Dec. 17, 2026, during a ceremony at Camp Smith Training Site. Her date of rank is Dec. 11, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581732/montgomery-resident-promoted-master-sergeant-new-york-army-national-guard",
-      "publishedAt": "2026-12-17T19:56:28Z"
-    },
-    {
-      "id": "ee007e369de3d1ce6bfb51db",
-      "title": "Answering the call: New England District Team rallies for holiday toy and food drives",
-      "summary": "CONCORD, Mass. - Whether deploying to respond to a national disaster or supporting neighbors in need, the U.S. Army Corps of Engineers New England District team is renowned for answering the call. This holiday season, district team members channeled that signature dedication into two of their largest annual charity events. Partnering with the U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581724/answering-call-new-england-district-team-rallies-holiday-toy-and-food-drives",
-      "publishedAt": "2026-12-17T19:26:45Z"
-    },
-    {
-      "id": "dbcca562ac60f5807c459d61",
-      "title": "Promise to Truth Fulfilled, Over a Century After Their Deaths",
-      "summary": "Over a century ago, three Jewish American soldiers fought valiantly on the war-torn battlefields of France and died for our nation. Their faith sustained them through the horrors of World War I and guided them to peace in eternity. Initially buried overseas, Pvt. David Latken, Cpl. Jacob Leifer and Pvt. 1st Class Benjamin P.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581708/promise-truth-fulfilled-over-century-after-their-deaths",
-      "publishedAt": "2026-12-17T17:47:16Z"
-    },
-    {
-      "id": "081d5ff74928d04f2ea14f18",
-      "title": "Clifton Park resident promoted to master sergeant in the New York Army National Guard",
-      "summary": "U.S. Army Master Sgt. Luis Tineo, a Clifton Park resident, was promoted to his current rank Dec. 13, 2026, during a ceremony at Camp Smith Training Site. His date of rank is Nov. 25, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581706/clifton-park-resident-promoted-master-sergeant-new-york-army-national-guard",
-      "publishedAt": "2026-12-17T17:20:58Z"
-    },
-    {
-      "id": "11ba2c4f8645049c6b0e5aea",
-      "title": "Sailor Lost at Sea for More Than Half a Century Laid to Rest",
-      "summary": "U.S. Coast Guard Seaman Michael Coleman finally came home to rest at Arlington National Cemetery (ANC) on Nov. 9. Coleman disappeared while on a search and rescue mission off of Key west, Florida in June of 1974. His remains were never recovered and he is presumed dead.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581705/sailor-lost-sea-more-than-half-century-laid-rest",
-      "publishedAt": "2026-12-17T17:19:02Z"
     }
   ],
   "nextPage": "page-4.json"
