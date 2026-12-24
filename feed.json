@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:30:13Z",
+  "generatedAt": "2026-12-24T18:48:41Z",
   "articles": [
+    {
+      "id": "3e2e106fad36b0e12ddee7f0",
+      "title": "Hegseth authorizes more military flights for ICE deportations",
+      "summary": "The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport \"illegal aliens\" between the U.S. and ICE's deportation hub in Honduras.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+      "publishedAt": "2026-12-24T18:20:26Z"
+    },
+    {
+      "id": "2b4ab5db881dbc11479327f2",
+      "title": "A Season of Giving, a Legacy of Opportunity: D.C. National Guard’s Ward 8 Connection Comes Full Circle",
+      "summary": "Ward 8 resident Chinyere Massey first connected with the District of Columbia National Guard as a college student seeking professional experience through the Marion S. Barry Summer Youth Employment Program (MBSYEP).",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582130/season-giving-legacy-opportunity-dc-national-guards-ward-8-connection-comes-full-circle",
+      "publishedAt": "2026-12-24T15:11:25Z"
+    },
+    {
+      "id": "191820d4fe6c6c4ddf56f714",
+      "title": "Report to Congress on U.S. Strategic Command",
+      "summary": "The following is the Dec. 14, 2026, Congressional Research Service report, U.S. Strategic Command. From the Report U.S.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/24/report-to-congress-on-u-s-strategic-command",
+      "publishedAt": "2026-12-24T13:25:07Z"
+    },
     {
       "id": "a122a70fbf7384bc5050a03b",
       "title": "Indiana National Guard generates $1.24 BILLION for Hoosier economy, IU study finds",
@@ -334,33 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
       "publishedAt": "2026-12-22T15:31:28Z"
-    },
-    {
-      "id": "c0fd4418fad521cde4a6691b",
-      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
-      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-      "publishedAt": "2026-12-22T14:42:00Z"
-    },
-    {
-      "id": "a758873b83c9cd05a09b6e97",
-      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
-      "summary": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
-      "category": "Space Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-      "publishedAt": "2026-12-22T13:42:24Z"
-    },
-    {
-      "id": "49704a88426448906e0a53bb",
-      "title": "What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue?",
-      "summary": "U.S. Africa Command sent an autonomous Cessna 208B flying more than 687 miles over Morocco to demonstrate a new option in the world of aerial medevac missions. The post What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue? appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/autonomous-cessna-medevac-africa-command/",
-      "publishedAt": "2026-12-22T13:00:00Z"
     }
   ],
   "nextPage": "pages/page-2.json"

@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:30:13Z",
+  "generatedAt": "2026-12-24T18:48:41Z",
   "articles": [
+    {
+      "id": "c0fd4418fad521cde4a6691b",
+      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+      "publishedAt": "2026-12-22T14:42:00Z"
+    },
+    {
+      "id": "a758873b83c9cd05a09b6e97",
+      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
+      "summary": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
+      "category": "Space Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+      "publishedAt": "2026-12-22T13:42:24Z"
+    },
+    {
+      "id": "49704a88426448906e0a53bb",
+      "title": "What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue?",
+      "summary": "U.S. Africa Command sent an autonomous Cessna 208B flying more than 687 miles over Morocco to demonstrate a new option in the world of aerial medevac missions. The post What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue? appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/autonomous-cessna-medevac-africa-command/",
+      "publishedAt": "2026-12-22T13:00:00Z"
+    },
     {
       "id": "dd38ac2c8185e763a5f6a448",
       "title": "US, African partners continue planning for African Lion 2027",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581882/169th-fighter-wing-makes-final-four-us-air-force-strategic-basing-decision-f-35",
       "publishedAt": "2026-12-20T01:07:54Z"
-    },
-    {
-      "id": "82e8959962f4d52d856fdc7d",
-      "title": "Davis-Monthan mourns loss of two Airmen, spouse",
-      "summary": "U.S. Air Force 1st Lt. Dillon Bronzoulis and 1st Lt. Evan Patterson, assigned to the 79th Rescue Squadron at Davis-Monthan Air Force Base, died following a multi-vehicle accident in Tucson, Arizona, Dec. 18, 2026.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581881/davis-monthan-mourns-loss-two-airmen-spouse",
-      "publishedAt": "2026-12-19T23:44:39Z"
-    },
-    {
-      "id": "027e6f9039f3f370c819e3a8",
-      "title": "U.S. Army Yuma Proving Ground commander keynotes event honoring veterans",
-      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry served as keynote speaker at Yuma’s local Wreaths Across America ceremony at Sunset Vista Cemetery on December 19, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
-      "publishedAt": "2026-12-19T21:40:00Z"
-    },
-    {
-      "id": "bdca0cc6164bd2a9d1e959d6",
-      "title": "Army air defenders return to Germany after U.S. Central Command deployment",
-      "summary": "RAMSTEIN, Germany – U.S. Army Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment, 52nd Air Defense Artillery Brigade, 10th Army Air and Missile Defense Command, began returning to Germany on Dec. 19 after completing a 10-month deployment in support of operations in the U.S. Central Command area of responsibility.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
-      "publishedAt": "2026-12-19T08:06:00Z"
     }
   ],
   "nextPage": "page-3.json"

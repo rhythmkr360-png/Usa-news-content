@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:30:13Z",
+  "generatedAt": "2026-12-24T18:48:41Z",
   "articles": [
+    {
+      "id": "82e8959962f4d52d856fdc7d",
+      "title": "Davis-Monthan mourns loss of two Airmen, spouse",
+      "summary": "U.S. Air Force 1st Lt. Dillon Bronzoulis and 1st Lt. Evan Patterson, assigned to the 79th Rescue Squadron at Davis-Monthan Air Force Base, died following a multi-vehicle accident in Tucson, Arizona, Dec. 18, 2026.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581881/davis-monthan-mourns-loss-two-airmen-spouse",
+      "publishedAt": "2026-12-19T23:44:39Z"
+    },
+    {
+      "id": "027e6f9039f3f370c819e3a8",
+      "title": "U.S. Army Yuma Proving Ground commander keynotes event honoring veterans",
+      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry served as keynote speaker at Yuma’s local Wreaths Across America ceremony at Sunset Vista Cemetery on December 19, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
+      "publishedAt": "2026-12-19T21:40:00Z"
+    },
+    {
+      "id": "bdca0cc6164bd2a9d1e959d6",
+      "title": "Army air defenders return to Germany after U.S. Central Command deployment",
+      "summary": "RAMSTEIN, Germany – U.S. Army Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment, 52nd Air Defense Artillery Brigade, 10th Army Air and Missile Defense Command, began returning to Germany on Dec. 19 after completing a 10-month deployment in support of operations in the U.S. Central Command area of responsibility.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
+      "publishedAt": "2026-12-19T08:06:00Z"
+    },
     {
       "id": "65b77d62a4acc66f31006530",
       "title": "Team Vandenberg Observes Space Force’s Seventh Birthday",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581746/beyond-kitchen-593rd-csc-tactical-field-feeding-specialists-win-usarpac-level-philip-connelly-competition",
       "publishedAt": "2026-12-17T20:48:15Z"
-    },
-    {
-      "id": "4a94bd197620abee5b3b6d68",
-      "title": "Back-to-Back Excellence: 780th MIB Career Counselors Earn Consecutive INSCOM Victories",
-      "summary": "FORT BELVOIR, Va. – Staff Sgt. Ambria T. Crooks, a career counselor with the 781st Military Intelligence Battalion (Cyber), won the Fiscal Year 2027 U.S. Army Intelligence and Security Command (INSCOM) Career Counselor of the Year Board.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581744/back-back-excellence-780th-mib-career-counselors-earn-consecutive-inscom-victories",
-      "publishedAt": "2026-12-17T20:36:44Z"
-    },
-    {
-      "id": "e1d7d0318434dbd648147f44",
-      "title": "New England District’s Nationwide Permit Team named USACE National Regulatory Team of the Year",
-      "summary": "CONCORD, Mass. – The New England District’s Nationwide Permit Project Delivery Team has been named the U.S. Army Corps of Engineers National Regulatory Team of the Year for 2026. The team received its award during the District’s holiday awards ceremony, Dec. 11, at the Concord Park headquarters in Concord.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581737/new-england-districts-nationwide-permit-team-named-usace-national-regulatory-team-year",
-      "publishedAt": "2026-12-17T20:08:15Z"
-    },
-    {
-      "id": "5c88ab865d6476e54872eb58",
-      "title": "Washington Air National Guard officer assists passengers during commercial aircraft emergency evacuation",
-      "summary": "When an American Eagle flight returned to St. Louis Lambert International Airport for an emergency evacuation Oct. 17, Washington Air National Guard Col. Rebecca Bissette drew on her military training and experience to help fellow passengers reach safety.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581731/washington-air-national-guard-officer-assists-passengers-during-commercial-aircraft-emergency-evacuation",
-      "publishedAt": "2026-12-17T20:01:22Z"
     }
   ],
   "nextPage": "page-4.json"

@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T01:30:13Z",
+  "generatedAt": "2026-12-24T18:48:41Z",
   "articles": [
+    {
+      "id": "9243a5ecbc91275127c235ad",
+      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+      "summary": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "publishedAt": "2026-12-16T17:59:53Z"
+    },
+    {
+      "id": "b098d22b207da3b844d0425a",
+      "title": "1st TSC and ARTRANS support rapid force projection with large port operation in Jordan",
+      "summary": "In coordination with 1st Theater Sustainment Command, U.S. Army Transportation Command's CENTCOM AOR branch, the 595th Transportation Surface Brigade, conducts debarkation operations on the MV Cape Kennedy at the Port of Aqaba, in Jordan.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581595/1st-tsc-and-artrans-support-rapid-force-projection-with-large-port-operation-jordan",
+      "publishedAt": "2026-12-16T17:45:40Z"
+    },
+    {
+      "id": "c36a9e1fc283b58c6a634fe7",
+      "title": "USACE, partners work to improve flash flood safety in Utah's canyons",
+      "summary": "Members of the U.S. Army Corps of Engineers Sacramento District joined Utah partner agencies in Moab this October to assess flash flood risks and develop safety signage for vulnerable local trails.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581591/usace-partners-work-improve-flash-flood-safety-utahs-canyons",
+      "publishedAt": "2026-12-16T17:44:22Z"
+    },
     {
       "id": "726e9f7d4a20cad375405429",
       "title": "USAMU Soldiers, Veteran Help Team USA Earn 35 Medals and Eight Olympic Quotas at Championship of the Americas",
@@ -307,42 +334,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
       "publishedAt": "2026-12-14T19:00:33Z"
-    },
-    {
-      "id": "c6d6e1482b013f2458ca0c6a",
-      "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
-      "summary": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy’s repair and maintenance capacity.",
-      "category": "Navy",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
-      "publishedAt": "2026-12-14T17:16:49Z"
-    },
-    {
-      "id": "8fde3441097964d6eed80443",
-      "title": "The Pentagon’s next base needs more than land",
-      "summary": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
-      "publishedAt": "2026-12-14T17:09:57Z"
-    },
-    {
-      "id": "283fdfe38e1d1b0e535a67f6",
-      "title": "Buzz off: US Army wants uniforms to repel insects",
-      "summary": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
-      "publishedAt": "2026-12-14T15:56:37Z"
-    },
-    {
-      "id": "a2e38b4bbb445bd2bc859ebb",
-      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-      "summary": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
-      "publishedAt": "2026-12-14T11:34:35Z"
     }
   ]
 }
