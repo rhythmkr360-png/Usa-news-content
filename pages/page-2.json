@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T10:40:31Z",
+  "generatedAt": "2026-12-25T18:44:59Z",
   "articles": [
+    {
+      "id": "4d7338a1324ec684350118ab",
+      "title": "From training to reality: Tennessee National Guard medic renders aid in Memphis",
+      "summary": "Tennessee Army National Guard Spc. William Fite applied his combat medic training to render emergency medical aid to three shooting victims in Memphis, Tennessee, Dec. 20, 2026, while supporting the Memphis Safe Task Force.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582020/training-reality-tennessee-national-guard-medic-renders-aid-memphis",
+      "publishedAt": "2026-12-22T17:20:44Z"
+    },
     {
       "id": "6c02a60ea088ad2e2b4a7099",
       "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581885/peace-through-strength-people-and-capabilities-behind-us-vietnam-partnership",
       "publishedAt": "2026-12-21T01:37:57Z"
-    },
-    {
-      "id": "13abd3e92e981f01475dd4e5",
-      "title": "Picatinny Arsenal lays 186 wreaths in expanded tribute to the fallen",
-      "summary": "PICATINNY ARSENAL, N.J. - U.S. Army Garrison Picatinny Arsenal officials, along with the assistance of the Picatinny Arsenal Historical Society (PAHS) and community volunteers, conducted a wreath laying ceremony Dec. 17 in coordination with the nation’s annual Wreaths Across America observances.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581883/picatinny-arsenal-lays-186-wreaths-expanded-tribute-fallen",
-      "publishedAt": "2026-12-20T13:42:21Z"
     }
   ],
   "nextPage": "page-3.json"

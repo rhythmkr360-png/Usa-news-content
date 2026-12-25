@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T10:40:31Z",
+  "generatedAt": "2026-12-25T18:44:59Z",
   "articles": [
+    {
+      "id": "a3b0285c95073e01bab76568",
+      "title": "Cadet Command Hosts 2026 NCO of the Year Competition at Fort Knox",
+      "summary": "Selected from across the country, nine noncommissioned officers gathered at Fort Knox, Kentucky, Dec. 8-11, to compete for the title of U.S. Army Cadet Command NCO of the Year.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581749/cadet-command-hosts-2026-nco-year-competition-fort-knox",
+      "publishedAt": "2026-12-17T21:02:54Z"
+    },
     {
       "id": "5fde32b16c3b0d5287139e89",
       "title": "Beyond the Kitchen: 593rd CSC Tactical Field Feeding Specialists Win USARPAC-Level Philip A. Connelly Competition",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581610/83rd-cssb-transfers-authority-835th-cssb-poland",
       "publishedAt": "2026-12-16T18:30:20Z"
-    },
-    {
-      "id": "b46cff6e041facfad2b2c1f0",
-      "title": "US Army sends crewless cargo ship on 90-day logistics trial",
-      "summary": "The Army sent a cargo ship out to sea without a single crew member on board for a 90-day trial between the continental US and Caribbean and Central American ports.",
-      "category": "Army",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
-      "publishedAt": "2026-12-16T18:19:22Z"
     }
   ],
   "nextPage": "page-5.json"

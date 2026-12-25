@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T10:40:31Z",
+  "generatedAt": "2026-12-25T18:44:59Z",
   "articles": [
+    {
+      "id": "13abd3e92e981f01475dd4e5",
+      "title": "Picatinny Arsenal lays 186 wreaths in expanded tribute to the fallen",
+      "summary": "PICATINNY ARSENAL, N.J. - U.S. Army Garrison Picatinny Arsenal officials, along with the assistance of the Picatinny Arsenal Historical Society (PAHS) and community volunteers, conducted a wreath laying ceremony Dec. 17 in coordination with the nation’s annual Wreaths Across America observances.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581883/picatinny-arsenal-lays-186-wreaths-expanded-tribute-fallen",
+      "publishedAt": "2026-12-20T13:42:21Z"
+    },
     {
       "id": "4aaa36726ff43226e212509f",
       "title": "169th Fighter Wing makes final four in U.S. Air Force strategic basing decision for the F-35",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581751/new-england-district-regulator-zachary-normile-honored-with-prestigious-steel-de-fleury-medal",
       "publishedAt": "2026-12-17T21:18:48Z"
-    },
-    {
-      "id": "a3b0285c95073e01bab76568",
-      "title": "Cadet Command Hosts 2026 NCO of the Year Competition at Fort Knox",
-      "summary": "Selected from across the country, nine noncommissioned officers gathered at Fort Knox, Kentucky, Dec. 8-11, to compete for the title of U.S. Army Cadet Command NCO of the Year.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581749/cadet-command-hosts-2026-nco-year-competition-fort-knox",
-      "publishedAt": "2026-12-17T21:02:54Z"
     }
   ],
   "nextPage": "page-4.json"
