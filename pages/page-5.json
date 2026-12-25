@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T18:48:41Z",
+  "generatedAt": "2026-12-25T01:22:31Z",
   "articles": [
+    {
+      "id": "b1e4ea070f923bf03689ae62",
+      "title": "Where history lives: Comanche elders honor ancestors, strengthen connections at Fort Sill",
+      "summary": "Comanche Nation elders visited Fort Sill to honor their ancestors, reconnect with their cultural heritage and share knowledge across generations.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581598/history-lives-comanche-elders-honor-ancestors-strengthen-connections-fort-sill",
+      "publishedAt": "2026-12-16T18:00:51Z"
+    },
     {
       "id": "9243a5ecbc91275127c235ad",
       "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
@@ -244,96 +253,6 @@
       "sourceName": "NewsBreak: Local News & Alerts",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNWTl6YXN2SlhPZlhDaFhOOGpHR0pYREdkNWlWR092RVpQeWIxemJibVV2dDdRTDdpX0RiMWtRNmlYQnRJUVl2Vk1naFdBa0NoSHVVLWZyOTljOEpTejc0dFhBM2Z0TVh2RVVtYnFWRFFOX09xczNOUG4xSWVWMHVkYWdrMlpBd2ZObFVfODZWbFk4Qm5hQ2p4aWpTWkJpRDNvWU0tMmwwQ2ozZWw5ZHJIWlViWHQtczRtWkgtVE9SdDZpY1VqNFZ5SkVETTg1WXAxUEdRMzdLbVZoNzUxaHpOT1dDY2sxUTNTQXF3RVQ5LUZQcTVDZ25zSmhWTnk5ejZaZXNWS2hocE5KU1pBZnFBOXBrQUFKQWtJNmFDZ1NqVnE1SXdEanNzNC14YVlRd1VsVjg5aXBxYkZranZhOVhweVNMaW5EWGFhSzhseWVnR2hqV25jSGNNS3ZyQXdhM1haTXpyQkthb0NRa2lBeWpueU5mYmtSUmpvSHBjcGxOdmxRSWR4SlBCaGZBaWRQX1Vqc25ScGFONjhDMkVSYnpLVHJfUm5WNWFDaGl5VDFFOF9SRWRVc1N3M2lR?oc=5",
       "publishedAt": "2026-12-15T02:33:02Z"
-    },
-    {
-      "id": "a9c06a5b456385215555f275",
-      "title": "The Devils Never Left: 1st Special Forces Group (Airborne) celebrates Menton Week 2026",
-      "summary": "Before there was a First Group, there was a First Special Service Force (FSSF), and neither is known for doing things the conventional way. Long before earning the nickname the “Devil's Brigade,” the FSSF formed as a bination unit of American and Canadian volunteer Soldiers to perform the Allied Forces most daring missions of World War II.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581456/devils-never-left-1st-special-forces-group-airborne-celebrates-menton-week-2026",
-      "publishedAt": "2026-12-15T00:42:29Z"
-    },
-    {
-      "id": "09f97be6079c6b650c0373c2",
-      "title": "CNFJ/RJ Celebrates 100 Years of Headquarters Heritage at Japan Airport",
-      "summary": "TOKYO – Commander, U.S. Naval Forces Japan/Navy Region Japan (CNFJ/RJ) participated in a Japanese Heritage display at Haneda Airport Terminal 2 from Dec. 11-13, 2026, celebrating the 100th anniversary of the completion of CNFJ/RJ Headquarters Building C-1 on board Fleet Activities Yokosuka.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581453/cnfj-rj-celebrates-100-years-headquarters-heritage-japan-airport",
-      "publishedAt": "2026-12-14T23:44:39Z"
-    },
-    {
-      "id": "a213a4de1f3fb1444e515fb2",
-      "title": "NORAD TO CONDUCT LONG-PLANNED AIR DEFENSE EXERCISE IN NATIONAL CAPITAL REGION",
-      "summary": "The North American Aerospace Defense Command (NORAD) will conduct Exercise FALCON VIRGO, a long-planned monthly live-fly air defense exercise on Dec.16, 2026, between midnight and 2 a.m. EST in the National Capital Region.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581452/norad-conduct-long-planned-air-defense-exercise-national-capital-region",
-      "publishedAt": "2026-12-14T23:35:16Z"
-    },
-    {
-      "id": "36da0d9e71e232c05ec1e191",
-      "title": "U.S. Army Central & Third Army Hosts Community Open House",
-      "summary": "U.S. Army Central & Third Army welcomed local and state community officials and partners during an open house on Saturday, Dec. 12, highlighting the relationship between “Patton’s Own” and the Sumter community.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581439/us-army-central-third-army-hosts-community-open-house",
-      "publishedAt": "2026-12-14T22:52:31Z"
-    },
-    {
-      "id": "c0829c9f5e587e5a973a4363",
-      "title": "The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working",
-      "summary": "A Government Accountability Office report found that the Pentagon has few concrete objectives in its southern border mission and fewer metrics to gauge its progress towards achieving them. The post The Pentagon sent thousands of troops to the southern border. It doesn’t know if the mission is working appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/military-southern-border-mission-success/",
-      "publishedAt": "2026-12-14T22:38:52Z"
-    },
-    {
-      "id": "f551545803344542b2fbe9c7",
-      "title": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumes responsibility for Alpha Company 119th Division Sustainment Support Battalion",
-      "summary": "New York Army National Guard 1st Sgt. Pedro Quinones, a Henrietta resident, assumed responsibility as the senior enlisted leader for Alpha Company, 119th Division Sustainment Support Battalion, during a Dec. 12 ceremony at the Staten Island Armory.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581448/new-york-army-national-guard-1st-sgt-pedro-quinones-henrietta-resident-assumes-responsibility-alpha-company-119th-division-sustainment",
-      "publishedAt": "2026-12-14T22:37:24Z"
-    },
-    {
-      "id": "23d0587749206bc2ed9e9990",
-      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
-      "summary": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
-      "category": "Air Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
-      "publishedAt": "2026-12-14T21:58:25Z"
-    },
-    {
-      "id": "349f69f82954e3c86e1e52af",
-      "title": "Maxwell first sergeant receives Bronze Star for deployed service",
-      "summary": "U.S. Air Force Master Sgt. Scott E. Brakefield received the Bronze Star Medal during a presentation at Maxwell Air Force Base, Alabama, Dec. 8, 2026, for meritorious achievement while deployed to the U.S. Central Command area of responsibility.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581440/maxwell-first-sergeant-receives-bronze-star-deployed-service",
-      "publishedAt": "2026-12-14T21:09:21Z"
-    },
-    {
-      "id": "082cc112337920f07b38387d",
-      "title": "TACOM teammate spotlight: Lloyd Burns, award-winning auditor and athlete",
-      "summary": "In the gym and at the office, Lloyd Burns maximizes efficiency and tries to “keep the small problems small.” It’s an approach that led to a silver medal at the 2026 Adaptive CrossFit Games and one of the Army’s top risk management honors. In October, Burns received the Superior Risk Management and Internal Control Program Support Award.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581435/tacom-teammate-spotlight-lloyd-burns-award-winning-auditor-and-athlete",
-      "publishedAt": "2026-12-14T20:30:55Z"
-    },
-    {
-      "id": "8dab79e6cf44747f8f78e831",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
-      "publishedAt": "2026-12-14T19:00:33Z"
     }
   ]
 }

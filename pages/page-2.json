@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T18:48:41Z",
+  "generatedAt": "2026-12-25T01:22:31Z",
   "articles": [
+    {
+      "id": "6c02a60ea088ad2e2b4a7099",
+      "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
+      "summary": "The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
+      "publishedAt": "2026-12-22T15:31:28Z"
+    },
     {
       "id": "c0fd4418fad521cde4a6691b",
       "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581883/picatinny-arsenal-lays-186-wreaths-expanded-tribute-fallen",
       "publishedAt": "2026-12-20T13:42:21Z"
-    },
-    {
-      "id": "4aaa36726ff43226e212509f",
-      "title": "169th Fighter Wing makes final four in U.S. Air Force strategic basing decision for the F-35",
-      "summary": "The U.S. Air Force announced this week that McEntire Joint National Guard Base, home of the South Carolina Air National Guard’s 169th Fighter Wing, is one of four Air National Guard locations under consideration in the next strategic basing decision for the F-35A Lightning II.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581882/169th-fighter-wing-makes-final-four-us-air-force-strategic-basing-decision-f-35",
-      "publishedAt": "2026-12-20T01:07:54Z"
     }
   ],
   "nextPage": "page-3.json"

@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T18:48:41Z",
+  "generatedAt": "2026-12-25T01:22:31Z",
   "articles": [
+    {
+      "id": "4aaa36726ff43226e212509f",
+      "title": "169th Fighter Wing makes final four in U.S. Air Force strategic basing decision for the F-35",
+      "summary": "The U.S. Air Force announced this week that McEntire Joint National Guard Base, home of the South Carolina Air National Guard’s 169th Fighter Wing, is one of four Air National Guard locations under consideration in the next strategic basing decision for the F-35A Lightning II.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581882/169th-fighter-wing-makes-final-four-us-air-force-strategic-basing-decision-f-35",
+      "publishedAt": "2026-12-20T01:07:54Z"
+    },
     {
       "id": "82e8959962f4d52d856fdc7d",
       "title": "Davis-Monthan mourns loss of two Airmen, spouse",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581749/cadet-command-hosts-2026-nco-year-competition-fort-knox",
       "publishedAt": "2026-12-17T21:02:54Z"
-    },
-    {
-      "id": "5fde32b16c3b0d5287139e89",
-      "title": "Beyond the Kitchen: 593rd CSC Tactical Field Feeding Specialists Win USARPAC-Level Philip A. Connelly Competition",
-      "summary": "Tactical field feeding specialists assigned to the 593rd Corps Sustainment Command won the Philip A. Connelly Competition at the USARPAC level in Sept. 29, 2026. They were tested on establishing a field feeding site, featuring an assault kitchen, multi-kitchen trailer, and food sanitation center.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581746/beyond-kitchen-593rd-csc-tactical-field-feeding-specialists-win-usarpac-level-philip-connelly-competition",
-      "publishedAt": "2026-12-17T20:48:15Z"
     }
   ],
   "nextPage": "page-4.json"

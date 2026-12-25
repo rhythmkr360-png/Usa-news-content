@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T18:48:41Z",
+  "generatedAt": "2026-12-25T01:22:31Z",
   "articles": [
+    {
+      "id": "7feea659d91db391cd0c297e",
+      "title": "Pentagon Taps Warfare Center’s Directed Energy Team to Lead Logistics, Engineering for Joint Laser Weapon System",
+      "summary": "Directed energy experts at Naval Surface Warfare Center, Port Hueneme Division (NSWC PHD) in California have taken on key roles in a Department of War initiative to deliver new high-energy lasers for all branches of the military.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582132/pentagon-taps-warfare-centers-directed-energy-team-lead-logistics-engineering-joint-laser-weapon-system",
+      "publishedAt": "2026-12-24T19:30:43Z"
+    },
     {
       "id": "3e2e106fad36b0e12ddee7f0",
       "title": "Hegseth authorizes more military flights for ICE deportations",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582020/training-reality-tennessee-national-guard-medic-renders-aid-memphis",
       "publishedAt": "2026-12-22T17:20:44Z"
-    },
-    {
-      "id": "6c02a60ea088ad2e2b4a7099",
-      "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
-      "summary": "The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
-      "publishedAt": "2026-12-22T15:31:28Z"
     }
   ],
   "nextPage": "pages/page-2.json"
