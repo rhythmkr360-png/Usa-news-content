@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T01:14:23Z",
+  "generatedAt": "2026-12-26T10:07:31Z",
   "articles": [
     {
       "id": "b46cff6e041facfad2b2c1f0",
@@ -91,33 +91,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581553/183-years-experience-walks-out-door-usag-ansbach-honors-retiring-local-national-employees",
       "publishedAt": "2026-12-16T11:30:10Z"
-    },
-    {
-      "id": "18682738ed7622d00b536b3f",
-      "title": "JASDF maintainers experience 13th AMU operations from roll call to recovery",
-      "summary": "Weapons airmen from the Japan Air Self-Defense Force’s 3rd Air Wing armament maintenance squadron spent two days working alongside U.S. Air Force Airmen assigned to the 13th Aircraft Maintenance Unit at Misawa Air Base, Japan, Dec. 16-17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581547/jasdf-maintainers-experience-13th-amu-operations-roll-call-recovery",
-      "publishedAt": "2026-12-16T04:35:52Z"
-    },
-    {
-      "id": "1b1316563d8eaee0c3ea2b00",
-      "title": "Appreciation, Connection and Teamwork",
-      "summary": "Over the past year, the U.S. Army Corps of Engineers Chicago District employees have continued to deliver critical work while navigating change, transition and sustained workloads. Change can bring uncertainty and require additional effort from employees at every level.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581546/appreciation-connection-and-teamwork",
-      "publishedAt": "2026-12-16T03:42:44Z"
-    },
-    {
-      "id": "823813419adcf01578271100",
-      "title": "When the body comes home, but the mind stays",
-      "summary": "U.S. Air Force Senior Airman Travis Knauss, an aerial photographer assigned to the 1st Combat Camera Squadron, shares his experience navigating the psychological challenges of documenting and experiencing an active conflict.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581545/body-comes-home-but-mind-stays",
-      "publishedAt": "2026-12-16T02:38:13Z"
     }
   ]
 }
