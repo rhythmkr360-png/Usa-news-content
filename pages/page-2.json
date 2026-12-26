@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T17:41:47Z",
+  "generatedAt": "2026-12-26T21:55:16Z",
   "articles": [
+    {
+      "id": "cc1c47fceac801a5d716f5d7",
+      "title": "U.S. Marine Creates GY6Lift App To Mitigate Drunk Driving",
+      "summary": "SEYMOUR JOHNSON AIR FORCE BASE, N.C. – In the military, “got your six” is a way to let your fellow service members know that you have their back. Driven by the simple motto to “take care of your own,” one active-duty Marine is proving that promise extends far past the field and directly onto your iPhone screen.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582028/us-marine-creates-gy6lift-app-mitigate-drunk-driving",
+      "publishedAt": "2026-12-22T17:45:21Z"
+    },
     {
       "id": "ae59a69c7cfd9b37c51476f0",
       "title": "Rooted in service: Natick’s Trees for Soldiers continues to grow",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581888/quiet-tribute-indiana-chaplain-honors-late-husband-who-inspired-her-national-guard-service",
       "publishedAt": "2026-12-21T04:21:41Z"
-    },
-    {
-      "id": "2ad65dab5cad1b16723acd22",
-      "title": "Echo Battery, 6-52 ADA, 35th ADA BDE and ROK 122nd Mechanized Infantry BN Soldiers Deliver Holiday Cheer to Pocheon Orphanage",
-      "summary": "U.S. Army Soldiers assigned to Echo Battery, 6th Battalion, 52nd Air Defense Artillery Regiment, 35th Air Defense Artillery Brigade, join Republic of Korea Army Soldiers from the 122nd Mechanized Infantry Battalion for a Christmas celebration at Pocheon Dream Village Orphanage, Republic of Korea, Dec. 12, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581886/echo-battery-6-52-ada-35th-ada-bde-and-rok-122nd-mechanized-infantry-bn-soldiers-deliver-holiday-cheer-pocheon",
-      "publishedAt": "2026-12-21T02:25:59Z"
     }
   ],
   "nextPage": "page-3.json"

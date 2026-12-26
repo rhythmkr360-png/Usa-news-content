@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T17:41:47Z",
+  "generatedAt": "2026-12-26T21:55:16Z",
   "articles": [
+    {
+      "id": "97c68485fde53e106342a0f1",
+      "title": "Planes, trains, buses, automobiles - CASCOM AIT Soldiers head home for the holidays",
+      "summary": "Whether by plane, train, bus or automobile, the air was filled with excitement as Soldiers attending training at U.S. Army Combined Arms Support Command (CASCOM) schools, Fort Lee, Va., headed home on holiday block Dec. 17 and 18.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581759/planes-trains-buses-automobiles-cascom-ait-soldiers-head-home-holidays",
+      "publishedAt": "2026-12-17T22:16:35Z"
+    },
     {
       "id": "b7bcae73f5517335faf2e955",
       "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
@@ -271,97 +280,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
       "publishedAt": "2026-12-16T22:02:32Z"
-    },
-    {
-      "id": "ae934cfea92b4cd95703a8ca",
-      "title": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, assumes responsibility for 1569th Medium Truck Company",
-      "summary": "New York Army National Guard 1st Sgt. Marcos Ozuna, a Bronx native, took over as top enlisted leader for the 1569th Medium Truck Company during a Dec. 12 ceremony at the Armed Forces Reserve Center.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581631/new-york-army-national-guard-1st-sgt-marcos-ozuna-bronx-native-assumes-responsibility-1569th-medium-truck-company",
-      "publishedAt": "2026-12-16T21:28:29Z"
-    },
-    {
-      "id": "72ea1d1acfadb97fc4317c98",
-      "title": "Unconventional challenges put chemical Soldiers to the test",
-      "summary": "More than 100 Soldiers from across the United States gathered at Fort Hood, Texas, Dec. 9, 2026, for the 48th Chemical Brigade’s Spartan Crucible 27.1. The exercise combined tactical assessments with unconventional team-building challenges, including constructing and racing improvised chariots with limited resources.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581623/unconventional-challenges-put-chemical-soldiers-test",
-      "publishedAt": "2026-12-16T21:08:35Z"
-    },
-    {
-      "id": "86ff80981b2b88f849c99cb5",
-      "title": "From Critical Infrastructure to the Digital Battlefield: INL and ARCYBER Launch New Intelligence Training Capability",
-      "summary": "Idaho National Laboratory (INL), in partnership with U.S. Army Cyber Command (ARCYBER), and the ARCYBER Foundry Program[SG1.1][MF1.2], has developed and pilotedare offering a first-of-its-kind course to prepare Army intelligence and cyber operations professionals to support operational technology (OT) and industrial control system (ICS)…",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581624/critical-infrastructure-digital-battlefield-inl-and-arcyber-launch-new-intelligence-training-capability",
-      "publishedAt": "2026-12-16T20:34:13Z"
-    },
-    {
-      "id": "9dd865c9935389a96c67b61e",
-      "title": "NH National Guard, State Employees' Association partner for Operation Santa Claus",
-      "summary": "New Hampshire National Guardsmen and state employees teamed up to load and haul thousands of donated Christmas gifts out of the state military reservation in Concord Dec. 16, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581618/nh-national-guard-state-employees-association-partner-operation-santa-claus",
-      "publishedAt": "2026-12-16T20:25:03Z"
-    },
-    {
-      "id": "5e88f4eab38210b386877108",
-      "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-      "summary": "Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8.\"",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-      "publishedAt": "2026-12-16T20:10:17Z"
-    },
-    {
-      "id": "322657c33c995d00bcafce18",
-      "title": "Army deserter sentenced to more than nine years in prison for child pornography during court-martial at Fort Leonard Wood",
-      "summary": "FORT LEONARD WOOD, Mo. – A Soldier who fled to the United Kingdom to avoid prosecution pleaded guilty to child pornography crimes at the conclusion of his court-martial Dec. 10 at the Fort Leonard Wood courtroom. Pvt. Oliver E. Board, 33, a combat medic assigned to the U.S.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581620/army-deserter-sentenced-more-than-nine-years-prison-child-pornography-during-court-martial-fort-leonard-wood",
-      "publishedAt": "2026-12-16T19:54:40Z"
-    },
-    {
-      "id": "3a35154ab0914ba0938b0608",
-      "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
-      "summary": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
-      "category": "Air Force",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
-      "publishedAt": "2026-12-16T19:50:00Z"
-    },
-    {
-      "id": "2a58b350641e0f6d7bb2b7e2",
-      "title": "Charleston Honors Veterans During Annual Veterans Day Parade",
-      "summary": "Veterans, military families and community members gathered in downtown Charleston or the city's annual Veterans Day Parade, honoring the men and women who have served in the U.S. armed forces on Sunday, Nov. 8, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581616/charleston-honors-veterans-during-annual-veterans-day-parade",
-      "publishedAt": "2026-12-16T19:01:17Z"
-    },
-    {
-      "id": "8a12a6e08a95a1e0f35fedb3",
-      "title": "Maryland National Guard and the Office of the Under Secretary of War (Acquisitions and Sustainment) Cyber Warfare Directorate join forces to host third state of Maryland transportation sector Critical Infrastructure Cybe",
-      "summary": "More than a 100 cybersecurity and critical infrastructure leaders and experts gathered at the Technology Advancement Center in Howard County for the third state-led critical infrastructure cyber resilience workshop focused on the transportation sector, December 02-04, 2026, co-organized by the Maryland National Guard and the Office of the Under…",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581614/maryland-national-guard-and-office-under-secretary-war-acquisitions-and-sustainment-cyber-warfare-directorate-join-forces",
-      "publishedAt": "2026-12-16T18:49:48Z"
-    },
-    {
-      "id": "6c9041c15ee8ba1d9b02d97d",
-      "title": "From Student to Steward: A Park Ranger’s Full-Circle Journey at Albeni Falls Dam",
-      "summary": "More than a decade after U.S. Army Corps of Engineers (USACE) Park Ranger Taylor Johnson inspired fourth-grader McKinley Leslie during a classroom visit, the two now work together at Albeni Falls Dam in Oldtown, Idaho, where Johnson serves as Leslie’s supervisor.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581613/student-steward-park-rangers-full-circle-journey-albeni-falls-dam",
-      "publishedAt": "2026-12-16T18:41:15Z"
     }
-  ],
-  "nextPage": "page-5.json"
+  ]
 }

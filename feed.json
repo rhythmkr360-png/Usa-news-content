@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T17:41:47Z",
+  "generatedAt": "2026-12-26T21:55:16Z",
   "articles": [
+    {
+      "id": "3181dede52109614f4e5a4ff",
+      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+      "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "publishedAt": "2026-12-26T18:58:15Z"
+    },
     {
       "id": "61ea36cd9830e11fb30d6790",
       "title": "Iowa National Guard Soldiers complete leadership course while deployed to Europe",
@@ -352,15 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
       "publishedAt": "2026-12-22T18:00:00Z"
-    },
-    {
-      "id": "cc1c47fceac801a5d716f5d7",
-      "title": "U.S. Marine Creates GY6Lift App To Mitigate Drunk Driving",
-      "summary": "SEYMOUR JOHNSON AIR FORCE BASE, N.C. – In the military, “got your six” is a way to let your fellow service members know that you have their back. Driven by the simple motto to “take care of your own,” one active-duty Marine is proving that promise extends far past the field and directly onto your iPhone screen.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582028/us-marine-creates-gy6lift-app-mitigate-drunk-driving",
-      "publishedAt": "2026-12-22T17:45:21Z"
     }
   ],
   "nextPage": "pages/page-2.json"
