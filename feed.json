@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T10:07:31Z",
+  "generatedAt": "2026-12-26T17:41:47Z",
   "articles": [
+    {
+      "id": "61ea36cd9830e11fb30d6790",
+      "title": "Iowa National Guard Soldiers complete leadership course while deployed to Europe",
+      "summary": "Two Iowa Army National Guard Soldiers assigned to the 734th Regional Support Group completed the Basic Leader Course at the 7th Army Noncommissioned Officer Academy in Grafenwöhr, Germany, while deployed to Europe in support of Atlantic Resolve. Sgt. Conner Brooner and Sgt.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582141/iowa-national-guard-soldiers-complete-leadership-course-while-deployed-europe",
+      "publishedAt": "2026-12-26T11:07:21Z"
+    },
     {
       "id": "0916514f5d0fed2ee3cb3e1a",
       "title": "USNI News 2026 Dateline Tracker",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582028/us-marine-creates-gy6lift-app-mitigate-drunk-driving",
       "publishedAt": "2026-12-22T17:45:21Z"
-    },
-    {
-      "id": "ae59a69c7cfd9b37c51476f0",
-      "title": "Rooted in service: Natick’s Trees for Soldiers continues to grow",
-      "summary": "U.S. Army Garrison Natick partnered with Operation Service and VFW Massachusetts to distribute 200 Christmas trees to service members, veterans and their families at the third annual Trees for Soldiers giveaway Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582023/rooted-service-naticks-trees-soldiers-continues-grow",
-      "publishedAt": "2026-12-22T17:22:29Z"
     }
   ],
   "nextPage": "pages/page-2.json"

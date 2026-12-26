@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T10:07:31Z",
+  "generatedAt": "2026-12-26T17:41:47Z",
   "articles": [
+    {
+      "id": "4951a8c9d289857053f26ad0",
+      "title": "Peace through strength: The people and capabilities behind the U.S.-Vietnam partnership",
+      "summary": "American and Vietnamese service members exchanged perspectives on military capabilities, training and culture during the 2026 Vietnam International Defense Expo (VIDEX), held Dec. 10-13.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581885/peace-through-strength-people-and-capabilities-behind-us-vietnam-partnership",
+      "publishedAt": "2026-12-21T01:37:57Z"
+    },
     {
       "id": "13abd3e92e981f01475dd4e5",
       "title": "Picatinny Arsenal lays 186 wreaths in expanded tribute to the fallen",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581759/planes-trains-buses-automobiles-cascom-ait-soldiers-head-home-holidays",
       "publishedAt": "2026-12-17T22:16:35Z"
-    },
-    {
-      "id": "b7bcae73f5517335faf2e955",
-      "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
-      "summary": "CONCORD, Mass. — The U.S. Army Corps of Engineers New England District has long been defined by its mission to deliver vital engineering solutions while safeguarding critical natural resources.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581751/new-england-district-regulator-zachary-normile-honored-with-prestigious-steel-de-fleury-medal",
-      "publishedAt": "2026-12-17T21:18:48Z"
     }
   ],
   "nextPage": "page-4.json"

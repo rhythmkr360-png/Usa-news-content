@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T10:07:31Z",
+  "generatedAt": "2026-12-26T17:41:47Z",
   "articles": [
+    {
+      "id": "b7bcae73f5517335faf2e955",
+      "title": "New England District Regulator Zachary Normile honored with prestigious Steel de Fleury Medal",
+      "summary": "CONCORD, Mass. — The U.S. Army Corps of Engineers New England District has long been defined by its mission to deliver vital engineering solutions while safeguarding critical natural resources.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581751/new-england-district-regulator-zachary-normile-honored-with-prestigious-steel-de-fleury-medal",
+      "publishedAt": "2026-12-17T21:18:48Z"
+    },
     {
       "id": "a3b0285c95073e01bab76568",
       "title": "Cadet Command Hosts 2026 NCO of the Year Competition at Fort Knox",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581613/student-steward-park-rangers-full-circle-journey-albeni-falls-dam",
       "publishedAt": "2026-12-16T18:41:15Z"
-    },
-    {
-      "id": "d8f156e4e73f829a506bd536",
-      "title": "83rd CSSB Transfers Authority to 835th CSSB in Poland",
-      "summary": "Task Force Phoenix, 83rd Combat Sustainment Support Battalion, transferred authority of its mission and subordinate units to Task Force Badger, 835th CSSB, during a Dec. 4, 2026, ceremony attended by Soldiers and Polish partners.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581610/83rd-cssb-transfers-authority-835th-cssb-poland",
-      "publishedAt": "2026-12-16T18:30:20Z"
     }
   ],
   "nextPage": "page-5.json"

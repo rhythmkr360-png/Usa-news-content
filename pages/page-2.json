@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T10:07:31Z",
+  "generatedAt": "2026-12-26T17:41:47Z",
   "articles": [
+    {
+      "id": "ae59a69c7cfd9b37c51476f0",
+      "title": "Rooted in service: Natick’s Trees for Soldiers continues to grow",
+      "summary": "U.S. Army Garrison Natick partnered with Operation Service and VFW Massachusetts to distribute 200 Christmas trees to service members, veterans and their families at the third annual Trees for Soldiers giveaway Dec. 4, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582023/rooted-service-naticks-trees-soldiers-continues-grow",
+      "publishedAt": "2026-12-22T17:22:29Z"
+    },
     {
       "id": "4d7338a1324ec684350118ab",
       "title": "From training to reality: Tennessee National Guard medic renders aid in Memphis",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581886/echo-battery-6-52-ada-35th-ada-bde-and-rok-122nd-mechanized-infantry-bn-soldiers-deliver-holiday-cheer-pocheon",
       "publishedAt": "2026-12-21T02:25:59Z"
-    },
-    {
-      "id": "4951a8c9d289857053f26ad0",
-      "title": "Peace through strength: The people and capabilities behind the U.S.-Vietnam partnership",
-      "summary": "American and Vietnamese service members exchanged perspectives on military capabilities, training and culture during the 2026 Vietnam International Defense Expo (VIDEX), held Dec. 10-13.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581885/peace-through-strength-people-and-capabilities-behind-us-vietnam-partnership",
-      "publishedAt": "2026-12-21T01:37:57Z"
     }
   ],
   "nextPage": "page-3.json"
