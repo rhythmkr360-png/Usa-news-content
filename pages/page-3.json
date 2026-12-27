@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:55:16Z",
+  "generatedAt": "2026-12-27T05:51:28Z",
   "articles": [
+    {
+      "id": "0b1696e544573f37d30961c7",
+      "title": "A quiet tribute: Indiana chaplain honors late husband who inspired her National Guard service",
+      "summary": "Following the Wreaths Across America ceremony in Madison, Chaplain (Maj.) Martha Lasher brings her late husband’s favorite ceremonial horse to his headstone.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581888/quiet-tribute-indiana-chaplain-honors-late-husband-who-inspired-her-national-guard-service",
+      "publishedAt": "2026-12-21T04:21:41Z"
+    },
     {
       "id": "2ad65dab5cad1b16723acd22",
       "title": "Echo Battery, 6-52 ADA, 35th ADA BDE and ROK 122nd Mechanized Infantry BN Soldiers Deliver Holiday Cheer to Pocheon Orphanage",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581765/travis-beale-airmen-help-shape-future-contingency-contracting",
       "publishedAt": "2026-12-18T00:03:40Z"
-    },
-    {
-      "id": "fd0a7130e7deb7d8ba98d285",
-      "title": "Hawaii-based Marines advance maritime sensing through Project Dynamis",
-      "summary": "From Dec. 8-10, U.S. Marines with 3rd Marine Littoral Regiment’s Maritime Sensing Platoon successfully transmitted radar data across the Pacific from Joint Base Pearl Harbor-Hickam, Hawaii, to Marine Corps Base Camp Pendleton, California, marking the first time 3rd MLR integrated sensor data into the Project Dynamis data-flow effort.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581756/hawaii-based-marines-advance-maritime-sensing-through-project-dynamis",
-      "publishedAt": "2026-12-17T22:20:21Z"
     }
   ],
   "nextPage": "page-4.json"

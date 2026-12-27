@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:55:16Z",
+  "generatedAt": "2026-12-27T05:51:28Z",
   "articles": [
+    {
+      "id": "fd0a7130e7deb7d8ba98d285",
+      "title": "Hawaii-based Marines advance maritime sensing through Project Dynamis",
+      "summary": "From Dec. 8-10, U.S. Marines with 3rd Marine Littoral Regiment’s Maritime Sensing Platoon successfully transmitted radar data across the Pacific from Joint Base Pearl Harbor-Hickam, Hawaii, to Marine Corps Base Camp Pendleton, California, marking the first time 3rd MLR integrated sensor data into the Project Dynamis data-flow effort.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581756/hawaii-based-marines-advance-maritime-sensing-through-project-dynamis",
+      "publishedAt": "2026-12-17T22:20:21Z"
+    },
     {
       "id": "97c68485fde53e106342a0f1",
       "title": "Planes, trains, buses, automobiles - CASCOM AIT Soldiers head home for the holidays",
@@ -226,60 +235,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581661/usag-stuttgart-command-sgt-maj-tommy-snyder-ready-serve-community",
       "publishedAt": "2026-12-17T08:59:21Z"
-    },
-    {
-      "id": "b38d491d85bd655662b2a982",
-      "title": "The Indispensable Alliance: Ambassador in charge of Okinawan Affairs addresses senior U.S. military personnel",
-      "summary": "Dec 15, 2026 – U.S. Marine Corps Lt. Gen. Benjamin T. Watson, commanding general of III Marine Expeditionary Force, and Ambassador for Okinawa Affairs Masahiko Kiya, of the Ministry of Foreign Affairs, delivered remarks to approximately 250 senior U.S. military personnel stationed in Okinawa at Kadena Air Base.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581653/indispensable-alliance-ambassador-charge-okinawan-affairs-addresses-senior-us-military-personnel",
-      "publishedAt": "2026-12-17T03:55:03Z"
-    },
-    {
-      "id": "c835c14599215c4856868965",
-      "title": "11th Annual SANS Services Cup – 2027 Bragging Rights",
-      "summary": "WASHINGTON – The 11th Annual SANS Services Cup is underway in Washington, D.C. as part of SANS Cyber Defense Initiative 2026, pitting 10 U.S. Department of War teams against one another in a live, invitation-only cyber range competition at the Grand Hyatt Washington, December 16–17.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581651/11th-annual-sans-services-cup-2027-bragging-rights",
-      "publishedAt": "2026-12-17T02:46:16Z"
-    },
-    {
-      "id": "d58def8ae1526b89d9806669",
-      "title": "Yonkers Resident Promoted to Sergeant Major in the New York Army National Guard",
-      "summary": "New York Army National Guard Sgt. Maj. Annette Laffosse, a Yonkers resident, was promoted to the rank of sergeant major during a Dec. 11 ceremony at Stewart Air National Guard Base in Newburgh.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581650/yonkers-resident-promoted-sergeant-major-new-york-army-national-guard",
-      "publishedAt": "2026-12-17T01:34:13Z"
-    },
-    {
-      "id": "f40820920a773bb0cfcc4bd2",
-      "title": "Fueling the Fight: 1st MLG Food Service Marines master tactical feeding during Exercise Steel Knight 26 and W.P.T. Hill evaluation",
-      "summary": "U.S. Marines with Food Service Company, Headquarters and Service Battalion, 1st Marine Logistics Group, established a Class I Production Site in support of Exercise Steel Knight 26 at Marine Corps Base Camp Pendleton, California, Dec. 7, 2026.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581644/fueling-fight-1st-mlg-food-service-marines-master-tactical-feeding-during-exercise-steel-knight-26-and-wpt-hill-evaluation",
-      "publishedAt": "2026-12-17T00:25:41Z"
-    },
-    {
-      "id": "d7061065e53c5c4145d412ca",
-      "title": "Air Force student pilot discharged as conscientious objector to the Iran War",
-      "summary": "An advocacy group says an Air Force officer has become the first U.S. service member to successfully apply for a conscientious objector discharge since the Iran war began. The post Air Force student pilot discharged as conscientious objector to the Iran War appeared first on Task & Purpose .",
-      "category": "Air Force",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/air-force-conscientious-objector-iran-war/",
-      "publishedAt": "2026-12-16T22:57:33Z"
-    },
-    {
-      "id": "674e17efba0403681d7d2d96",
-      "title": "NC Guard 2026 Tarheel Homecoming",
-      "summary": "Over 150 retired North Carolina National Guard Soldiers and Airmen returned for a day of friendship and camaraderie at the 2026 Tarheel Homecoming held at NCNG Joint Force Headquarters in Raleigh, N.C., on Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581632/nc-guard-2026-tarheel-homecoming",
-      "publishedAt": "2026-12-16T22:02:32Z"
     }
   ]
 }

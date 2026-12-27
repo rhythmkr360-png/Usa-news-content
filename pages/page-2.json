@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:55:16Z",
+  "generatedAt": "2026-12-27T05:51:28Z",
   "articles": [
+    {
+      "id": "282ccde6a2499acf38a9a824",
+      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+      "summary": "Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy as local firms find ways to scale up to cope with rising demand.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+      "publishedAt": "2026-12-22T18:00:00Z"
+    },
     {
       "id": "cc1c47fceac801a5d716f5d7",
       "title": "U.S. Marine Creates GY6Lift App To Mitigate Drunk Driving",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
       "publishedAt": "2026-12-21T07:05:24Z"
-    },
-    {
-      "id": "0b1696e544573f37d30961c7",
-      "title": "A quiet tribute: Indiana chaplain honors late husband who inspired her National Guard service",
-      "summary": "Following the Wreaths Across America ceremony in Madison, Chaplain (Maj.) Martha Lasher brings her late husband’s favorite ceremonial horse to his headstone.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581888/quiet-tribute-indiana-chaplain-honors-late-husband-who-inspired-her-national-guard-service",
-      "publishedAt": "2026-12-21T04:21:41Z"
     }
   ],
   "nextPage": "page-3.json"

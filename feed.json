@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:55:16Z",
+  "generatedAt": "2026-12-27T05:51:28Z",
   "articles": [
     {
       "id": "3181dede52109614f4e5a4ff",
@@ -10,6 +10,15 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
       "publishedAt": "2026-12-26T18:58:15Z"
+    },
+    {
+      "id": "e97f6ecc960644b98d68baab",
+      "title": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an in",
+      "summary": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an initial $86 million, with a potenti X",
+      "category": "Defense",
+      "sourceName": "X",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12N2ozRFdxdS0wOWlBLUFYek5UNkpoZUhPdlFDNFB3VEJ4bG9kSDB1SUR2OFA0SG9FTFlUTWdObHFpQ3VfUmFEZ29RaEVjUVNLUEV3aWRoV0ZzTmlZcm00Tmc0Rm1KZDBlemxnNA?oc=5",
+      "publishedAt": "2026-12-26T13:20:00Z"
     },
     {
       "id": "61ea36cd9830e11fb30d6790",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582040/corps-engineers-city-la-crosse-partner-3-million-flood-risk-feasibility-study",
       "publishedAt": "2026-12-22T18:53:33Z"
-    },
-    {
-      "id": "282ccde6a2499acf38a9a824",
-      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
-      "summary": "Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy as local firms find ways to scale up to cope with rising demand.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-      "publishedAt": "2026-12-22T18:00:00Z"
     }
   ],
   "nextPage": "pages/page-2.json"
