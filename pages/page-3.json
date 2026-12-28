@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T19:50:04Z",
+  "generatedAt": "2026-12-28T01:13:20Z",
   "articles": [
+    {
+      "id": "64c797386178fca2f8b6ef0e",
+      "title": "USO delivers holiday cheer to single Sailors in Western Australia",
+      "summary": "Thousands of miles from family and friends, single U.S. Navy Sailors assigned to Naval Support Activity (NSA) Stirling in Western Australia received a welcome reminder of home this week as leadership delivered holiday care packages donated by the USO.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
+      "publishedAt": "2026-12-21T07:05:24Z"
+    },
     {
       "id": "0b1696e544573f37d30961c7",
       "title": "A quiet tribute: Indiana chaplain honors late husband who inspired her National Guard service",
@@ -343,25 +352,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581772/mustang-week-airman-1st-class-trejon-collins-shepherd",
       "publishedAt": "2026-12-18T01:37:15Z"
-    },
-    {
-      "id": "78d6648a6eeb8e50186cbc4b",
-      "title": "New mobile app simplifies pay access in Hawaii",
-      "summary": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii — U.S. military personnel, retirees, annuitants, and Department of War (DoW) civilian employees in Hawaii now have immediate, on-the-go access to their personal financial records following the Pentagon’s launch of a new smartphone application Dec. 15, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581769/new-mobile-app-simplifies-pay-access-hawaii",
-      "publishedAt": "2026-12-18T00:48:55Z"
-    },
-    {
-      "id": "89cafb6cb19d825c3fc7fef3",
-      "title": "Travis, Beale Airmen help shape future of contingency contracting",
-      "summary": "U.S. contracting Airmen from Travis and Beale Air Force Bases put a new Contingency Contracting Officer training curriculum to the test during an exercise at Travis AFB, Dec. 9-10, 2026, designed to strengthen expeditionary readiness and prepare Airmen for operations in austere environments.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581765/travis-beale-airmen-help-shape-future-contingency-contracting",
-      "publishedAt": "2026-12-18T00:03:40Z"
     }
-  ],
-  "nextPage": "page-4.json"
+  ]
 }

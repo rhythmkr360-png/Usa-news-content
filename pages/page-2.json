@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T19:50:04Z",
+  "generatedAt": "2026-12-28T01:13:20Z",
   "articles": [
+    {
+      "id": "9bbe2e4ceda76950eed05f2a",
+      "title": "Corps of Engineers, City of La Crosse Partner on $3 Million Flood Risk Feasibility Study",
+      "summary": "The U.S. Army Corps of Engineers, St. Paul District, and the city of La Crosse officially launched a three-year, $3 million joint feasibility study to identify long-term solutions to riverine flood risk within the city’s north side.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582040/corps-engineers-city-la-crosse-partner-3-million-flood-risk-feasibility-study",
+      "publishedAt": "2026-12-22T18:53:33Z"
+    },
     {
       "id": "282ccde6a2499acf38a9a824",
       "title": "Greenland wants prosperity payoff from US and Danish military buildup",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
       "publishedAt": "2026-12-21T07:21:54Z"
-    },
-    {
-      "id": "64c797386178fca2f8b6ef0e",
-      "title": "USO delivers holiday cheer to single Sailors in Western Australia",
-      "summary": "Thousands of miles from family and friends, single U.S. Navy Sailors assigned to Naval Support Activity (NSA) Stirling in Western Australia received a welcome reminder of home this week as leadership delivered holiday care packages donated by the USO.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
-      "publishedAt": "2026-12-21T07:05:24Z"
     }
   ],
   "nextPage": "page-3.json"
