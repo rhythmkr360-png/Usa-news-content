@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T01:13:20Z",
+  "generatedAt": "2026-12-28T11:39:13Z",
   "articles": [
+    {
+      "id": "6e0fd1df2b297ef75238f23a",
+      "title": "South Dakota National Guard Soldier Captures World Endurance Title in Texas",
+      "summary": "South Dakota Army National Guard Master Sgt. Paul Hoffman captured a world title at the 2026 DEKA FIT World Championship at the Fort Worth Convention Center, Dec. 10, before immediately returning to his hotel room to complete a paper for the U.S. Army Sergeants Major Academy.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582065/south-dakota-national-guard-soldier-captures-world-endurance-title-texas",
+      "publishedAt": "2026-12-22T20:51:21Z"
+    },
+    {
+      "id": "c841b5f7fb14f2756b6e819b",
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
+      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+      "publishedAt": "2026-12-22T20:49:26Z"
+    },
+    {
+      "id": "a4cea3d563fc96be49baf496",
+      "title": "Kentucky National Guard Celebrates Promotion of Col. Noy Boriboune",
+      "summary": "U.S. Army Col. Noy Boriboune was promoted after more than 30 years of service in the Kentucky National Guard. During the ceremony, she reflected on the mentorship, challenges and relationships that shaped her career, encouraging young Soldiers and leaders to embrace opportunities for growth, seek mentorship and remain open to constructive feedback.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582057/kentucky-national-guard-celebrates-promotion-col-noy-boriboune",
+      "publishedAt": "2026-12-22T20:11:56Z"
+    },
+    {
+      "id": "031a712ad5464109e6db4f93",
+      "title": "Hawaiʻi National Guard Concludes Operation Hoʻopauahi 2026",
+      "summary": "The Hawaiʻi National Guard (HING) has concluded Operation Hoʻopauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies across the state.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582039/hawaii-national-guard-concludes-operation-hoopauahi-2026",
+      "publishedAt": "2026-12-22T19:11:58Z"
+    },
     {
       "id": "9bbe2e4ceda76950eed05f2a",
       "title": "Corps of Engineers, City of La Crosse Partner on $3 Million Flood Risk Feasibility Study",
@@ -325,42 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
       "publishedAt": "2026-12-21T13:00:00Z"
-    },
-    {
-      "id": "5788925d4969bc119dd4f604",
-      "title": "German students, American soldiers fulfill 120 Christmas wishes through Tree of Hope",
-      "summary": "Members of the Rheinland-Pfalz Sergeant Morales Club and students from Kaiserslautern BurgGymnasium presented Christmas gifts to CJD Wolfstein during the annual Tree of Hope initiative Dec. 18, 2026, in Kaiserslautern, Germany. The initiative brought together German students and U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581893/german-students-american-soldiers-fulfill-120-christmas-wishes-through-tree-hope",
-      "publishedAt": "2026-12-21T08:57:58Z"
-    },
-    {
-      "id": "c2f7c24c92e39c841fd51cc4",
-      "title": "NAVSUP FLC Puget Sound supports USS Abraham Lincoln homeport shift",
-      "summary": "Naval Supply Systems Command (NAVSUP) Fleet Logistics Center Puget Sound (FLCPS) supported the complex homeport shift of the nuclear aircraft carrier USS Abraham Lincoln (CVN 72) to Naval Base Kitsap-Bremerton on December 12, 2026. This transition directly followed the carrier’s demanding 10-month combat deployment to the U.S.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581892/navsup-flc-puget-sound-supports-uss-abraham-lincoln-homeport-shift",
-      "publishedAt": "2026-12-21T08:36:00Z"
-    },
-    {
-      "id": "fe096a1d8c5eef207b7b11b3",
-      "title": "A wreath and kadomatsu exchange affirms U.S.-Japan ties in Yokosuka",
-      "summary": "Naval logistics partners in Yokosuka exchange holiday decorations and plan the return of a shared sporting tradition.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581890/wreath-and-kadomatsu-exchange-affirms-us-japan-ties-yokosuka",
-      "publishedAt": "2026-12-21T07:35:28Z"
-    },
-    {
-      "id": "dc44821321320618cf902d7c",
-      "title": "Boxer Amphibious Ready Group arrives in Thailand",
-      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit (MEU) arrived in Map Ta Phut and the Sattahip naval area for a scheduled port visit, Dec. 21, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
-      "publishedAt": "2026-12-21T07:21:54Z"
     }
   ],
   "nextPage": "page-3.json"

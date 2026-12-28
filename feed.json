@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T01:13:20Z",
+  "generatedAt": "2026-12-28T11:39:13Z",
   "articles": [
+    {
+      "id": "08f6b6b1fb416ab68c65b9f1",
+      "title": "Trump says US hit military targets in Cuba",
+      "summary": "President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long threatening its communist leadership.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+      "publishedAt": "2026-12-28T10:10:20Z"
+    },
+    {
+      "id": "ad7c7096eaa7c415b320ef55",
+      "title": "U.S. Army Europe and Africa Band and Chorus wows Wiesbaden; develops future of band leadership",
+      "summary": "Hundreds of people packed the Wiesbaden Kurhaus Dec. 11, in Wiesbaden, Germany, for the annual U.S. Army Garrison Wiesbaden German-American Holiday Friendship Concert featuring a performance by the U.S. Army Europe and Africa Band and Chorus.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582151/us-army-europe-and-africa-band-and-chorus-wows-wiesbaden-develops-future-band-leadership",
+      "publishedAt": "2026-12-28T08:54:19Z"
+    },
+    {
+      "id": "e9f3b297171db4628d5bde7b",
+      "title": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning. “At my direction, the United States Military and the United States Southern Command have l",
+      "summary": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
+      "category": "Defense",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjFGNE1ET3ppbVhxaVl0WDNMMHRGN2xkaE9LQmlYbzNnNllSSXFSY2xTVzRubms3SkROSHdsUWFYNTJoM2ZXbVhfQkY5VGQxNE5ZNi1pZ04xTjhPTVNJVUthbndJc1hURW5fWnNzajZnbG8zTVgxSEpacy1kU0l4V01SSUZtckhIOHhCMEV2dEw3Y0RsR1ZNOTRPWlF4MGozTnd3Tmk5WDRGaXJQeS0zN1E3WjV0SDduZFV2Q2V1ZmpISUNtUU1pak1uNVFXZlhZTmdaVFpxSDlmbHlOcUVoTQ?oc=5",
+      "publishedAt": "2026-12-28T08:23:37Z"
+    },
+    {
+      "id": "2763176c54fdc6292017e999",
+      "title": "Boxer Amphibious Ready Group departs Thailand",
+      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit completed a scheduled port visit to Map Ta Phut and the Sattahip naval district, departing the Gulf of Thailand, Dec. 26, 2026. The visit underscored the warmth and mutual trust that define the U.S.-Thai relationship.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582149/boxer-amphibious-ready-group-departs-thailand",
+      "publishedAt": "2026-12-28T02:28:43Z"
+    },
     {
       "id": "15c6d5b39fba0962f5e06e88",
       "title": "DW News. . US military activity near Cuba is raising questions. A US Navy warship has been spotted close to the Cuban coast, while reports suggest additional aircraft have been deployed to Florida. Is Washington preparin",
@@ -325,42 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582067/inaugural-data-forum-drives-interoperable-data-driven-lethal-army",
       "publishedAt": "2026-12-22T21:00:20Z"
-    },
-    {
-      "id": "6e0fd1df2b297ef75238f23a",
-      "title": "South Dakota National Guard Soldier Captures World Endurance Title in Texas",
-      "summary": "South Dakota Army National Guard Master Sgt. Paul Hoffman captured a world title at the 2026 DEKA FIT World Championship at the Fort Worth Convention Center, Dec. 10, before immediately returning to his hotel room to complete a paper for the U.S. Army Sergeants Major Academy.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582065/south-dakota-national-guard-soldier-captures-world-endurance-title-texas",
-      "publishedAt": "2026-12-22T20:51:21Z"
-    },
-    {
-      "id": "c841b5f7fb14f2756b6e819b",
-      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
-      "publishedAt": "2026-12-22T20:49:26Z"
-    },
-    {
-      "id": "a4cea3d563fc96be49baf496",
-      "title": "Kentucky National Guard Celebrates Promotion of Col. Noy Boriboune",
-      "summary": "U.S. Army Col. Noy Boriboune was promoted after more than 30 years of service in the Kentucky National Guard. During the ceremony, she reflected on the mentorship, challenges and relationships that shaped her career, encouraging young Soldiers and leaders to embrace opportunities for growth, seek mentorship and remain open to constructive feedback.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582057/kentucky-national-guard-celebrates-promotion-col-noy-boriboune",
-      "publishedAt": "2026-12-22T20:11:56Z"
-    },
-    {
-      "id": "031a712ad5464109e6db4f93",
-      "title": "Hawaiʻi National Guard Concludes Operation Hoʻopauahi 2026",
-      "summary": "The Hawaiʻi National Guard (HING) has concluded Operation Hoʻopauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies across the state.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582039/hawaii-national-guard-concludes-operation-hoopauahi-2026",
-      "publishedAt": "2026-12-22T19:11:58Z"
     }
   ],
   "nextPage": "pages/page-2.json"
