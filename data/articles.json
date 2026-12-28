@@ -1,5 +1,140 @@
 [
   {
+    "id": "691cc26c49156c7b810c6b58",
+    "title": "NMCSD becomes first Department of War facility recognized for safe use of AI in medical imaging",
+    "summary": "Artificial intelligence is playing a growing role in medical imaging nationwide, with more than 1,100 tools now authorized by the U.S. Food and Drug Administration. These tools have the potential to help care teams detect disease earlier, deliver results faster, and keep up with rising demand.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582191/nmcsd-becomes-first-department-war-facility-recognized-safe-use-ai-medical-imaging",
+    "publishedAt": "2026-12-28T21:43:12Z"
+  },
+  {
+    "id": "c70ced9fa05259e417a9f84c",
+    "title": "JTF-DC Soldier injured de-escalating fight at Benning Road Metro",
+    "summary": "WASHINGTON — A routine morning commute at Benning Road Metro Station took a sudden turn when a fight broke out just steps from the turnstiles and National Guardsmen stepped in to stop it on Dec. 18, 2026.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582187/jtf-dc-soldier-injured-de-escalating-fight-benning-road-metro",
+    "publishedAt": "2026-12-28T21:16:40Z"
+  },
+  {
+    "id": "3a6857692bc03b9081a171c9",
+    "title": "Polymarket bets placed before US strikes on Cuba, report says",
+    "summary": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+    "publishedAt": "2026-12-28T21:12:53Z"
+  },
+  {
+    "id": "281da3b9e46a5dc83c7c658a",
+    "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+    "summary": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+    "publishedAt": "2026-12-28T21:02:20Z"
+  },
+  {
+    "id": "6244dccae8cb9869b588b6f6",
+    "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+    "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+    "category": "Navy",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+    "publishedAt": "2026-12-28T18:58:42Z"
+  },
+  {
+    "id": "0ca2890e1e5e40ee6934d60b",
+    "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
+    "summary": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed Monday.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+    "publishedAt": "2026-12-28T18:29:36Z"
+  },
+  {
+    "id": "9f6734dc485b8bcf65ff0c4b",
+    "title": "Kentucky National Guard promotes Futrell to colonel at historic Fort Boone",
+    "summary": "Kentucky Army National Guard officer Joshua Futrell celebrated his promotion to colonel surrounded by family, friends and fellow Service members at historic Fort Boone in Leslie Morris Park in Frankfort, Kentucky, Nov. 25, 2026.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582176/kentucky-national-guard-promotes-futrell-colonel-historic-fort-boone",
+    "publishedAt": "2026-12-28T17:20:30Z"
+  },
+  {
+    "id": "7dd70bb163156a3d65c1dde1",
+    "title": "Midnight mission: DLA Distribution logistician keeps fast-attack submarine underway",
+    "summary": "When an emergent mechanical requirement threatened the timeline of a U.S. Navy fast-attack submarine, a dedicated, after-hours team effort by Defense Logistics Agency Distribution Susquehanna military and civilian personnel ensured the vessel remained mission-ready.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582177/midnight-mission-dla-distribution-logistician-keeps-fast-attack-submarine-underway",
+    "publishedAt": "2026-12-28T17:06:46Z"
+  },
+  {
+    "id": "95506985bf20deb8818caaca",
+    "title": "Deployed maintainers complete expeditionary KC-46 refueling boom replacement",
+    "summary": "A team of 17 U.S. Air Force maintainers recently completed a KC-46A Pegasus aircraft refueling boom assembly replacement in the U.S. Central Command area of responsibility, proving that heavy component replacements can be performed rapidly at the tactical edge.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582170/deployed-maintainers-complete-expeditionary-kc-46-refueling-boom-replacement",
+    "publishedAt": "2026-12-28T16:44:09Z"
+  },
+  {
+    "id": "50eff59ba07cea8df5c1ccd6",
+    "title": "Kentucky Army National Guard officer promoted to lieutenant colonel",
+    "summary": "U.S. Army Maj. Jacob S. Lee was promoted to lieutenant colonel during a ceremony in Mt. Washington, Ky., Dec. 4, recognizing his continued service and leadership in the Kentucky Army National Guard. Lee emphasized the importance of building relationships, earning trust and developing others, while Col.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582166/kentucky-army-national-guard-officer-promoted-lieutenant-colonel",
+    "publishedAt": "2026-12-28T15:39:04Z"
+  },
+  {
+    "id": "d895d98d752acc7d0f4baa79",
+    "title": "Trump, Hegseth post about Cuba strikes",
+    "summary": "U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
+    "publishedAt": "2026-12-28T14:49:02Z"
+  },
+  {
+    "id": "3e7cd2a46bacf0368e16662f",
+    "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
+    "summary": "This post has been updated with additional information from the White House and naval drone analysts. Four F-35s dropped stand-off munitions on unmanned system facilities at La Habana Naval Shipyard in Havana to destroy Cuban drone and missile facilities last night, according to U.S. officials.",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+    "publishedAt": "2026-12-28T14:19:43Z"
+  },
+  {
+    "id": "8e5fe021f5b72aca27178326",
+    "title": "From congressional investigations to a new drone command: 2027 preview",
+    "summary": "The Department of Defense will also weigh options for a new homeland base in 2027.",
+    "category": "Defense",
+    "sourceName": "Breaking Defense",
+    "sourceUrl": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+    "publishedAt": "2026-12-28T14:00:00Z"
+  },
+  {
+    "id": "f13398ee28891e24de03aa10",
+    "title": "Blasts heard in Havana as US strikes Cuba",
+    "summary": "The U.S. military on Monday struck what President Trump described as a drone making facility in Havana, Cuba.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
+    "publishedAt": "2026-12-28T13:44:43Z"
+  },
+  {
+    "id": "fbb6d352fc777a7e8d896dd4",
+    "title": "Pentagon’s new handbook on counter-drone tactics calls for ‘adapting faster than the adversary’",
+    "summary": "The “fundamentals” draw from years of lessons learned in the Middle East and Europe, noting the speed at which enemies can adapt their own tactics. The post Pentagon’s new handbook on counter-drone tactics calls for ‘adapting faster than the adversary’ appeared first on Task & Purpose .",
+    "category": "Defense",
+    "sourceName": "Task & Purpose",
+    "sourceUrl": "https://taskandpurpose.com/tech-tactics/pentagon-handbook-drone-defense-adaptation/",
+    "publishedAt": "2026-12-28T13:00:00Z"
+  },
+  {
     "id": "08f6b6b1fb416ab68c65b9f1",
     "title": "Trump says US hit military targets in Cuba",
     "summary": "President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long threatening its communist leadership.",
@@ -16,15 +151,6 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/582151/us-army-europe-and-africa-band-and-chorus-wows-wiesbaden-develops-future-band-leadership",
     "publishedAt": "2026-12-28T08:54:19Z"
-  },
-  {
-    "id": "e9f3b297171db4628d5bde7b",
-    "title": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning. “At my direction, the United States Military and the United States Southern Command have l",
-    "summary": "The United States has conducted a military strike on Cuba, President Donald Trump announced in the early hours of Monday morning.",
-    "category": "Defense",
-    "sourceName": "Facebook",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWjFGNE1ET3ppbVhxaVl0WDNMMHRGN2xkaE9LQmlYbzNnNllSSXFSY2xTVzRubms3SkROSHdsUWFYNTJoM2ZXbVhfQkY5VGQxNE5ZNi1pZ04xTjhPTVNJVUthbndJc1hURW5fWnNzajZnbG8zTVgxSEpacy1kU0l4V01SSUZtckhIOHhCMEV2dEw3Y0RsR1ZNOTRPWlF4MGozTnd3Tmk5WDRGaXJQeS0zN1E3WjV0SDduZFV2Q2V1ZmpISUNtUU1pak1uNVFXZlhZTmdaVFpxSDlmbHlOcUVoTQ?oc=5",
-    "publishedAt": "2026-12-28T08:23:37Z"
   },
   {
     "id": "2763176c54fdc6292017e999",
@@ -880,158 +1006,5 @@
     "sourceName": "USNI News",
     "sourceUrl": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
     "publishedAt": "2026-12-18T22:43:12Z"
-  },
-  {
-    "id": "b0175a575d5a4d13ce8f488c",
-    "title": "USSPACECOM completes APOLLO INSIGHT wargame series with fourth TTX focused on space support to transregional missile defense",
-    "summary": "U.S. Space Command held its fourth and final APOLLO INSIGHT Commercial Integration Wargame exercise of the year at the Aerospace Corporation in Colorado Springs, Colorado, on December 16, 2026.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581861/usspacecom-completes-apollo-insight-wargame-series-with-fourth-ttx-focused-space-support-transregional-missile-defense",
-    "publishedAt": "2026-12-18T21:37:15Z"
-  },
-  {
-    "id": "cbb1b8b63f8240f295f3151e",
-    "title": "Wisconsin Challenge Academy cadets assist Fort McCoy with training area cleanup, resource stewardship",
-    "summary": "Wisconsin Challenge Academy Class 57 cadets assisted U.S. Army Garrison-Fort McCoy with cleanup efforts at two former forward operating base training locations in early December, helping prepare the areas for future restoration and rehabilitation.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581854/wisconsin-challenge-academy-cadets-assist-fort-mccoy-with-training-area-cleanup-resource-stewardship",
-    "publishedAt": "2026-12-18T20:33:57Z"
-  },
-  {
-    "id": "4e0f8a334638cc621e7ba3de",
-    "title": "Five Latin America and Caribbean District team members earn the de Fleury Medal",
-    "summary": "The U.S. Army Corps of Engineers (USACE) Latin America and Caribbean District has awarded the Steel de Fleury Medal to five team members whose service, professionalism, leadership and technical mastery have strengthened the district's mission. During the award ceremony, Lt. Col.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581850/five-latin-america-and-caribbean-district-team-members-earn-de-fleury-medal",
-    "publishedAt": "2026-12-18T20:23:16Z"
-  },
-  {
-    "id": "3e0eedcb85fced29d9e0885d",
-    "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
-    "summary": "The U.S. Army will oversee a Medium Unmanned Surface Vessel for a 90-day maritime logistics test between ports in the Caribbean, the service announced this week. Saronic’s Marauder MUSV departed the Port of Charleston on Tuesday for the maritime sustainment mission in the Army’s most intensive at-sea sustainment demonstration to date.",
-    "category": "Army",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
-    "publishedAt": "2026-12-18T19:50:53Z"
-  },
-  {
-    "id": "58d4b92a214a317c305d0eb3",
-    "title": "Army base ‘purges’ gun registry to comply with new Pentagon rules allowing personal firearms",
-    "summary": "The notice for Fort Leavenworth, Kansas, follows new Pentagon rules for carrying, storing, and transporting personally owned guns on base. The post Army base ‘purges’ gun registry to comply with new Pentagon rules allowing personal firearms appeared first on Task & Purpose .",
-    "category": "Army",
-    "sourceName": "Task & Purpose",
-    "sourceUrl": "https://taskandpurpose.com/news/army-base-gun-registry-pentagon-rule/",
-    "publishedAt": "2026-12-18T19:25:47Z"
-  },
-  {
-    "id": "3915965525b0b59cd70d2510",
-    "title": "Building the Roofs and Partnership: 526th Engineer Construction Company complete construction on Salamanca school",
-    "summary": "U.S. Army Soldiers assigned to the 526th Engineer Construction Company, 92nd Engineer Battalion, 3rd Infantry Division completed roof construction at Primaria Daniel Centeno Villarreal school in Salamanca, Panama, Dec. 16, 2026, improving facilities for students, teachers and the surrounding community.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581842/building-roofs-and-partnership-526th-engineer-construction-company-complete-construction-salamanca-school",
-    "publishedAt": "2026-12-18T19:19:58Z"
-  },
-  {
-    "id": "9fee5646fb095e97dae09cae",
-    "title": "United States Naval Academy Midshipmen Put Strategy to the Test at Wargaming Showcase",
-    "summary": "U.S. Naval Academy midshipmen put their historical research, strategic decision-making, and operational planning skills to the test during the Historical Wargaming Showcase in Annapolis, Md., Dec. 14, 2026.",
-    "category": "Navy",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581841/united-states-naval-academy-midshipmen-put-strategy-test-wargaming-showcase",
-    "publishedAt": "2026-12-18T19:18:08Z"
-  },
-  {
-    "id": "737bae7cf21d7ec93b7651bb",
-    "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
-    "summary": "The future USS Arkansas (SSN-800) delivered to the U.S. Navy on Friday, three years behind its original delivery schedule, according to Navy documents. HII’s Newport News Shipbuilding division in Virginia handed over the newest attack sub. The delivery follows builder’s trials earlier this month.",
-    "category": "Navy",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
-    "publishedAt": "2026-12-18T18:46:45Z"
-  },
-  {
-    "id": "38d5512e8a284e3989dc4f48",
-    "title": "627 SFS & AFOSI Detachment 305 host Hustler 6 Memorial Ruck",
-    "summary": "The 627th Security Forces Squadron and U.S. Air Force Office of Special Investigations Detachment 305 hosted a Hustler 6 Memorial Ruck on Joint Base Lewis-McChord, Washington, Dec. 18, 2026.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581833/627-sfs-afosi-detachment-305-host-hustler-6-memorial-ruck",
-    "publishedAt": "2026-12-18T18:43:35Z"
-  },
-  {
-    "id": "467c6cde372ea82a56ce1bca",
-    "title": "Ryan Ellis Drives U.S. Naval Academy Racing No. 02 Car in NASCAR’s MillerTech Battery 250 at Pocono Raceway, June 13",
-    "summary": "Young's Motorsports driver Ryan Ellis represented the U.S. Naval Academy behind the wheel of the Navy Racing No. 02 car at Pocono Raceway. Midshipmen at the race connected with professional engineers and saw firsthand how the teamwork and technical skills behind motorsports mirror those of military service.",
-    "category": "Navy",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581832/ryan-ellis-drives-us-naval-academy-racing-no-02-car-nascars-millertech-battery-250-pocono-raceway-june-13",
-    "publishedAt": "2026-12-18T18:36:08Z"
-  },
-  {
-    "id": "3afad9f7555d48f78422fddb",
-    "title": "Grissom Marines Distribute Over 16,000 Toys in 2026 Toys for Tots Campaign",
-    "summary": "U.S. Marine Corps reservists based at Grissom Air Reserve Base ended another successful Toys for Tots campaign this December, distributing 16,594 toys to assist more than 1,376 families across North Central Indiana.",
-    "category": "Marine Corps",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581822/grissom-marines-distribute-over-16000-toys-2026-toys-tots-campaign",
-    "publishedAt": "2026-12-18T18:34:46Z"
-  },
-  {
-    "id": "8964d648776945af6d2e0206",
-    "title": "Stony Point resident promoted to lieutenant colonel in the New York Army National Guard",
-    "summary": "U.S. Army Lt. Col. James Jean-Baptiste, a Stony Point resident, was promoted on Dec. 13, 2026, during a ceremony at Camp Smith Training Site.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581831/stony-point-resident-promoted-lieutenant-colonel-new-york-army-national-guard",
-    "publishedAt": "2026-12-18T18:22:55Z"
-  },
-  {
-    "id": "aaaeff0ffa49dcbfa62fdff1",
-    "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
-    "summary": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week. In Yokosuka, Japan U.S. Navy ships returned to their homeport of Commander Fleet Activities Yokosuka (CFAY) this week following patrols to the Middle East.",
-    "category": "Defense",
-    "sourceName": "USNI News",
-    "sourceUrl": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
-    "publishedAt": "2026-12-18T17:33:02Z"
-  },
-  {
-    "id": "9d6699d52df39984a6ddc41b",
-    "title": "Army researchers pioneer design for future energy-efficient AI chips on the battlefield",
-    "summary": "Researchers at the U.S. Army Combat Capabilities Development Command, known as DEVCOM, Army Research Laboratory collaborated with the University of Maryland and Sandia National Laboratories to design, fabricate and assess DEVCOM ARL’s first electrochemical random-access memory devices, known as ECRAM.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581821/army-researchers-pioneer-design-future-energy-efficient-ai-chips-battlefield",
-    "publishedAt": "2026-12-18T16:59:56Z"
-  },
-  {
-    "id": "885e5c33de6718922840ba39",
-    "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
-    "summary": "Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 billion).",
-    "category": "Navy",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
-    "publishedAt": "2026-12-18T16:31:25Z"
-  },
-  {
-    "id": "4bf8bde8bab6af14adee4062",
-    "title": "How the U.S. Navy Turns the World's Largest Water Tunnel into Maritime Power",
-    "summary": "Why move a river’s worth of water inside a giant industrial warehouse on Presidents Island in Memphis, Tennessee? In an era of renewed great-power competition—where peer adversaries have built large cavitation channels of their own—this capability is non-negotiable.",
-    "category": "Navy",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581815/us-navy-turns-worlds-largest-water-tunnel-into-maritime-power",
-    "publishedAt": "2026-12-18T16:22:01Z"
-  },
-  {
-    "id": "7e247929b2db8c7c42f7b20c",
-    "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
-    "summary": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
-    "category": "Defense",
-    "sourceName": "Breaking Defense",
-    "sourceUrl": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
-    "publishedAt": "2026-12-18T15:09:00Z"
   }
 ]
