@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T17:18:58Z",
+  "generatedAt": "2026-12-29T23:43:00Z",
   "articles": [
+    {
+      "id": "a758873b83c9cd05a09b6e97",
+      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
+      "summary": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
+      "category": "Space Force",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+      "publishedAt": "2026-12-22T13:42:24Z"
+    },
+    {
+      "id": "49704a88426448906e0a53bb",
+      "title": "What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue?",
+      "summary": "U.S. Africa Command sent an autonomous Cessna 208B flying more than 687 miles over Morocco to demonstrate a new option in the world of aerial medevac missions. The post What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue? appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/news/autonomous-cessna-medevac-africa-command/",
+      "publishedAt": "2026-12-22T13:00:00Z"
+    },
+    {
+      "id": "dd38ac2c8185e763a5f6a448",
+      "title": "US, African partners continue planning for African Lion 2027",
+      "summary": "AGADIR, Morocco — U.S. Army Southern European Task Force, Africa (SETAF-AF) and the Royal Moroccan Armed Forces (Forces Armées Royales or \"FAR\") hosted the African Lion 2027 Main Planning Event in Agadir, Dec.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581970/us-african-partners-continue-planning-african-lion-2027",
+      "publishedAt": "2026-12-22T10:10:26Z"
+    },
+    {
+      "id": "53f4100dc1a80508de080138",
+      "title": "USS Mustin returns to Yokosuka following 252-day patrol",
+      "summary": "Forward-deployed U.S. Navy Arleigh Burke-class guided-missile destroyer USS Mustin (DDG 89) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 22, concluding a highly successful 252-day patrol focused on regional stability across the Indo-Pacific.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581969/uss-mustin-returns-yokosuka-following-252-day-patrol",
+      "publishedAt": "2026-12-22T09:50:06Z"
+    },
+    {
+      "id": "f04709292e73ac219e092a58",
+      "title": "Army activates 476th Transportation Company, strengthens maritime capabilities in the Indo-Pacific",
+      "summary": "The U.S. Army activated the 476th Transportation Company (Composite Watercraft Company) during a ceremony Dec. 17, 2026, at Yokohama North Dock, Japan. Assigned to the 765th Transportation (Terminal) Battalion, 45th Sustainment Brigade, the company strengthens U.S.-Japan maritime mobility and logistics capabilities throughout the Indo-Pacific.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581967/army-activates-476th-transportation-company-strengthens-maritime-capabilities-indo-pacific",
+      "publishedAt": "2026-12-22T07:48:02Z"
+    },
+    {
+      "id": "058b5cae7330c808bcb76498",
+      "title": "U.S. Marines with 3rd Distribution Support Battalion conduct Autonomous Low-Profile Vessel training",
+      "summary": "U.S. Marines with Maritime Distribution Company, 3rd Distribution Support Battalion, 3rd Marine Logistics Group, conducted Autonomous Low-Profile Vessel (ALPV) training on Okinawa, Japan, Dec. 9, 2026.",
+      "category": "Marine Corps",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581963/us-marines-with-3rd-distribution-support-battalion-conduct-autonomous-low-profile-vessel-training",
+      "publishedAt": "2026-12-22T01:38:44Z"
+    },
+    {
+      "id": "0900a9127ef5382754ee4419",
+      "title": "JBER honors veterans with Wreaths Across America",
+      "summary": "The Joint Base Elmendorf-Richardson community gathered to remember and honor those who have served during the annual Wreaths Across America event at JBER Dec. 26, 2026. Every December, cemeteries and military burial sites across the country hold a special ceremony to honor deceased U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581962/jber-honors-veterans-with-wreaths-across-america",
+      "publishedAt": "2026-12-22T01:32:11Z"
+    },
     {
       "id": "b2e41a48082dc7ba0aa57f7b",
       "title": "169th Fighter Wing Airmen return from deployment to CENTCOM",
@@ -298,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581881/davis-monthan-mourns-loss-two-airmen-spouse",
       "publishedAt": "2026-12-19T23:44:39Z"
-    },
-    {
-      "id": "027e6f9039f3f370c819e3a8",
-      "title": "U.S. Army Yuma Proving Ground commander keynotes event honoring veterans",
-      "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry served as keynote speaker at Yuma’s local Wreaths Across America ceremony at Sunset Vista Cemetery on December 19, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
-      "publishedAt": "2026-12-19T21:40:00Z"
     }
   ]
 }

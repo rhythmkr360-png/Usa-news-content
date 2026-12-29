@@ -1,5 +1,68 @@
 [
   {
+    "id": "f48833320c8dded877f4f5d1",
+    "title": "South Pacific Division Commander Tours Holloman Construction Sites",
+    "summary": "U.S. Army Brig. Gen. Joseph Goetz II, South Pacific Division commander and division engineer, visited Holloman Air Force Base, Oct. 14, 2026, to tour the new 49th Operations Group MQ-9 Reaper Formal Training Unit facility and meet with members of the 846th Test Squadron.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582241/south-pacific-division-commander-tours-holloman-construction-sites",
+    "publishedAt": "2026-12-29T23:10:48Z"
+  },
+  {
+    "id": "729f7f342d0e89ecff76d870",
+    "title": "KFOR service members earn German Armed Forces Proficiency Badge",
+    "summary": "CAMP BONDSTEEL, Kosovo - U.S. Soldiers and service members from several troop-contributing nations assigned to NATO’s Kosovo Force (KFOR) Regional Command-East tested their physical fitness and military skills throughout the month of August as they competed in the German Armed Forces Proficiency Badge at Camp Bondsteel, Kosovo.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582249/kfor-service-members-earn-german-armed-forces-proficiency-badge",
+    "publishedAt": "2026-12-29T22:02:33Z"
+  },
+  {
+    "id": "1de7ea14a2dad9a4ada9dff7",
+    "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "summary": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+    "publishedAt": "2026-12-29T20:32:48Z"
+  },
+  {
+    "id": "f1bc0f27fa5e1aa3d16cf9e0",
+    "title": "How Rear Adm. Benjamin F. Isherwood Helped Usher the Navy into the Age of Steam",
+    "summary": "Rear Adm. Benjamin Franklin Isherwood helped transform the U.S. Navy during one of the most significant periods of technological change in its history, developing steam propulsion systems, advancing naval engineering and establishing a foundation for modern mechanical engineering education.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582238/rear-adm-benjamin-f-isherwood-helped-usher-navy-into-age-steam",
+    "publishedAt": "2026-12-29T18:39:28Z"
+  },
+  {
+    "id": "931016a463bf9b9e44ef9fa0",
+    "title": "Oregon National Guard Looks Back on a Year of Challenges and Growth in 2026",
+    "summary": "Looking back at 2026, the Oregon National Guard supported operations both overseas and at home during one of the worst wildfire seasons in the state's history. Citizen Soldiers and Airmen responded to every mission while keeping pace with their training and changes to their military occupations and skill sets.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582230/oregon-national-guard-looks-back-year-challenges-and-growth-2026",
+    "publishedAt": "2026-12-29T18:09:05Z"
+  },
+  {
+    "id": "c2c85b240637d2aa293d95f8",
+    "title": "Maloney’s promotion reflects decade of field artillery leadership",
+    "summary": "Kentucky Army National Guard Maj. Shannon Maloney, a trailblazer in the state’s field artillery community, was promoted to lieutenant colonel during a ceremony in Midway, Kentucky, Dec. 2, 2026.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582232/maloneys-promotion-reflects-decade-field-artillery-leadership",
+    "publishedAt": "2026-12-29T17:52:25Z"
+  },
+  {
+    "id": "5adbe6660569579e36b33f8c",
+    "title": "Fort Campbell celebrates Freedom 250 with U.S. Army and DynaCam",
+    "summary": "The U.S. Army and DynaCam are bringing the Connor O’Sully Drifting experience to the AAFES Main Exchange Friday, July 24, from 2 - 5 p.m. for an exclusive drifting exhibition as part of Freedom 250. “Formula Drift is all about teamwork, discipline, and pushing limits,” said Formula Drift Pro Driver Connor O’Sullivan of O’Sully Racing.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582235/fort-campbell-celebrates-freedom-250-with-us-army-and-dynacam",
+    "publishedAt": "2026-12-29T17:45:27Z"
+  },
+  {
     "id": "f453f20d9c7267d8ceeedc18",
     "title": "Top 2026 USNI News Stories",
     "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026.",
@@ -1015,14 +1078,5 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/581881/davis-monthan-mourns-loss-two-airmen-spouse",
     "publishedAt": "2026-12-19T23:44:39Z"
-  },
-  {
-    "id": "027e6f9039f3f370c819e3a8",
-    "title": "U.S. Army Yuma Proving Ground commander keynotes event honoring veterans",
-    "summary": "U.S. Army Yuma Proving Ground Commander Col. Charles Seaberry served as keynote speaker at Yuma’s local Wreaths Across America ceremony at Sunset Vista Cemetery on December 19, 2026.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
-    "publishedAt": "2026-12-19T21:40:00Z"
   }
 ]
