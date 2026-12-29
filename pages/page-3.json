@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:32:45Z",
+  "generatedAt": "2026-12-29T07:14:40Z",
   "articles": [
+    {
+      "id": "125d61e0b7ea1fd7ef00edcd",
+      "title": "Mission Advancement Lab turns Washington National Guard ingenuity into practical solutions",
+      "summary": "The Mission Advancement Lab, located at the Western Regional Counterdrug Training Center on Camp Murray, is empowering Washington National Guard soldiers and airmen to turn everyday challenges into practical solutions.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581950/mission-advancement-lab-turns-washington-national-guard-ingenuity-into-practical-solutions",
+      "publishedAt": "2026-12-21T20:38:33Z"
+    },
+    {
+      "id": "f0869e9bcd277a1dedab114d",
+      "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
+      "summary": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber’s role in operations over the last year.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
+      "publishedAt": "2026-12-21T20:00:00Z"
+    },
     {
       "id": "b22f34acb8fe288aa9374139",
       "title": "USS Delbert D. Black (DDG 119) Returns to Mayport from Deployment",
@@ -244,51 +262,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
       "publishedAt": "2026-12-19T08:06:00Z"
-    },
-    {
-      "id": "65b77d62a4acc66f31006530",
-      "title": "Team Vandenberg Observes Space Force’s Seventh Birthday",
-      "summary": "Guardians, Airmen and civilians from across Team Vandenberg gathered at the Pacific Coast Center to commemorate the U.S. Space Force's seventh birthday during an official ceremony, Dec. 18, 2026.",
-      "category": "Space Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581873/team-vandenberg-observes-space-forces-seventh-birthday",
-      "publishedAt": "2026-12-19T03:50:19Z"
-    },
-    {
-      "id": "00e210baffd74d378d7efedb",
-      "title": "Off-duty Navy Sailors help injured motorists after Yuma crash",
-      "summary": "YUMA, Ariz. — Two off-duty U.S. Navy Sailors stationed at Marine Corps Air Station Yuma provided first aid to injured motorists after a three-vehicle crash on South Fourth Avenue about 5 p.m. Dec. 9.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581872/off-duty-navy-sailors-help-injured-motorists-after-yuma-crash",
-      "publishedAt": "2026-12-19T02:34:41Z"
-    },
-    {
-      "id": "c8901d7d51a25dc92b8e760c",
-      "title": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defe",
-      "summary": "Elbridge Colby Says Pentagon Will Prioritize U.S. Military Capabilities in Western Hemisphere and Along First Island Chain “Where Our Military Capabilities Are Most Needed” as Trump Administration Reorients American Defense Strategy NewsBreak: Local News & Alerts",
-      "category": "Defense",
-      "sourceName": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQWTBiblhReVF4aUJORWd0ZXh2cDNqbUN6Y0ZFNjFibk5PN0JfZGJUWUdhdnF6NGJWT2FuS2pwV1BsblhDLTVraVg4ZDA1dFpFYlFoVUNXR3FQOHhFc1E0SEpROEF2OExpSVFSYlJhcHZDRTFaTXZZYmZ5aTR4WnRva2pQMklUbnNUbThCNXh0MVBsUDRhc05CMFdFRE41VDFwcU11UGhoc0xoR2JBSURZaS1iV0tfTm03MHhpQ0c2SjBCTVB2ckJGNVd5Z0t2M2FQRVZMbEo4Y09lcTA4U1hXOU1ySy0yaDRxdEU5c2hDWmtXU1RIQWZreVRmbF91NjFIam1kS0p4cFl1NXYtUmlSb1NDNHF2ZGY2Y0dDcERaNy03RUNTMWR1ZDJwRkk1eXhpR2tKVU15NzVTSXpGYmF4SndmdmoxbkxfTjFhNWsyYlc1eVNScGJIb05nUkRlVTE5WWJLUkYxaHRhQXVIRlA5a0U1NFVnZHNvSU1xdWVBMHRkcFA0dVpfN1hnR0ppTVBFS1lMNlBOZWF6VHFvOF83ZG13?oc=5",
-      "publishedAt": "2026-12-19T00:01:00Z"
-    },
-    {
-      "id": "27e3f2d598a6c66cca4872d1",
-      "title": "Recognizing Our Warfighters: 1st MLG Sailor Earns George William ‘Doc’ Piercy Award",
-      "summary": "MARINE CORPS BASE CAMP PENDLETON, Calif. – U.S. Navy Petty Officer 1st Class Ryan M. Bobadilla, a hospital corpsman with 1st Medical Battalion, 1st Marine Logistics Group, was awarded the Chief Hospital Corpsman George William ‘Doc’ Piercy Award on Dec. 14, 2026, Camp Pendleton, California.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581865/recognizing-our-warfighters-1st-mlg-sailor-earns-george-william-doc-piercy-award",
-      "publishedAt": "2026-12-18T23:02:00Z"
-    },
-    {
-      "id": "bea6986220bce71e195a881d",
-      "title": "‘Fulfill the Demands of Our Country’",
-      "summary": "NAVAL SUPPORT ACTIVITY HAMPTON ROADS, Va. — It wasn’t long after Adm. Karl Thomas took charge of U.S. Fleet Forces that things started to get busy – real busy. Less than a month after Thomas passed through the side boys of USS Harry S. Truman (CVN-75) to take charge of U.S.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/18/fulfill-the-demands-of-our-country",
-      "publishedAt": "2026-12-18T22:43:12Z"
     }
   ]
 }

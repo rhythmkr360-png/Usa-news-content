@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:32:45Z",
+  "generatedAt": "2026-12-29T07:14:40Z",
   "articles": [
+    {
+      "id": "89da3c677fbe7cd73691ef9c",
+      "title": "5 AF hosts third annual All-Japan Tactical C2 and IAMD conference",
+      "summary": "U.S. service members and Japan Self-Defense Force personnel attended the third annual All-Japan Tactical Command and Control and Integrated Air and Missile Defense conference at the 5th Air Force headquarters at Yokota Air Base, Japan, Dec. 2-4, 2026. The event spanned three days, each separated into different focuses including U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582199/5-af-hosts-third-annual-all-japan-tactical-c2-and-iamd-conference",
+      "publishedAt": "2026-12-29T02:48:32Z"
+    },
+    {
+      "id": "6519abdb418e17ecccf26785",
+      "title": "US prepared for retaliation by Cuba that never came",
+      "summary": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+      "publishedAt": "2026-12-29T01:11:29Z"
+    },
     {
       "id": "691cc26c49156c7b810c6b58",
       "title": "NMCSD becomes first Department of War facility recognized for safe use of AI in medical imaging",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582098/river-restoration-program-marks-40-years-innovation-science-and-partnership",
       "publishedAt": "2026-12-23T15:09:37Z"
-    },
-    {
-      "id": "36150ce640a4f87bbb9754b8",
-      "title": "Building aviation readiness where it matters most",
-      "summary": "As regional conflict continues to challenge security across the Middle East, the mission of the Office of the Program Manager-Saudi Arabian National Guard (OPM-SANG) Aviation Division has become increasingly relevant. The division’s work is not limited to aircraft, equipment, or individual training events.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582093/building-aviation-readiness-matters-most",
-      "publishedAt": "2026-12-23T14:22:45Z"
-    },
-    {
-      "id": "5d029987714b7349afb11d0a",
-      "title": "Report: Assessment of Senior Service College Effectiveness",
-      "summary": "The following is an Assessment of Senior Service College Effectiveness, released Dec. 18, 2026, by the Department of Defense. The report was prepared by U.S. Air Force retired Col. Rob Maness and U.S. Army retired colonels Thomas Anderson and Kurt Schlichter for Defense Secretary Pete Hegseth.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness",
-      "publishedAt": "2026-12-23T14:10:40Z"
     }
   ],
   "nextPage": "pages/page-2.json"

@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:32:45Z",
+  "generatedAt": "2026-12-29T07:14:40Z",
   "articles": [
+    {
+      "id": "36150ce640a4f87bbb9754b8",
+      "title": "Building aviation readiness where it matters most",
+      "summary": "As regional conflict continues to challenge security across the Middle East, the mission of the Office of the Program Manager-Saudi Arabian National Guard (OPM-SANG) Aviation Division has become increasingly relevant. The division’s work is not limited to aircraft, equipment, or individual training events.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582093/building-aviation-readiness-matters-most",
+      "publishedAt": "2026-12-23T14:22:45Z"
+    },
+    {
+      "id": "5d029987714b7349afb11d0a",
+      "title": "Report: Assessment of Senior Service College Effectiveness",
+      "summary": "The following is an Assessment of Senior Service College Effectiveness, released Dec. 18, 2026, by the Department of Defense. The report was prepared by U.S. Air Force retired Col. Rob Maness and U.S. Army retired colonels Thomas Anderson and Kurt Schlichter for Defense Secretary Pete Hegseth.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness",
+      "publishedAt": "2026-12-23T14:10:40Z"
+    },
     {
       "id": "8624a1c2f686700aaa1d56fe",
       "title": "EMPLOYEE SPOTLIGHT: Marshall Plumley, Regional Program Manager",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581956/dam-week-2026-seven-dams-five-days-highlighting-flood-risk-management-across-south-pacific-region",
       "publishedAt": "2026-12-21T21:43:24Z"
-    },
-    {
-      "id": "125d61e0b7ea1fd7ef00edcd",
-      "title": "Mission Advancement Lab turns Washington National Guard ingenuity into practical solutions",
-      "summary": "The Mission Advancement Lab, located at the Western Regional Counterdrug Training Center on Camp Murray, is empowering Washington National Guard soldiers and airmen to turn everyday challenges into practical solutions.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581950/mission-advancement-lab-turns-washington-national-guard-ingenuity-into-practical-solutions",
-      "publishedAt": "2026-12-21T20:38:33Z"
-    },
-    {
-      "id": "f0869e9bcd277a1dedab114d",
-      "title": "Cyber operations take a higher-profile role as Pentagon pursues bigger outcomes: 2026 in review",
-      "summary": "Top Pentagon officials went out of their way to highlight advances in cyber coordination and cyber’s role in operations over the last year.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review/",
-      "publishedAt": "2026-12-21T20:00:00Z"
     }
   ],
   "nextPage": "page-3.json"
