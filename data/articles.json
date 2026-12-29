@@ -1,5 +1,59 @@
 [
   {
+    "id": "f453f20d9c7267d8ceeedc18",
+    "title": "Top 2026 USNI News Stories",
+    "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026.",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+    "publishedAt": "2026-12-29T16:07:04Z"
+  },
+  {
+    "id": "2316520da8fdb0de848f112e",
+    "title": "National Guard delivers at home and abroad in America’s 250th year",
+    "summary": "As the United States marked 250 years of independence in 2026, National Guard members fought overseas, defended the homeland, rescued Americans from natural disasters and trained alongside allies and partners worldwide.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582216/national-guard-delivers-home-and-abroad-americas-250th-year",
+    "publishedAt": "2026-12-29T15:57:22Z"
+  },
+  {
+    "id": "04247598caec052c869c4296",
+    "title": "Beyond the Mission: World-Class Airmen",
+    "summary": "This was a momentous year across the U.S. Air Forces in Europe – Air Forces Africa area of responsibility. Operating across two continents and within an increasingly complex security environment, USAFE-AFAFRICA Airmen excelled across the operational spectrum as decorated technicians, lifesavers, Hollywood stars, Olympic competitors and joint-force…",
+    "category": "Air Force",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582214/beyond-mission-world-class-airmen",
+    "publishedAt": "2026-12-29T15:00:59Z"
+  },
+  {
+    "id": "5e9f10222b4f5f09a00e98ad",
+    "title": "Third Air Force welcomes new commander",
+    "summary": "U.S. Air Force Brig. Gen. Kurt C. Helphinstine assumed command of Third Air Force during a brief ceremony, Dec. 7, 2026, at Ramstein Air Base, Germany.",
+    "category": "Air Force",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582212/third-air-force-welcomes-new-commander",
+    "publishedAt": "2026-12-29T14:56:39Z"
+  },
+  {
+    "id": "3cfb4de226c96a7616251c2d",
+    "title": "Report to Congress on U.S.-North Korea Relations",
+    "summary": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations. From the Report Since the breakdown in 2019 of negotiations between President Donald Trump and North Korean leader Kim Jong-un to freeze and dismantle the North’s nuclear weapons program, North Korea (the Democratic People’s Republic of Korea, or…",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
+    "publishedAt": "2026-12-29T14:32:30Z"
+  },
+  {
+    "id": "b5c206ffaaee967ea8f5651d",
+    "title": "Kentucky Army National Guard’s Fitzwater promoted to colonel in Lexington",
+    "summary": "Lt. Col. Christopher Fitzwater was promoted to colonel during a ceremony in Lexington, recognizing his career of service, leadership and overseas deployments.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582207/kentucky-army-national-guards-fitzwater-promoted-colonel-lexington",
+    "publishedAt": "2026-12-29T13:28:08Z"
+  },
+  {
     "id": "89da3c677fbe7cd73691ef9c",
     "title": "5 AF hosts third annual All-Japan Tactical C2 and IAMD conference",
     "summary": "U.S. service members and Japan Self-Defense Force personnel attended the third annual All-Japan Tactical Command and Control and Integrated Air and Missile Defense conference at the 5th Air Force headquarters at Yokota Air Base, Japan, Dec. 2-4, 2026. The event spanned three days, each separated into different focuses including U.S.",
@@ -970,14 +1024,5 @@
     "sourceName": "DVIDS U.S. Military News",
     "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
     "publishedAt": "2026-12-19T21:40:00Z"
-  },
-  {
-    "id": "bdca0cc6164bd2a9d1e959d6",
-    "title": "Army air defenders return to Germany after U.S. Central Command deployment",
-    "summary": "RAMSTEIN, Germany – U.S. Army Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment, 52nd Air Defense Artillery Brigade, 10th Army Air and Missile Defense Command, began returning to Germany on Dec. 19 after completing a 10-month deployment in support of operations in the U.S. Central Command area of responsibility.",
-    "category": "Army",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
-    "publishedAt": "2026-12-19T08:06:00Z"
   }
 ]

@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:14:40Z",
+  "generatedAt": "2026-12-29T17:18:58Z",
   "articles": [
+    {
+      "id": "b2e41a48082dc7ba0aa57f7b",
+      "title": "169th Fighter Wing Airmen return from deployment to CENTCOM",
+      "summary": "Airmen assigned to the South Carolina Air National Guard’s 169th Fighter Wing returned home December 21, 2026 after completing a historic deployment to the U.S. Central Command area of responsibility.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581960/169th-fighter-wing-airmen-return-deployment-centcom",
+      "publishedAt": "2026-12-22T01:13:18Z"
+    },
+    {
+      "id": "60833c073903314d5ba3117e",
+      "title": "Skillman Sworn in as Vice Chief of Naval Operations",
+      "summary": "Adm. Brad Skillman was sworn in as the Navy’s second-highest-ranking officer in a ceremony on Sunday. Skillman was confirmed by the Senate in an early Sunday morning vote and was sworn in by Chief of Naval Operations Adm. Daryl Caudle later that day, according to a video posted on social media. He follows VCNO Adm. Jim Kilby, who retired on Dec.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/21/skillman-sworn-in-as-vice-chief-of-naval-operations",
+      "publishedAt": "2026-12-21T23:08:16Z"
+    },
+    {
+      "id": "96fca8dd1a95616f9f69cd4c",
+      "title": "South Carolina Army National Guard announces promotion of U.S. Army Colonel Alan Wilson to Brigadier General",
+      "summary": "The South Carolina Army National Guard announces the promotion of U.S. Army Col. Alan Wilson to the rank of Brigadier General during an official military ceremony conducted on Monday, Dec. 21, at 10:00 a.m. at the Bluff Road Armory in Columbia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581958/south-carolina-army-national-guard-announces-promotion-us-army-colonel-alan-wilson-brigadier-general",
+      "publishedAt": "2026-12-21T22:31:22Z"
+    },
+    {
+      "id": "5bfa11a601a04332deb9349e",
+      "title": "Beyond the lens: Navy optician reflects on Pacific Partnership 2026",
+      "summary": "Hospital Corpsman 2nd Class Vincent A. Stanley, an optician assigned to Navy Medicine Readiness and Training Command Twentynine Palms, reflects on his experience supporting Pacific Partnership 2026 from June to September. Working alongside U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581957/beyond-lens-navy-optician-reflects-pacific-partnership-2026",
+      "publishedAt": "2026-12-21T22:00:17Z"
+    },
+    {
+      "id": "75704b14b148ed6697741462",
+      "title": "While the oldest aircraft carrier in the US Navy waits in Virginia to be retired in March, her 100,000-ton sister built 34 years later has been at sea for 265 days, just lost her holiday port call in Thailand, and the Na",
+      "summary": "While the oldest aircraft carrier in the US Navy waits in Virginia to be retired in March, her 100,000-ton sister built 34 years later has been at sea for 265 days, just lost her holiday port call in Thailand, and the Navy has told families she could stay out a full year Autonocion.com",
+      "category": "Navy",
+      "sourceName": "Autonocion.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTFPMGtqclRKdkVsa0dnaWgxWmJJbTBFZXhPVjhmMzNnVHNoU0JVLTRvMnZ3VV81TE1VMkd2MGpuYkMwcmVDLW84ZjQ3UXZpQWJxWU8wWWUyQnVIVnZYblJVVHltX3RxWm44dHcxZ0xZWTNlaHlhTXZsQ0VBeUpCQzNOZnRYUzZw?oc=5",
+      "publishedAt": "2026-12-21T22:00:00Z"
+    },
+    {
+      "id": "52f76ed5b34df49331b1ec2a",
+      "title": "Dam Week 2026: Seven dams, five days highlighting flood-risk management across the South Pacific region",
+      "summary": "SACRAMENTO, Calif. – “Big dam energy!” became a lighthearted refrain as U.S. Army Corps of Engineers – South Pacific Division leaders visited dams in Arizona and California during Dam Week 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581956/dam-week-2026-seven-dams-five-days-highlighting-flood-risk-management-across-south-pacific-region",
+      "publishedAt": "2026-12-21T21:43:24Z"
+    },
     {
       "id": "125d61e0b7ea1fd7ef00edcd",
       "title": "Mission Advancement Lab turns Washington National Guard ingenuity into practical solutions",
@@ -253,15 +307,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581878/us-army-yuma-proving-ground-commander-keynotes-event-honoring-veterans",
       "publishedAt": "2026-12-19T21:40:00Z"
-    },
-    {
-      "id": "bdca0cc6164bd2a9d1e959d6",
-      "title": "Army air defenders return to Germany after U.S. Central Command deployment",
-      "summary": "RAMSTEIN, Germany – U.S. Army Soldiers assigned to 1st Battalion, 57th Air Defense Artillery Regiment, 52nd Air Defense Artillery Brigade, 10th Army Air and Missile Defense Command, began returning to Germany on Dec. 19 after completing a 10-month deployment in support of operations in the U.S. Central Command area of responsibility.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581875/army-air-defenders-return-germany-after-us-central-command-deployment",
-      "publishedAt": "2026-12-19T08:06:00Z"
     }
   ]
 }

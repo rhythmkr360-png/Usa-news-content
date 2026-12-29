@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:14:40Z",
+  "generatedAt": "2026-12-29T17:18:58Z",
   "articles": [
+    {
+      "id": "f453f20d9c7267d8ceeedc18",
+      "title": "Top 2026 USNI News Stories",
+      "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+      "publishedAt": "2026-12-29T16:07:04Z"
+    },
+    {
+      "id": "2316520da8fdb0de848f112e",
+      "title": "National Guard delivers at home and abroad in America’s 250th year",
+      "summary": "As the United States marked 250 years of independence in 2026, National Guard members fought overseas, defended the homeland, rescued Americans from natural disasters and trained alongside allies and partners worldwide.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582216/national-guard-delivers-home-and-abroad-americas-250th-year",
+      "publishedAt": "2026-12-29T15:57:22Z"
+    },
+    {
+      "id": "04247598caec052c869c4296",
+      "title": "Beyond the Mission: World-Class Airmen",
+      "summary": "This was a momentous year across the U.S. Air Forces in Europe – Air Forces Africa area of responsibility. Operating across two continents and within an increasingly complex security environment, USAFE-AFAFRICA Airmen excelled across the operational spectrum as decorated technicians, lifesavers, Hollywood stars, Olympic competitors and joint-force…",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582214/beyond-mission-world-class-airmen",
+      "publishedAt": "2026-12-29T15:00:59Z"
+    },
+    {
+      "id": "5e9f10222b4f5f09a00e98ad",
+      "title": "Third Air Force welcomes new commander",
+      "summary": "U.S. Air Force Brig. Gen. Kurt C. Helphinstine assumed command of Third Air Force during a brief ceremony, Dec. 7, 2026, at Ramstein Air Base, Germany.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582212/third-air-force-welcomes-new-commander",
+      "publishedAt": "2026-12-29T14:56:39Z"
+    },
+    {
+      "id": "3cfb4de226c96a7616251c2d",
+      "title": "Report to Congress on U.S.-North Korea Relations",
+      "summary": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations. From the Report Since the breakdown in 2019 of negotiations between President Donald Trump and North Korean leader Kim Jong-un to freeze and dismantle the North’s nuclear weapons program, North Korea (the Democratic People’s Republic of Korea, or…",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
+      "publishedAt": "2026-12-29T14:32:30Z"
+    },
+    {
+      "id": "b5c206ffaaee967ea8f5651d",
+      "title": "Kentucky Army National Guard’s Fitzwater promoted to colonel in Lexington",
+      "summary": "Lt. Col. Christopher Fitzwater was promoted to colonel during a ceremony in Lexington, recognizing his career of service, leadership and overseas deployments.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582207/kentucky-army-national-guards-fitzwater-promoted-colonel-lexington",
+      "publishedAt": "2026-12-29T13:28:08Z"
+    },
     {
       "id": "89da3c677fbe7cd73691ef9c",
       "title": "5 AF hosts third annual All-Japan Tactical C2 and IAMD conference",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582119/us-army-contracting-command-redstone-arsenal-honors-dambrosios-40-years-federal-service",
       "publishedAt": "2026-12-23T20:06:45Z"
-    },
-    {
-      "id": "403509edf9ef3615d90b001e",
-      "title": "Blejski promoted to major general in Fort Huachuca ceremony",
-      "summary": "The commanding general of the U.S. Army Intelligence Center of Excellence was promoted to major general during a ceremony at Fort Huachuca, Dec. 23. Maj. Gen. James T.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582117/blejski-promoted-major-general-fort-huachuca-ceremony",
-      "publishedAt": "2026-12-23T19:16:01Z"
-    },
-    {
-      "id": "acf98cefea1b6020e48ce774",
-      "title": "Registration Now Open for 2027 U.S. Army Small Arms Championships",
-      "summary": "The U.S. Army Marksmanship Unit (USAMU) announces that registration is now open for the 2027 U.S. Army Small Arms Championships, commonly known as \"All Army,\" scheduled for March 16-18, 2027, at Fort Benning, Georgia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582114/registration-now-open-2027-us-army-small-arms-championships",
-      "publishedAt": "2026-12-23T18:35:37Z"
-    },
-    {
-      "id": "efe89e97d2b40d6c5e57635e",
-      "title": "Kentucky Army National Guard flight surgeon promoted to colonel",
-      "summary": "U.S. Army Lt. Col. Ronald Shashy was promoted to colonel during a ceremony Dec. 5 at the Army Aviation Support Facility in Frankfort. After a 24-year break in service, Shashy returned to the Kentucky Army National Guard, where he serves as the 63rd Theater Aviation Brigade flight surgeon and Kentucky state medical review officer.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582108/kentucky-army-national-guard-flight-surgeon-promoted-colonel",
-      "publishedAt": "2026-12-23T17:10:02Z"
-    },
-    {
-      "id": "497898fdd4ad8c6869a3e820",
-      "title": "Analysis: 2027, the year of unfinished wars?",
-      "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-      "publishedAt": "2026-12-23T16:47:15Z"
-    },
-    {
-      "id": "88bc968b0ed58532aa0b456c",
-      "title": "Tropic Thunder 2026: Puerto Rico strengthens contingency response and joint, multinational military readiness",
-      "summary": "Bringing together military capabilities from across the National Guard and multinational partners, Puerto Rico served as the strategic hub for Exercise Tropic Thunder 2026, a joint contingency response exercise successfully conducted Dec. 14-18, 2026, across Puerto Rico, the U.S. Virgin Islands and the Dominican Republic. Story by Siul R.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582100/tropic-thunder-2026-puerto-rico-strengthens-contingency-response-and-joint-multinational-military-readiness",
-      "publishedAt": "2026-12-23T15:58:51Z"
-    },
-    {
-      "id": "9d771b3e2b55bb051d76153e",
-      "title": "River Restoration Program Marks 40 Years of Innovation, Science, and Partnership",
-      "summary": "The U.S. Army Corps of Engineers, in partnership with the U.S. Geological Survey, U.S. Fish and Wildlife Service, and five Upper Midwest states, marks the 40th anniversary of the Upper Mississippi River Restoration (UMRR) Program this year.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582098/river-restoration-program-marks-40-years-innovation-science-and-partnership",
-      "publishedAt": "2026-12-23T15:09:37Z"
     }
   ],
   "nextPage": "pages/page-2.json"
