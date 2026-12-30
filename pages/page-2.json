@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T06:36:55Z",
+  "generatedAt": "2026-12-30T17:03:21Z",
   "articles": [
+    {
+      "id": "e97f6ecc960644b98d68baab",
+      "title": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an in",
+      "summary": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an initial $86 million, with a potenti X",
+      "category": "Defense",
+      "sourceName": "X",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12N2ozRFdxdS0wOWlBLUFYek5UNkpoZUhPdlFDNFB3VEJ4bG9kSDB1SUR2OFA0SG9FTFlUTWdObHFpQ3VfUmFEZ29RaEVjUVNLUEV3aWRoV0ZzTmlZcm00Tmc0Rm1KZDBlemxnNA?oc=5",
+      "publishedAt": "2026-12-26T13:20:00Z"
+    },
+    {
+      "id": "61ea36cd9830e11fb30d6790",
+      "title": "Iowa National Guard Soldiers complete leadership course while deployed to Europe",
+      "summary": "Two Iowa Army National Guard Soldiers assigned to the 734th Regional Support Group completed the Basic Leader Course at the 7th Army Noncommissioned Officer Academy in Grafenwöhr, Germany, while deployed to Europe in support of Atlantic Resolve. Sgt. Conner Brooner and Sgt.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582141/iowa-national-guard-soldiers-complete-leadership-course-while-deployed-europe",
+      "publishedAt": "2026-12-26T11:07:21Z"
+    },
     {
       "id": "0916514f5d0fed2ee3cb3e1a",
       "title": "USNI News 2026 Dateline Tracker",
@@ -343,24 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
       "publishedAt": "2026-12-22T18:00:00Z"
-    },
-    {
-      "id": "cc1c47fceac801a5d716f5d7",
-      "title": "U.S. Marine Creates GY6Lift App To Mitigate Drunk Driving",
-      "summary": "SEYMOUR JOHNSON AIR FORCE BASE, N.C. – In the military, “got your six” is a way to let your fellow service members know that you have their back. Driven by the simple motto to “take care of your own,” one active-duty Marine is proving that promise extends far past the field and directly onto your iPhone screen.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582028/us-marine-creates-gy6lift-app-mitigate-drunk-driving",
-      "publishedAt": "2026-12-22T17:45:21Z"
-    },
-    {
-      "id": "ae59a69c7cfd9b37c51476f0",
-      "title": "Rooted in service: Natick’s Trees for Soldiers continues to grow",
-      "summary": "U.S. Army Garrison Natick partnered with Operation Service and VFW Massachusetts to distribute 200 Christmas trees to service members, veterans and their families at the third annual Trees for Soldiers giveaway Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582023/rooted-service-naticks-trees-soldiers-continues-grow",
-      "publishedAt": "2026-12-22T17:22:29Z"
     }
   ],
   "nextPage": "page-3.json"

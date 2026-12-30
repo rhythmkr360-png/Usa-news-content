@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T06:36:55Z",
+  "generatedAt": "2026-12-30T17:03:21Z",
   "articles": [
+    {
+      "id": "90fffdff82d75e931a8f3a29",
+      "title": "Pentagon Annual Report on Chinese Military and Security Developments",
+      "summary": "The following is the Dec. 29, 2026, Report to Congress on Military and Security Developments Involving the People’s Republic of China 2026. From the report Throughout 2025, the PLA continued to deepen its international military cooperation efforts by advancing PRC strategic interests and managing key relationships.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3",
+      "publishedAt": "2026-12-30T14:52:10Z"
+    },
+    {
+      "id": "d4a1f1588040460859c9ae8f",
+      "title": "GMA News. . South Korean activists protest against U.S. military actions in Cuba | GMA News WATCH: Dozens of South Korean activists staged a protest outside the U.S. Embassy in Seoul on Tuesday, Dec. 29, condemning the U",
+      "summary": "GMA News. . South Korean activists protest against U.S. military actions in Cuba | GMA News WATCH: Dozens of South Korean activists staged a protest outside the U.S. Embassy in Seoul on Tuesday, Dec. 29, condemning the U.S. airstrikes on Cuba.",
+      "category": "Defense",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONFZESmpDWTF0NmZFMndVODBZUEtIbnlJdXkteHJVWnJRSUZvT1NkdGxXd09sLTZJNUp0QXltQVhQa0JZZjB3TmFuUWctRkg0YzF1LUNmUFZ0TWJwdmR6M3ozZ1BPakhaUVc5YUdKZDZmel9wU3ljM3RsNkRUVWF2cnVnbUM0UUNMTW1jUEZ1ZHV5bTRUVThSWl9Ic2lzYXExdlAwTWpnQmNqa3JpcUlieGZfNVlaaXBTN0l0QzZFRThSUVlzVkdEOW9Uc0JnZw?oc=5",
+      "publishedAt": "2026-12-30T09:13:42Z"
+    },
     {
       "id": "3b63f5471e1225b187518daf",
       "title": "Eighth Army Enhances Information Interoperability with South Korean Armed Forces Through Public Affairs Professional Exchange",
@@ -343,24 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
       "publishedAt": "2026-12-26T18:58:15Z"
-    },
-    {
-      "id": "e97f6ecc960644b98d68baab",
-      "title": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an in",
-      "summary": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an initial $86 million, with a potenti X",
-      "category": "Defense",
-      "sourceName": "X",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12N2ozRFdxdS0wOWlBLUFYek5UNkpoZUhPdlFDNFB3VEJ4bG9kSDB1SUR2OFA0SG9FTFlUTWdObHFpQ3VfUmFEZ29RaEVjUVNLUEV3aWRoV0ZzTmlZcm00Tmc0Rm1KZDBlemxnNA?oc=5",
-      "publishedAt": "2026-12-26T13:20:00Z"
-    },
-    {
-      "id": "61ea36cd9830e11fb30d6790",
-      "title": "Iowa National Guard Soldiers complete leadership course while deployed to Europe",
-      "summary": "Two Iowa Army National Guard Soldiers assigned to the 734th Regional Support Group completed the Basic Leader Course at the 7th Army Noncommissioned Officer Academy in Grafenwöhr, Germany, while deployed to Europe in support of Atlantic Resolve. Sgt. Conner Brooner and Sgt.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582141/iowa-national-guard-soldiers-complete-leadership-course-while-deployed-europe",
-      "publishedAt": "2026-12-26T11:07:21Z"
     }
   ],
   "nextPage": "pages/page-2.json"
