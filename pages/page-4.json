@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T17:03:21Z",
+  "generatedAt": "2026-12-30T23:40:01Z",
   "articles": [
+    {
+      "id": "10f6883e8c2d373e4eda8b2b",
+      "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
+      "summary": "The Beastie Boys, an American hip-hop group, likely didn’t realize their 1994 song “Sabotage” would become one of Europe’s defining themes 32 years later.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
+      "publishedAt": "2026-12-21T17:00:00Z"
+    },
+    {
+      "id": "010ec678dc38826d47aa68e7",
+      "title": "Pentagon investigates housing concerns | MOAA Headlines",
+      "summary": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week’s MOAA headlines.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
+      "publishedAt": "2026-12-21T14:36:29Z"
+    },
+    {
+      "id": "5c00dfa3d6355fcf8cf8a9fb",
+      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+      "publishedAt": "2026-12-21T14:34:42Z"
+    },
+    {
+      "id": "948bf07de58bcc21ab3ba766",
+      "title": "Pentagon embraces generative AI but results remain unclear, review says",
+      "summary": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+      "publishedAt": "2026-12-21T13:00:00Z"
+    },
+    {
+      "id": "5788925d4969bc119dd4f604",
+      "title": "German students, American soldiers fulfill 120 Christmas wishes through Tree of Hope",
+      "summary": "Members of the Rheinland-Pfalz Sergeant Morales Club and students from Kaiserslautern BurgGymnasium presented Christmas gifts to CJD Wolfstein during the annual Tree of Hope initiative Dec. 18, 2026, in Kaiserslautern, Germany. The initiative brought together German students and U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581893/german-students-american-soldiers-fulfill-120-christmas-wishes-through-tree-hope",
+      "publishedAt": "2026-12-21T08:57:58Z"
+    },
+    {
+      "id": "c2f7c24c92e39c841fd51cc4",
+      "title": "NAVSUP FLC Puget Sound supports USS Abraham Lincoln homeport shift",
+      "summary": "Naval Supply Systems Command (NAVSUP) Fleet Logistics Center Puget Sound (FLCPS) supported the complex homeport shift of the nuclear aircraft carrier USS Abraham Lincoln (CVN 72) to Naval Base Kitsap-Bremerton on December 12, 2026. This transition directly followed the carrier’s demanding 10-month combat deployment to the U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581892/navsup-flc-puget-sound-supports-uss-abraham-lincoln-homeport-shift",
+      "publishedAt": "2026-12-21T08:36:00Z"
+    },
+    {
+      "id": "fe096a1d8c5eef207b7b11b3",
+      "title": "A wreath and kadomatsu exchange affirms U.S.-Japan ties in Yokosuka",
+      "summary": "Naval logistics partners in Yokosuka exchange holiday decorations and plan the return of a shared sporting tradition.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581890/wreath-and-kadomatsu-exchange-affirms-us-japan-ties-yokosuka",
+      "publishedAt": "2026-12-21T07:35:28Z"
+    },
+    {
+      "id": "dc44821321320618cf902d7c",
+      "title": "Boxer Amphibious Ready Group arrives in Thailand",
+      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit (MEU) arrived in Map Ta Phut and the Sattahip naval area for a scheduled port visit, Dec. 21, 2026.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
+      "publishedAt": "2026-12-21T07:21:54Z"
+    },
+    {
+      "id": "64c797386178fca2f8b6ef0e",
+      "title": "USO delivers holiday cheer to single Sailors in Western Australia",
+      "summary": "Thousands of miles from family and friends, single U.S. Navy Sailors assigned to Naval Support Activity (NSA) Stirling in Western Australia received a welcome reminder of home this week as leadership delivered holiday care packages donated by the USO.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
+      "publishedAt": "2026-12-21T07:05:24Z"
+    },
+    {
+      "id": "0b1696e544573f37d30961c7",
+      "title": "A quiet tribute: Indiana chaplain honors late husband who inspired her National Guard service",
+      "summary": "Following the Wreaths Across America ceremony in Madison, Chaplain (Maj.) Martha Lasher brings her late husband’s favorite ceremonial horse to his headstone.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/581888/quiet-tribute-indiana-chaplain-honors-late-husband-who-inspired-her-national-guard-service",
+      "publishedAt": "2026-12-21T04:21:41Z"
+    },
     {
       "id": "2ad65dab5cad1b16723acd22",
       "title": "Echo Battery, 6-52 ADA, 35th ADA BDE and ROK 122nd Mechanized Infantry BN Soldiers Deliver Holiday Cheer to Pocheon Orphanage",

@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T17:03:21Z",
+  "generatedAt": "2026-12-30T23:40:01Z",
   "articles": [
+    {
+      "id": "d895d98d752acc7d0f4baa79",
+      "title": "Trump, Hegseth post about Cuba strikes",
+      "summary": "U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
+      "publishedAt": "2026-12-28T14:49:02Z"
+    },
+    {
+      "id": "3e7cd2a46bacf0368e16662f",
+      "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
+      "summary": "This post has been updated with additional information from the White House and naval drone analysts. Four F-35s dropped stand-off munitions on unmanned system facilities at La Habana Naval Shipyard in Havana to destroy Cuban drone and missile facilities last night, according to U.S. officials.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+      "publishedAt": "2026-12-28T14:19:43Z"
+    },
+    {
+      "id": "8e5fe021f5b72aca27178326",
+      "title": "From congressional investigations to a new drone command: 2027 preview",
+      "summary": "The Department of Defense will also weigh options for a new homeland base in 2027.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
+      "publishedAt": "2026-12-28T14:00:00Z"
+    },
+    {
+      "id": "f13398ee28891e24de03aa10",
+      "title": "Blasts heard in Havana as US strikes Cuba",
+      "summary": "The U.S. military on Monday struck what President Trump described as a drone making facility in Havana, Cuba.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
+      "publishedAt": "2026-12-28T13:44:43Z"
+    },
+    {
+      "id": "fbb6d352fc777a7e8d896dd4",
+      "title": "Pentagon’s new handbook on counter-drone tactics calls for ‘adapting faster than the adversary’",
+      "summary": "The “fundamentals” draw from years of lessons learned in the Middle East and Europe, noting the speed at which enemies can adapt their own tactics. The post Pentagon’s new handbook on counter-drone tactics calls for ‘adapting faster than the adversary’ appeared first on Task & Purpose .",
+      "category": "Defense",
+      "sourceName": "Task & Purpose",
+      "sourceUrl": "https://taskandpurpose.com/tech-tactics/pentagon-handbook-drone-defense-adaptation/",
+      "publishedAt": "2026-12-28T13:00:00Z"
+    },
+    {
+      "id": "08f6b6b1fb416ab68c65b9f1",
+      "title": "Trump says US hit military targets in Cuba",
+      "summary": "President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long threatening its communist leadership.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
+      "publishedAt": "2026-12-28T10:10:20Z"
+    },
+    {
+      "id": "ad7c7096eaa7c415b320ef55",
+      "title": "U.S. Army Europe and Africa Band and Chorus wows Wiesbaden; develops future of band leadership",
+      "summary": "Hundreds of people packed the Wiesbaden Kurhaus Dec. 11, in Wiesbaden, Germany, for the annual U.S. Army Garrison Wiesbaden German-American Holiday Friendship Concert featuring a performance by the U.S. Army Europe and Africa Band and Chorus.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582151/us-army-europe-and-africa-band-and-chorus-wows-wiesbaden-develops-future-band-leadership",
+      "publishedAt": "2026-12-28T08:54:19Z"
+    },
+    {
+      "id": "2763176c54fdc6292017e999",
+      "title": "Boxer Amphibious Ready Group departs Thailand",
+      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit completed a scheduled port visit to Map Ta Phut and the Sattahip naval district, departing the Gulf of Thailand, Dec. 26, 2026. The visit underscored the warmth and mutual trust that define the U.S.-Thai relationship.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582149/boxer-amphibious-ready-group-departs-thailand",
+      "publishedAt": "2026-12-28T02:28:43Z"
+    },
+    {
+      "id": "15c6d5b39fba0962f5e06e88",
+      "title": "DW News. . US military activity near Cuba is raising questions. A US Navy warship has been spotted close to the Cuban coast, while reports suggest additional aircraft have been deployed to Florida. Is Washington preparin",
+      "summary": "DW News. . US military activity near Cuba is raising questions. A US Navy warship has been spotted close to the Cuban coast, while reports suggest additional aircraft have been deployed to Florida. Is Washington preparing for military action? DW asked a specialist on Cuba and former US diplomat what to expect. #dwnews Facebook",
+      "category": "Navy",
+      "sourceName": "Facebook",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0J6eHhxRWtfUXpzUDhfTzNINDZPYzFzU25Uakl3WFpCMU1kQzIxNmJsMkI2eVdTb2hPU05aNGZvTE9HSTFleWhRcDZ3VmRTVnpucnVYOW8xMXF3U1U4RGhWelFLVUpucWRnOWZRQWdwZjU1eWZqZ0hNd1oteFpOd19VV2VnaURhdEM5VERFdjlHWkktbnBOb1pUMTF6VGplNW1mbmFNWEZtQ0VZcE52SHlfWl9pTFE?oc=5",
+      "publishedAt": "2026-12-27T01:00:29Z"
+    },
+    {
+      "id": "3181dede52109614f4e5a4ff",
+      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+      "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+      "publishedAt": "2026-12-26T18:58:15Z"
+    },
     {
       "id": "e97f6ecc960644b98d68baab",
       "title": "🇺🇸 The Pentagon is accelerating the development of powerful 500-kilowatt laser guns to protect U.S. military forces against drone swarms. Lockheed Martin and nLIGHT are developing the weapons under agreements worth an in",
@@ -271,96 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582075/class-57-graduates-wisconsin-challenge-academy",
       "publishedAt": "2026-12-22T21:52:47Z"
-    },
-    {
-      "id": "710583c1b766155e95dbe14b",
-      "title": "Celebrating 250 years of service with Christmas carols and cookies",
-      "summary": "CAMP WILLIAMS, Utah — On a snowy December 12th, chaplains from the Utah National Guard sang Christmas carols in Sunrise Hall on Camp Williams, 2026. The annual Chaplain Christmas Caroling and Cookies event invited all servicemembers and their families for a warm celebration of the season.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582064/celebrating-250-years-service-with-christmas-carols-and-cookies",
-      "publishedAt": "2026-12-22T21:41:39Z"
-    },
-    {
-      "id": "5ec0921afb72b6b79ed97435",
-      "title": "South Dakota National Guard Logistics Team Earns Back-to-Back National Recognition",
-      "summary": "The South Dakota National Guard earned national recognition this month, receiving the fiscal year 2026 Command Maintenance Discipline Program Award during the Logistics National Workshop in North Little Rock, Ark., Dec. 10. Col.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582070/south-dakota-national-guard-logistics-team-earns-back-back-national-recognition",
-      "publishedAt": "2026-12-22T21:41:18Z"
-    },
-    {
-      "id": "a6c5cd0fa05fe0c99edb663b",
-      "title": "Inaugural data forum focuses on building a more lethal, interoperable, data-driven force",
-      "summary": "Senior U.S. Army and allied leaders convened at the inaugural Armed Forces Communications and Electronics Association Annual Data Forum in Alexandria, Virginia, Nov. 19–20, 2026, to advance the Army’s transition from a network-centric to a secure, data-centric force. Honoring the legacy of retired U.S. Army Lt. Gen.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582067/inaugural-data-forum-focuses-building-more-lethal-interoperable-data-driven-force",
-      "publishedAt": "2026-12-22T21:00:20Z"
-    },
-    {
-      "id": "87a6a69900c1b1edc175de4e",
-      "title": "Inaugural data forum drives interoperable, data-driven, lethal Army",
-      "summary": "Senior U.S. Army and allied leaders convened at the inaugural Armed Forces Communications and Electronics Association Annual Data Forum in Alexandria, Virginia, Nov. 19–20, 2026, to advance the Army’s transition from a network-centric to a secure, data-centric force. Honoring the legacy of retired U.S. Army Lt. Gen.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582067/inaugural-data-forum-drives-interoperable-data-driven-lethal-army",
-      "publishedAt": "2026-12-22T21:00:20Z"
-    },
-    {
-      "id": "6e0fd1df2b297ef75238f23a",
-      "title": "South Dakota National Guard Soldier Captures World Endurance Title in Texas",
-      "summary": "South Dakota Army National Guard Master Sgt. Paul Hoffman captured a world title at the 2026 DEKA FIT World Championship at the Fort Worth Convention Center, Dec. 10, before immediately returning to his hotel room to complete a paper for the U.S. Army Sergeants Major Academy.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582065/south-dakota-national-guard-soldier-captures-world-endurance-title-texas",
-      "publishedAt": "2026-12-22T20:51:21Z"
-    },
-    {
-      "id": "c841b5f7fb14f2756b6e819b",
-      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
-      "summary": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
-      "publishedAt": "2026-12-22T20:49:26Z"
-    },
-    {
-      "id": "a4cea3d563fc96be49baf496",
-      "title": "Kentucky National Guard Celebrates Promotion of Col. Noy Boriboune",
-      "summary": "U.S. Army Col. Noy Boriboune was promoted after more than 30 years of service in the Kentucky National Guard. During the ceremony, she reflected on the mentorship, challenges and relationships that shaped her career, encouraging young Soldiers and leaders to embrace opportunities for growth, seek mentorship and remain open to constructive feedback.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582057/kentucky-national-guard-celebrates-promotion-col-noy-boriboune",
-      "publishedAt": "2026-12-22T20:11:56Z"
-    },
-    {
-      "id": "031a712ad5464109e6db4f93",
-      "title": "Hawaiʻi National Guard Concludes Operation Hoʻopauahi 2026",
-      "summary": "The Hawaiʻi National Guard (HING) has concluded Operation Hoʻopauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies across the state.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582039/hawaii-national-guard-concludes-operation-hoopauahi-2026",
-      "publishedAt": "2026-12-22T19:11:58Z"
-    },
-    {
-      "id": "9bbe2e4ceda76950eed05f2a",
-      "title": "Corps of Engineers, City of La Crosse Partner on $3 Million Flood Risk Feasibility Study",
-      "summary": "The U.S. Army Corps of Engineers, St. Paul District, and the city of La Crosse officially launched a three-year, $3 million joint feasibility study to identify long-term solutions to riverine flood risk within the city’s north side.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582040/corps-engineers-city-la-crosse-partner-3-million-flood-risk-feasibility-study",
-      "publishedAt": "2026-12-22T18:53:33Z"
-    },
-    {
-      "id": "282ccde6a2499acf38a9a824",
-      "title": "Greenland wants prosperity payoff from US and Danish military buildup",
-      "summary": "Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy as local firms find ways to scale up to cope with rising demand.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
-      "publishedAt": "2026-12-22T18:00:00Z"
     }
   ],
   "nextPage": "page-3.json"

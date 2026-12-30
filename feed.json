@@ -1,7 +1,106 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T17:03:21Z",
+  "generatedAt": "2026-12-30T23:40:01Z",
   "articles": [
+    {
+      "id": "832e9e6d93528415cdf2f8b0",
+      "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
+      "summary": "The Chinese Navy is looking to field sixth-generation fighters from its aircraft carriers, according to the Pentagon’s annual report on Beijing’s military power. China’s next-generation fighter development efforts may include a naval variant, reads the 2026 China Military Power Report.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/30/china-studying-6th-generation-carrier-fighter-says-pentagon",
+      "publishedAt": "2026-12-30T22:42:07Z"
+    },
+    {
+      "id": "84063fee9309d81803eb786a",
+      "title": "Losing the leap second – International timekeeping body approves major change to UTC",
+      "summary": "The U.S. Naval Observatory will continue to monitor differences between Coordinated Universal Time (UTC) and the Earth's rotation, but 2027 will bring a change in what role leap seconds play in international timekeeping.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582300/losing-leap-second-international-timekeeping-body-approves-major-change-utc",
+      "publishedAt": "2026-12-30T21:40:21Z"
+    },
+    {
+      "id": "65f02c3cfb0679d7d830d902",
+      "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+      "summary": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.",
+      "category": "Marine Corps",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+      "publishedAt": "2026-12-30T19:36:07Z"
+    },
+    {
+      "id": "fc98faf1d0e4703ee9bee00b",
+      "title": "ILLINOIS ARMY NATIONAL GUARD NOMINATES CHIEF WARRANT OFFICER 2 KATE L. DURBIN FOR PRESTIGIOUS GENERAL DOUGLAS MACARTHUR LEADERSHIP AWARD",
+      "summary": "The Illinois Army National Guard nominated Chief Warrant Officer 2 Kate L. Durbin, Human Resources Technician for the 65th Troop Command Brigade, for the 2026 General Douglas MacArthur Leadership Award.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582293/illinois-army-national-guard-nominates-chief-warrant-officer-2-kate-l-durbin-prestigious-general-douglas-macarthur-leadership-award",
+      "publishedAt": "2026-12-30T19:19:21Z"
+    },
+    {
+      "id": "ba94cc50d459e5722d50d54c",
+      "title": "Naval Medical Forces Development Command Holds Change of Command",
+      "summary": "U.S. Navy Capt. Darryl Arfsten relieved U.S. Navy Rear Adm. Walter Brafford as commander, Naval Medical Forces Development Command (NMFDC) during a change of command ceremony at Joint Base San Antonio-Fort Sam Houston, Dec. 30, 2026.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582291/naval-medical-forces-development-command-holds-change-command",
+      "publishedAt": "2026-12-30T19:16:16Z"
+    },
+    {
+      "id": "c3ab34aeb23df13a20786a65",
+      "title": "US Army accepts first M1E3 Abrams prototype",
+      "summary": "General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid propulsion, among other changes.",
+      "category": "Army",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+      "publishedAt": "2026-12-30T18:49:25Z"
+    },
+    {
+      "id": "d3698c46a03531be0da0128b",
+      "title": "USACE conducts emergency repairs to Old Sacramento floodwall",
+      "summary": "The U.S. Army Corps of Engineers Sacramento District is conducting emergency repairs along the Old Sacramento floodwall, filling underground cavities to restore foundation support and maintain the integrity of the city's flood protection system.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582289/usace-conducts-emergency-repairs-old-sacramento-floodwall",
+      "publishedAt": "2026-12-30T18:42:01Z"
+    },
+    {
+      "id": "a25e28221df0b9d79790d319",
+      "title": "USACE conducts emergency repairs to Old Sacramento floodwall",
+      "summary": "The U.S. Army Corps of Engineers Sacramento District is conducting emergency repairs along the Old Sacramento floodwall, filling underground cavities to restore foundation support and maintain the integrity of the city's flood protection system.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582290/usace-conducts-emergency-repairs-old-sacramento-floodwall",
+      "publishedAt": "2026-12-30T18:42:01Z"
+    },
+    {
+      "id": "a9893df0ce1d526d35a637ae",
+      "title": "CASCOM Soldiers Build Camaraderie Through Holiday Block Leave Activities",
+      "summary": "FORT LEE, Va. – Soldiers remaining at Fort Lee during Holiday Block Leave (HBL) participated in recreational activities designed to boost morale, strengthen camaraderie and promote resilience throughout the holiday season. The U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582284/cascom-soldiers-build-camaraderie-through-holiday-block-leave-activities",
+      "publishedAt": "2026-12-30T18:21:10Z"
+    },
+    {
+      "id": "c8350916511638e6ed0602e0",
+      "title": "China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon",
+      "summary": "The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting “pressure” on Taiwan.",
+      "category": "Defense",
+      "sourceName": "Breaking Defense",
+      "sourceUrl": "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/",
+      "publishedAt": "2026-12-30T18:09:34Z"
+    },
+    {
+      "id": "51e4e8623b00af9486d720c4",
+      "title": "5th Armored Brigade honors civilian for 38 years of federal service.",
+      "summary": "Daniel Erives, a Department of the Army civilian in the 5th Armored Brigade, First Army, communications section, retires at Fort Bliss, Texas, after 38 years of combined federal service spanning the U.S. Marine Corps, Air Force Reserve, and Department of the Army.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582283/5th-armored-brigade-honors-civilian-38-years-federal-service",
+      "publishedAt": "2026-12-30T18:06:57Z"
+    },
     {
       "id": "90fffdff82d75e931a8f3a29",
       "title": "Pentagon Annual Report on Chinese Military and Security Developments",
@@ -10,15 +109,6 @@
       "sourceName": "USNI News",
       "sourceUrl": "https://news.usni.org/2026/12/30/pentagon-annual-report-on-chinese-military-and-security-developments-3",
       "publishedAt": "2026-12-30T14:52:10Z"
-    },
-    {
-      "id": "d4a1f1588040460859c9ae8f",
-      "title": "GMA News. . South Korean activists protest against U.S. military actions in Cuba | GMA News WATCH: Dozens of South Korean activists staged a protest outside the U.S. Embassy in Seoul on Tuesday, Dec. 29, condemning the U",
-      "summary": "GMA News. . South Korean activists protest against U.S. military actions in Cuba | GMA News WATCH: Dozens of South Korean activists staged a protest outside the U.S. Embassy in Seoul on Tuesday, Dec. 29, condemning the U.S. airstrikes on Cuba.",
-      "category": "Defense",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONFZESmpDWTF0NmZFMndVODBZUEtIbnlJdXkteHJVWnJRSUZvT1NkdGxXd09sLTZJNUp0QXltQVhQa0JZZjB3TmFuUWctRkg0YzF1LUNmUFZ0TWJwdmR6M3ozZ1BPakhaUVc5YUdKZDZmel9wU3ljM3RsNkRUVWF2cnVnbUM0UUNMTW1jUEZ1ZHV5bTRUVThSWl9Ic2lzYXExdlAwTWpnQmNqa3JpcUlieGZfNVlaaXBTN0l0QzZFRThSUVlzVkdEOW9Uc0JnZw?oc=5",
-      "publishedAt": "2026-12-30T09:13:42Z"
     },
     {
       "id": "3b63f5471e1225b187518daf",
@@ -271,96 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582166/kentucky-army-national-guard-officer-promoted-lieutenant-colonel",
       "publishedAt": "2026-12-28T15:39:04Z"
-    },
-    {
-      "id": "d895d98d752acc7d0f4baa79",
-      "title": "Trump, Hegseth post about Cuba strikes",
-      "summary": "U.S. President Donald Trump and Secretary of Defense Pete Hegseth posted on social media about the Monday airstrikes against Cuba.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/",
-      "publishedAt": "2026-12-28T14:49:02Z"
-    },
-    {
-      "id": "3e7cd2a46bacf0368e16662f",
-      "title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana",
-      "summary": "This post has been updated with additional information from the White House and naval drone analysts. Four F-35s dropped stand-off munitions on unmanned system facilities at La Habana Naval Shipyard in Havana to destroy Cuban drone and missile facilities last night, according to U.S. officials.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
-      "publishedAt": "2026-12-28T14:19:43Z"
-    },
-    {
-      "id": "8e5fe021f5b72aca27178326",
-      "title": "From congressional investigations to a new drone command: 2027 preview",
-      "summary": "The Department of Defense will also weigh options for a new homeland base in 2027.",
-      "category": "Defense",
-      "sourceName": "Breaking Defense",
-      "sourceUrl": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/",
-      "publishedAt": "2026-12-28T14:00:00Z"
-    },
-    {
-      "id": "f13398ee28891e24de03aa10",
-      "title": "Blasts heard in Havana as US strikes Cuba",
-      "summary": "The U.S. military on Monday struck what President Trump described as a drone making facility in Havana, Cuba.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/",
-      "publishedAt": "2026-12-28T13:44:43Z"
-    },
-    {
-      "id": "fbb6d352fc777a7e8d896dd4",
-      "title": "Pentagon’s new handbook on counter-drone tactics calls for ‘adapting faster than the adversary’",
-      "summary": "The “fundamentals” draw from years of lessons learned in the Middle East and Europe, noting the speed at which enemies can adapt their own tactics. The post Pentagon’s new handbook on counter-drone tactics calls for ‘adapting faster than the adversary’ appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/tech-tactics/pentagon-handbook-drone-defense-adaptation/",
-      "publishedAt": "2026-12-28T13:00:00Z"
-    },
-    {
-      "id": "08f6b6b1fb416ab68c65b9f1",
-      "title": "Trump says US hit military targets in Cuba",
-      "summary": "President Donald Trump said on Monday that the U.S. had struck military facilities and destroyed weapons in Cuba's capital Havana after long threatening its communist leadership.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/",
-      "publishedAt": "2026-12-28T10:10:20Z"
-    },
-    {
-      "id": "ad7c7096eaa7c415b320ef55",
-      "title": "U.S. Army Europe and Africa Band and Chorus wows Wiesbaden; develops future of band leadership",
-      "summary": "Hundreds of people packed the Wiesbaden Kurhaus Dec. 11, in Wiesbaden, Germany, for the annual U.S. Army Garrison Wiesbaden German-American Holiday Friendship Concert featuring a performance by the U.S. Army Europe and Africa Band and Chorus.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582151/us-army-europe-and-africa-band-and-chorus-wows-wiesbaden-develops-future-band-leadership",
-      "publishedAt": "2026-12-28T08:54:19Z"
-    },
-    {
-      "id": "2763176c54fdc6292017e999",
-      "title": "Boxer Amphibious Ready Group departs Thailand",
-      "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit completed a scheduled port visit to Map Ta Phut and the Sattahip naval district, departing the Gulf of Thailand, Dec. 26, 2026. The visit underscored the warmth and mutual trust that define the U.S.-Thai relationship.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582149/boxer-amphibious-ready-group-departs-thailand",
-      "publishedAt": "2026-12-28T02:28:43Z"
-    },
-    {
-      "id": "15c6d5b39fba0962f5e06e88",
-      "title": "DW News. . US military activity near Cuba is raising questions. A US Navy warship has been spotted close to the Cuban coast, while reports suggest additional aircraft have been deployed to Florida. Is Washington preparin",
-      "summary": "DW News. . US military activity near Cuba is raising questions. A US Navy warship has been spotted close to the Cuban coast, while reports suggest additional aircraft have been deployed to Florida. Is Washington preparing for military action? DW asked a specialist on Cuba and former US diplomat what to expect. #dwnews Facebook",
-      "category": "Navy",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0J6eHhxRWtfUXpzUDhfTzNINDZPYzFzU25Uakl3WFpCMU1kQzIxNmJsMkI2eVdTb2hPU05aNGZvTE9HSTFleWhRcDZ3VmRTVnpucnVYOW8xMXF3U1U4RGhWelFLVUpucWRnOWZRQWdwZjU1eWZqZ0hNd1oteFpOd19VV2VnaURhdEM5VERFdjlHWkktbnBOb1pUMTF6VGplNW1mbmFNWEZtQ0VZcE52SHlfWl9pTFE?oc=5",
-      "publishedAt": "2026-12-27T01:00:29Z"
-    },
-    {
-      "id": "3181dede52109614f4e5a4ff",
-      "title": "US Navy ship spotted off Cuba as fears of military strike mount",
-      "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-      "publishedAt": "2026-12-26T18:58:15Z"
     }
   ],
   "nextPage": "pages/page-2.json"
