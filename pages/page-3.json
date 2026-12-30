@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T23:43:00Z",
+  "generatedAt": "2026-12-30T06:36:55Z",
   "articles": [
+    {
+      "id": "4d7338a1324ec684350118ab",
+      "title": "From training to reality: Tennessee National Guard medic renders aid in Memphis",
+      "summary": "Tennessee Army National Guard Spc. William Fite applied his combat medic training to render emergency medical aid to three shooting victims in Memphis, Tennessee, Dec. 20, 2026, while supporting the Memphis Safe Task Force.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582020/training-reality-tennessee-national-guard-medic-renders-aid-memphis",
+      "publishedAt": "2026-12-22T17:20:44Z"
+    },
+    {
+      "id": "6c02a60ea088ad2e2b4a7099",
+      "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
+      "summary": "The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.",
+      "category": "Navy",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
+      "publishedAt": "2026-12-22T15:31:28Z"
+    },
+    {
+      "id": "c0fd4418fad521cde4a6691b",
+      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+      "publishedAt": "2026-12-22T14:42:00Z"
+    },
     {
       "id": "a758873b83c9cd05a09b6e97",
       "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
@@ -334,33 +361,7 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581885/peace-through-strength-people-and-capabilities-behind-us-vietnam-partnership",
       "publishedAt": "2026-12-21T01:37:57Z"
-    },
-    {
-      "id": "13abd3e92e981f01475dd4e5",
-      "title": "Picatinny Arsenal lays 186 wreaths in expanded tribute to the fallen",
-      "summary": "PICATINNY ARSENAL, N.J. - U.S. Army Garrison Picatinny Arsenal officials, along with the assistance of the Picatinny Arsenal Historical Society (PAHS) and community volunteers, conducted a wreath laying ceremony Dec. 17 in coordination with the nation’s annual Wreaths Across America observances.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581883/picatinny-arsenal-lays-186-wreaths-expanded-tribute-fallen",
-      "publishedAt": "2026-12-20T13:42:21Z"
-    },
-    {
-      "id": "4aaa36726ff43226e212509f",
-      "title": "169th Fighter Wing makes final four in U.S. Air Force strategic basing decision for the F-35",
-      "summary": "The U.S. Air Force announced this week that McEntire Joint National Guard Base, home of the South Carolina Air National Guard’s 169th Fighter Wing, is one of four Air National Guard locations under consideration in the next strategic basing decision for the F-35A Lightning II.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581882/169th-fighter-wing-makes-final-four-us-air-force-strategic-basing-decision-f-35",
-      "publishedAt": "2026-12-20T01:07:54Z"
-    },
-    {
-      "id": "82e8959962f4d52d856fdc7d",
-      "title": "Davis-Monthan mourns loss of two Airmen, spouse",
-      "summary": "U.S. Air Force 1st Lt. Dillon Bronzoulis and 1st Lt. Evan Patterson, assigned to the 79th Rescue Squadron at Davis-Monthan Air Force Base, died following a multi-vehicle accident in Tucson, Arizona, Dec. 18, 2026.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581881/davis-monthan-mourns-loss-two-airmen-spouse",
-      "publishedAt": "2026-12-19T23:44:39Z"
     }
-  ]
+  ],
+  "nextPage": "page-4.json"
 }
