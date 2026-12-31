@@ -1,5 +1,68 @@
 [
   {
+    "id": "ac3c62bda98f762e14529bc8",
+    "title": "FROM AFRICA TO AMERICA: An Airman’s Journey to Becoming a Medical Officer",
+    "summary": "Mohammed Ewuntoma's passion for biology led him to pursue and earn a Doctorate of Medicine. Then his belief in service led to join the United States Navy, now serving aboard USS Boxer (LHD 4). Now he's ready to resume his work in medicine, this time as a naval medical officer.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582316/africa-america-airmans-journey-becoming-medical-officer",
+    "publishedAt": "2026-12-31T16:13:52Z"
+  },
+  {
+    "id": "d8dc5760175adf19b71e200f",
+    "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
+    "summary": "Lockheed Martin held its first flight test for a ramjet-powered maritime strike Precision Strike Missile variant for a U.S. Army program that plans to hit ships out to 539 nautical miles.",
+    "category": "Army",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
+    "publishedAt": "2026-12-31T15:41:40Z"
+  },
+  {
+    "id": "cbf4d2eb3058c2ac05445b8e",
+    "title": "A quarter-century of remembrance: Federal workforce keeps promise to Never Forget",
+    "summary": "Twenty-five years after the morning that reshaped the nation and redefined American resolve, the Defense Supply Center Columbus and Defense Supply Center Richmond communities proved that time has not diminished the promise to never forget.",
+    "category": "Defense",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582315/quarter-century-remembrance-federal-workforce-keeps-promise-never-forget",
+    "publishedAt": "2026-12-31T14:49:59Z"
+  },
+  {
+    "id": "597b0976e248da567f49c03c",
+    "title": "Army Ranger, surfer, becomes engine behind rugby team",
+    "summary": "In the closing minutes of the All-Army women’s rugby championship match vs. Navy, Army Capt. Naomi Colin steadied her heartbeat, like she had done while riding the rip currents of the Pacific Ocean. She and her Soldier teammates had just fallen behind Navy, 17-15, with less than two minutes in regulation.",
+    "category": "Army",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582314/army-ranger-surfer-becomes-engine-behind-rugby-team",
+    "publishedAt": "2026-12-31T14:47:37Z"
+  },
+  {
+    "id": "fa1c91052c3a2e67e6d34054",
+    "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+    "summary": "Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.",
+    "category": "Defense",
+    "sourceName": "Defense News",
+    "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+    "publishedAt": "2026-12-31T14:44:49Z"
+  },
+  {
+    "id": "5335af8021518dbbc65dd327",
+    "title": "USNI News 2026: A Year in Photos",
+    "summary": "From strike group departures to record-breaking fleet exercises off the East Coast to tank battles in the streets of Taiwan and amphibious assaults on the Turkish coast — these are our favorite photos USNI News staff and correspondents took in 2026. Homecomings and Departures USNI News was at the pier when USS George H.W.",
+    "category": "Defense",
+    "sourceName": "USNI News",
+    "sourceUrl": "https://news.usni.org/2026/12/31/usni-news-2026-a-year-in-photos",
+    "publishedAt": "2026-12-31T14:18:35Z"
+  },
+  {
+    "id": "b6b3e4dae4dc46340b37df5d",
+    "title": "NUWC Division Newport manager earns Navy’s Superior Civilian Service Award",
+    "summary": "Pat Eno, principal technical manager and head of the Naval Undersea Warfare Center (NUWC) Division Newport Sensors and Sonar Systems Department, has earned the Department of the Navy Superior Civilian Service Award. The second-highest honorary civilian award bestowed by the U.S.",
+    "category": "Navy",
+    "sourceName": "DVIDS U.S. Military News",
+    "sourceUrl": "https://www.dvidshub.net/news/582311/nuwc-division-newport-manager-earns-navys-superior-civilian-service-award",
+    "publishedAt": "2026-12-31T13:53:57Z"
+  },
+  {
     "id": "2312eb85da5a7bfeaaec9c7c",
     "title": "Air National Guard’s 2026: Record deployments, domestic ops, and wartime readiness",
     "summary": "The Air National Guard activated more than 6,500 Airmen from more than 40 wings in 15 days for Operation Epic Fury, reportedly its fastest and largest deployment ever.",
@@ -1087,86 +1150,5 @@
     "sourceName": "Defense News",
     "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
     "publishedAt": "2026-12-21T17:29:28Z"
-  },
-  {
-    "id": "10f6883e8c2d373e4eda8b2b",
-    "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
-    "summary": "The Beastie Boys, an American hip-hop group, likely didn’t realize their 1994 song “Sabotage” would become one of Europe’s defining themes 32 years later.",
-    "category": "Defense",
-    "sourceName": "Breaking Defense",
-    "sourceUrl": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
-    "publishedAt": "2026-12-21T17:00:00Z"
-  },
-  {
-    "id": "010ec678dc38826d47aa68e7",
-    "title": "Pentagon investigates housing concerns | MOAA Headlines",
-    "summary": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week’s MOAA headlines.",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
-    "publishedAt": "2026-12-21T14:36:29Z"
-  },
-  {
-    "id": "5c00dfa3d6355fcf8cf8a9fb",
-    "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
-    "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-    "publishedAt": "2026-12-21T14:34:42Z"
-  },
-  {
-    "id": "948bf07de58bcc21ab3ba766",
-    "title": "Pentagon embraces generative AI but results remain unclear, review says",
-    "summary": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
-    "category": "Defense",
-    "sourceName": "Defense News",
-    "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
-    "publishedAt": "2026-12-21T13:00:00Z"
-  },
-  {
-    "id": "5788925d4969bc119dd4f604",
-    "title": "German students, American soldiers fulfill 120 Christmas wishes through Tree of Hope",
-    "summary": "Members of the Rheinland-Pfalz Sergeant Morales Club and students from Kaiserslautern BurgGymnasium presented Christmas gifts to CJD Wolfstein during the annual Tree of Hope initiative Dec. 18, 2026, in Kaiserslautern, Germany. The initiative brought together German students and U.S.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581893/german-students-american-soldiers-fulfill-120-christmas-wishes-through-tree-hope",
-    "publishedAt": "2026-12-21T08:57:58Z"
-  },
-  {
-    "id": "c2f7c24c92e39c841fd51cc4",
-    "title": "NAVSUP FLC Puget Sound supports USS Abraham Lincoln homeport shift",
-    "summary": "Naval Supply Systems Command (NAVSUP) Fleet Logistics Center Puget Sound (FLCPS) supported the complex homeport shift of the nuclear aircraft carrier USS Abraham Lincoln (CVN 72) to Naval Base Kitsap-Bremerton on December 12, 2026. This transition directly followed the carrier’s demanding 10-month combat deployment to the U.S.",
-    "category": "Navy",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581892/navsup-flc-puget-sound-supports-uss-abraham-lincoln-homeport-shift",
-    "publishedAt": "2026-12-21T08:36:00Z"
-  },
-  {
-    "id": "fe096a1d8c5eef207b7b11b3",
-    "title": "A wreath and kadomatsu exchange affirms U.S.-Japan ties in Yokosuka",
-    "summary": "Naval logistics partners in Yokosuka exchange holiday decorations and plan the return of a shared sporting tradition.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581890/wreath-and-kadomatsu-exchange-affirms-us-japan-ties-yokosuka",
-    "publishedAt": "2026-12-21T07:35:28Z"
-  },
-  {
-    "id": "dc44821321320618cf902d7c",
-    "title": "Boxer Amphibious Ready Group arrives in Thailand",
-    "summary": "The Boxer Amphibious Ready Group (BOXARG) and embarked 11th Expeditionary Unit (MEU) arrived in Map Ta Phut and the Sattahip naval area for a scheduled port visit, Dec. 21, 2026.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
-    "publishedAt": "2026-12-21T07:21:54Z"
-  },
-  {
-    "id": "64c797386178fca2f8b6ef0e",
-    "title": "USO delivers holiday cheer to single Sailors in Western Australia",
-    "summary": "Thousands of miles from family and friends, single U.S. Navy Sailors assigned to Naval Support Activity (NSA) Stirling in Western Australia received a welcome reminder of home this week as leadership delivered holiday care packages donated by the USO.",
-    "category": "Defense",
-    "sourceName": "DVIDS U.S. Military News",
-    "sourceUrl": "https://www.dvidshub.net/news/581889/uso-delivers-holiday-cheer-single-sailors-western-australia",
-    "publishedAt": "2026-12-21T07:05:24Z"
   }
 ]

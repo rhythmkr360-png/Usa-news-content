@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:31:41Z",
+  "generatedAt": "2026-12-31T17:15:48Z",
   "articles": [
+    {
+      "id": "ac3c62bda98f762e14529bc8",
+      "title": "FROM AFRICA TO AMERICA: An Airman’s Journey to Becoming a Medical Officer",
+      "summary": "Mohammed Ewuntoma's passion for biology led him to pursue and earn a Doctorate of Medicine. Then his belief in service led to join the United States Navy, now serving aboard USS Boxer (LHD 4). Now he's ready to resume his work in medicine, this time as a naval medical officer.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582316/africa-america-airmans-journey-becoming-medical-officer",
+      "publishedAt": "2026-12-31T16:13:52Z"
+    },
+    {
+      "id": "d8dc5760175adf19b71e200f",
+      "title": "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program",
+      "summary": "Lockheed Martin held its first flight test for a ramjet-powered maritime strike Precision Strike Missile variant for a U.S. Army program that plans to hit ships out to 539 nautical miles.",
+      "category": "Army",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/31/lockheed-martin-tests-ramjet-missile-for-army-maritime-strike-program",
+      "publishedAt": "2026-12-31T15:41:40Z"
+    },
+    {
+      "id": "cbf4d2eb3058c2ac05445b8e",
+      "title": "A quarter-century of remembrance: Federal workforce keeps promise to Never Forget",
+      "summary": "Twenty-five years after the morning that reshaped the nation and redefined American resolve, the Defense Supply Center Columbus and Defense Supply Center Richmond communities proved that time has not diminished the promise to never forget.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582315/quarter-century-remembrance-federal-workforce-keeps-promise-never-forget",
+      "publishedAt": "2026-12-31T14:49:59Z"
+    },
+    {
+      "id": "597b0976e248da567f49c03c",
+      "title": "Army Ranger, surfer, becomes engine behind rugby team",
+      "summary": "In the closing minutes of the All-Army women’s rugby championship match vs. Navy, Army Capt. Naomi Colin steadied her heartbeat, like she had done while riding the rip currents of the Pacific Ocean. She and her Soldier teammates had just fallen behind Navy, 17-15, with less than two minutes in regulation.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582314/army-ranger-surfer-becomes-engine-behind-rugby-team",
+      "publishedAt": "2026-12-31T14:47:37Z"
+    },
+    {
+      "id": "fa1c91052c3a2e67e6d34054",
+      "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+      "summary": "Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+      "publishedAt": "2026-12-31T14:44:49Z"
+    },
+    {
+      "id": "5335af8021518dbbc65dd327",
+      "title": "USNI News 2026: A Year in Photos",
+      "summary": "From strike group departures to record-breaking fleet exercises off the East Coast to tank battles in the streets of Taiwan and amphibious assaults on the Turkish coast — these are our favorite photos USNI News staff and correspondents took in 2026. Homecomings and Departures USNI News was at the pier when USS George H.W.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/31/usni-news-2026-a-year-in-photos",
+      "publishedAt": "2026-12-31T14:18:35Z"
+    },
+    {
+      "id": "b6b3e4dae4dc46340b37df5d",
+      "title": "NUWC Division Newport manager earns Navy’s Superior Civilian Service Award",
+      "summary": "Pat Eno, principal technical manager and head of the Naval Undersea Warfare Center (NUWC) Division Newport Sensors and Sonar Systems Department, has earned the Department of the Navy Superior Civilian Service Award. The second-highest honorary civilian award bestowed by the U.S.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582311/nuwc-division-newport-manager-earns-navys-superior-civilian-service-award",
+      "publishedAt": "2026-12-31T13:53:57Z"
+    },
     {
       "id": "2312eb85da5a7bfeaaec9c7c",
       "title": "Air National Guard’s 2026: Record deployments, domestic ops, and wartime readiness",
@@ -298,69 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582187/jtf-dc-soldier-injured-de-escalating-fight-benning-road-metro",
       "publishedAt": "2026-12-28T21:16:40Z"
-    },
-    {
-      "id": "3a6857692bc03b9081a171c9",
-      "title": "Polymarket bets placed before US strikes on Cuba, report says",
-      "summary": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
-      "publishedAt": "2026-12-28T21:12:53Z"
-    },
-    {
-      "id": "281da3b9e46a5dc83c7c658a",
-      "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-      "summary": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-      "publishedAt": "2026-12-28T21:02:20Z"
-    },
-    {
-      "id": "6244dccae8cb9869b588b6f6",
-      "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
-      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
-      "category": "Navy",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
-      "publishedAt": "2026-12-28T18:58:42Z"
-    },
-    {
-      "id": "0ca2890e1e5e40ee6934d60b",
-      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-      "summary": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed Monday.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-      "publishedAt": "2026-12-28T18:29:36Z"
-    },
-    {
-      "id": "9f6734dc485b8bcf65ff0c4b",
-      "title": "Kentucky National Guard promotes Futrell to colonel at historic Fort Boone",
-      "summary": "Kentucky Army National Guard officer Joshua Futrell celebrated his promotion to colonel surrounded by family, friends and fellow Service members at historic Fort Boone in Leslie Morris Park in Frankfort, Kentucky, Nov. 25, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582176/kentucky-national-guard-promotes-futrell-colonel-historic-fort-boone",
-      "publishedAt": "2026-12-28T17:20:30Z"
-    },
-    {
-      "id": "7dd70bb163156a3d65c1dde1",
-      "title": "Midnight mission: DLA Distribution logistician keeps fast-attack submarine underway",
-      "summary": "When an emergent mechanical requirement threatened the timeline of a U.S. Navy fast-attack submarine, a dedicated, after-hours team effort by Defense Logistics Agency Distribution Susquehanna military and civilian personnel ensured the vessel remained mission-ready.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582177/midnight-mission-dla-distribution-logistician-keeps-fast-attack-submarine-underway",
-      "publishedAt": "2026-12-28T17:06:46Z"
-    },
-    {
-      "id": "95506985bf20deb8818caaca",
-      "title": "Deployed maintainers complete expeditionary KC-46 refueling boom replacement",
-      "summary": "A team of 17 U.S. Air Force maintainers recently completed a KC-46A Pegasus aircraft refueling boom assembly replacement in the U.S. Central Command area of responsibility, proving that heavy component replacements can be performed rapidly at the tactical edge.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582170/deployed-maintainers-complete-expeditionary-kc-46-refueling-boom-replacement",
-      "publishedAt": "2026-12-28T16:44:09Z"
     }
   ],
   "nextPage": "pages/page-2.json"

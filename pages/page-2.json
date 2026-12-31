@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:31:41Z",
+  "generatedAt": "2026-12-31T17:15:48Z",
   "articles": [
+    {
+      "id": "3a6857692bc03b9081a171c9",
+      "title": "Polymarket bets placed before US strikes on Cuba, report says",
+      "summary": "Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/",
+      "publishedAt": "2026-12-28T21:12:53Z"
+    },
+    {
+      "id": "281da3b9e46a5dc83c7c658a",
+      "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+      "summary": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
+      "publishedAt": "2026-12-28T21:02:20Z"
+    },
+    {
+      "id": "6244dccae8cb9869b588b6f6",
+      "title": "USNI News Fleet and Marine Tracker: Dec. 28, 2026",
+      "summary": "These are the approximate positions of the U.S. Navy’s deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 28, 2026, based on Navy and public data. In cases in which a CSG or ARG is conducting disaggregated operations, the chart reflects the location of the capital ship.",
+      "category": "Navy",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/28/usni-news-fleet-and-marine-tracker-dec-28-2026",
+      "publishedAt": "2026-12-28T18:58:42Z"
+    },
+    {
+      "id": "0ca2890e1e5e40ee6934d60b",
+      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
+      "summary": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday’s strikes against Cuba, Gen. Dan Caine confirmed Monday.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
+      "publishedAt": "2026-12-28T18:29:36Z"
+    },
+    {
+      "id": "9f6734dc485b8bcf65ff0c4b",
+      "title": "Kentucky National Guard promotes Futrell to colonel at historic Fort Boone",
+      "summary": "Kentucky Army National Guard officer Joshua Futrell celebrated his promotion to colonel surrounded by family, friends and fellow Service members at historic Fort Boone in Leslie Morris Park in Frankfort, Kentucky, Nov. 25, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582176/kentucky-national-guard-promotes-futrell-colonel-historic-fort-boone",
+      "publishedAt": "2026-12-28T17:20:30Z"
+    },
+    {
+      "id": "7dd70bb163156a3d65c1dde1",
+      "title": "Midnight mission: DLA Distribution logistician keeps fast-attack submarine underway",
+      "summary": "When an emergent mechanical requirement threatened the timeline of a U.S. Navy fast-attack submarine, a dedicated, after-hours team effort by Defense Logistics Agency Distribution Susquehanna military and civilian personnel ensured the vessel remained mission-ready.",
+      "category": "Navy",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582177/midnight-mission-dla-distribution-logistician-keeps-fast-attack-submarine-underway",
+      "publishedAt": "2026-12-28T17:06:46Z"
+    },
+    {
+      "id": "95506985bf20deb8818caaca",
+      "title": "Deployed maintainers complete expeditionary KC-46 refueling boom replacement",
+      "summary": "A team of 17 U.S. Air Force maintainers recently completed a KC-46A Pegasus aircraft refueling boom assembly replacement in the U.S. Central Command area of responsibility, proving that heavy component replacements can be performed rapidly at the tactical edge.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582170/deployed-maintainers-complete-expeditionary-kc-46-refueling-boom-replacement",
+      "publishedAt": "2026-12-28T16:44:09Z"
+    },
     {
       "id": "50eff59ba07cea8df5c1ccd6",
       "title": "Kentucky Army National Guard officer promoted to lieutenant colonel",
@@ -298,69 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582094/legacy-formation-first-steps-fleet",
       "publishedAt": "2026-12-23T13:59:50Z"
-    },
-    {
-      "id": "77c783de7c48906eb63672c6",
-      "title": "Driving a Culture of Safety Across a Multinational Force",
-      "summary": "Multinational exercises such as U.S. Army Europe and Africa’s SWORD 27 demand more than tactical proficiency. They require disciplined, modern risk management integrated into every movement, decision, and phase of a commander’s planning cycle.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582088/driving-culture-safety-across-multinational-force",
-      "publishedAt": "2026-12-23T10:13:27Z"
-    },
-    {
-      "id": "572c8568e0d4d2d46f805483",
-      "title": "’Tis the season of giving: Warrior Division, ROK Soldiers share the gift of warmth",
-      "summary": "American and Korean Soldiers continue an enduring tradition of friendship, compassion and selfless service during the holidays. DONGDUCHEON, Republic of Korea — Not every Christmas gift comes wrapped in colorful paper or tied with a ribbon.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582087/tis-season-giving-warrior-division-rok-soldiers-share-gift-warmth",
-      "publishedAt": "2026-12-23T05:46:16Z"
-    },
-    {
-      "id": "045f64e75d427860409ff7b8",
-      "title": "Mustang of the Week: Senior Airman Jessica Mun",
-      "summary": "U.S. Air Force Senior Airman Jessica Mun, 51st Fighter Wing public affairs journeyman, was recognized as Mustang of the Week at Osan Air Base, Republic of Korea, Dec. 18, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582086/mustang-week-senior-airman-jessica-mun",
-      "publishedAt": "2026-12-23T03:35:04Z"
-    },
-    {
-      "id": "f4acbd337c8842500cbf604f",
-      "title": "Operation Santa Claus marks 70 years of bringing holiday cheer to rural Alaska",
-      "summary": "Celebrating 70 years of a holiday tradition rooted in Alaskans helping Alaskans, the Alaska National Guard partnered with The Salvation Army and community volunteers to deliver gifts for 262 children across five rural Alaska communities during the 2026 Operation Santa Claus season.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582085/operation-santa-claus-marks-70-years-bringing-holiday-cheer-rural-alaska",
-      "publishedAt": "2026-12-23T01:14:31Z"
-    },
-    {
-      "id": "fdd9e7c023c3f63fbfcf5d17",
-      "title": "102nd CERFP partners with Providence Medical Center hospitals on decontamination procedures",
-      "summary": "The Oregon National Guard's 102nd CERFP Team, in partnership with Providence Medical Center Hospitals, conducted a series of training sessions across Oregon in 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582083/102nd-cerfp-partners-with-providence-medical-center-hospitals-decontamination-procedures",
-      "publishedAt": "2026-12-23T00:58:25Z"
-    },
-    {
-      "id": "8536902f97c667d9ead8b6d0",
-      "title": "The Trump administration is planning to send additional personnel and resources to the U.S. naval base at Guantanamo Bay for military exercises, according to American officials, as questions swirl about potential U.S. ac",
-      "summary": "The Trump administration is planning to send additional personnel and resources to the U.S. naval base at Guantanamo Bay for military exercises, according to American officials, as questions swirl about potential U.S. action against Cuba. It is not necessarily related to any military operation against Havana, according to a U.S.",
-      "category": "Navy",
-      "sourceName": "Facebook",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ092bk9Yb3EteEVmWXNrbUJha1hRUW53WkdCODhkSThmOG1kcnRydlN1SjcxckFiVVhTWU1VTUtFRWxNQy1EX3pYOVBCejVZOUY5cUxzUXpDSGhrZGxtcEc4Rkh0UVNhZHhSQ1JxbGRrcWZFWHhaRlhZeWZoYjktZEpqTWdBWWVqemRVOEo5VExRcWRoUDhGeXhmSFdfT3pmeVQ5VEphYWV1ME1nS2V4TzUzb3daY1pHNjljc3JxbjZFdXFXdlFrYlFIMmdQNE5qeFFUdFpPTzBwNmdBeGhn?oc=5",
-      "publishedAt": "2026-12-22T23:40:41Z"
-    },
-    {
-      "id": "f5b0294cc9d3882ecbe1eb90",
-      "title": "DENTAC-HI and SRU Hawaii Bring Holiday Cheer to Military Families Through Toy Ruck Drive",
-      "summary": "WHEELER ARMY AIRFIELD, HAWAII — Approximately 65 U.S. Soldiers and civilians participated in a toy ruck drive at Wheeler Army Airfield, Hawaii on Dec. 11, collectively donating over 220 toys to the Armed Services YMCA at Wheeler Army Airfield. The toy drive was hosted by U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582078/dentac-hi-and-sru-hawaii-bring-holiday-cheer-military-families-through-toy-ruck-drive",
-      "publishedAt": "2026-12-22T22:41:56Z"
     }
   ],
   "nextPage": "page-3.json"
