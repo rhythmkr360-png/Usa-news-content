@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T17:15:48Z",
+  "generatedAt": "2026-12-31T23:39:46Z",
   "articles": [
+    {
+      "id": "ef8c16736b34b906102df91a",
+      "title": "New oxygen system at Wolf Creek Dam maximizes clean hydropower, improves Cumberland River water quality",
+      "summary": "An operational oxygen diffusion system at Wolf Creek Dam allows the U.S. Army Corps of Engineers Nashville District to produce clean hydropower at maximum capacity while preserving downstream water quality.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582348/new-oxygen-system-wolf-creek-dam-maximizes-clean-hydropower-improves-cumberland-river-water-quality",
+      "publishedAt": "2026-12-31T21:17:58Z"
+    },
+    {
+      "id": "7348e5e0d783c163366e4f6e",
+      "title": "Beyond the Uniform: Taking Control of Your Military Career",
+      "summary": "With a little over one year under his belt as a U.S. Army National Guardsmen, Pfc. Joshua Williams with the Mississippi National Guard, currently assigned to Joint Task Force-District of Columbia in support of the DC Safe and Beautiful mission, has actively chosen to take ownership of his professional journey and dictate the direction of his…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582345/beyond-uniform-taking-control-your-military-career",
+      "publishedAt": "2026-12-31T21:15:11Z"
+    },
+    {
+      "id": "977f93c6b1644b997b228c57",
+      "title": "Through the smoke: Ohio National Guard Soldiers put skills to test when training exercise turns into real-world response",
+      "summary": "Smoke from Canadian wildfires created hazardous air quality conditions during Combat Readiness Exercise 26-01 at Camp Grayling Joint Maneuver Training Center in Grayling, Mich., July 17, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582347/through-smoke-ohio-national-guard-soldiers-put-skills-test-training-exercise-turns-into-real-world-response",
+      "publishedAt": "2026-12-31T21:08:30Z"
+    },
+    {
+      "id": "885f86c102edc5781a0f5295",
+      "title": "America250 brings spotlight to Fort Campbell",
+      "summary": "Tens of thousands of individuals descended upon Fort Campbell on July 4, 2026, to celebrate the 250th anniversary of the United States. The event drew nation-wide and global attention as the only U.S. military installation to officially host an America250 Block Party.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582344/america250-brings-spotlight-fort-campbell",
+      "publishedAt": "2026-12-31T20:15:10Z"
+    },
+    {
+      "id": "0816d638aa19f9f84b88b230",
+      "title": "TACOM Teammate Spotlight: Lloyd Burns, award-winning auditor and athlete",
+      "summary": "In the gym and at the office, Lloyd Burns maximizes efficiency and tries to “keep the small problems small.” It’s an approach that led to a silver medal at the 2026 Adaptive CrossFit Games and one of the Army’s top risk management honors. In October, Burns received the Superior Risk Management and Internal Control Program Support Award.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582343/tacom-teammate-spotlight-lloyd-burns-award-winning-auditor-and-athlete",
+      "publishedAt": "2026-12-31T19:30:31Z"
+    },
+    {
+      "id": "7202ed2bc03d10cefa58b2c6",
+      "title": "DLA, Army partnership clears 1.3 million pounds of Pacific scrap, sets joint retrograde standard",
+      "summary": "Defense Logistics Agency Disposition Services personnel helped U.S. Army logisticians remove and process 1.3 million pounds of scrap material from the remote Kwajalein Atoll in the Pacific Ocean in late 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582341/dla-army-partnership-clears-13-million-pounds-pacific-scrap-sets-joint-retrograde-standard",
+      "publishedAt": "2026-12-31T18:33:26Z"
+    },
     {
       "id": "ac3c62bda98f762e14529bc8",
       "title": "FROM AFRICA TO AMERICA: An Airman’s Journey to Becoming a Medical Officer",
@@ -307,60 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582212/third-air-force-welcomes-new-commander",
       "publishedAt": "2026-12-29T14:56:39Z"
-    },
-    {
-      "id": "3cfb4de226c96a7616251c2d",
-      "title": "Report to Congress on U.S.-North Korea Relations",
-      "summary": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations. From the Report Since the breakdown in 2019 of negotiations between President Donald Trump and North Korean leader Kim Jong-un to freeze and dismantle the North’s nuclear weapons program, North Korea (the Democratic People’s Republic of Korea, or…",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
-      "publishedAt": "2026-12-29T14:32:30Z"
-    },
-    {
-      "id": "b5c206ffaaee967ea8f5651d",
-      "title": "Kentucky Army National Guard’s Fitzwater promoted to colonel in Lexington",
-      "summary": "Lt. Col. Christopher Fitzwater was promoted to colonel during a ceremony in Lexington, recognizing his career of service, leadership and overseas deployments.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582207/kentucky-army-national-guards-fitzwater-promoted-colonel-lexington",
-      "publishedAt": "2026-12-29T13:28:08Z"
-    },
-    {
-      "id": "89da3c677fbe7cd73691ef9c",
-      "title": "5 AF hosts third annual All-Japan Tactical C2 and IAMD conference",
-      "summary": "U.S. service members and Japan Self-Defense Force personnel attended the third annual All-Japan Tactical Command and Control and Integrated Air and Missile Defense conference at the 5th Air Force headquarters at Yokota Air Base, Japan, Dec. 2-4, 2026. The event spanned three days, each separated into different focuses including U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582199/5-af-hosts-third-annual-all-japan-tactical-c2-and-iamd-conference",
-      "publishedAt": "2026-12-29T02:48:32Z"
-    },
-    {
-      "id": "6519abdb418e17ecccf26785",
-      "title": "US prepared for retaliation by Cuba that never came",
-      "summary": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
-      "publishedAt": "2026-12-29T01:11:29Z"
-    },
-    {
-      "id": "691cc26c49156c7b810c6b58",
-      "title": "NMCSD becomes first Department of War facility recognized for safe use of AI in medical imaging",
-      "summary": "Artificial intelligence is playing a growing role in medical imaging nationwide, with more than 1,100 tools now authorized by the U.S. Food and Drug Administration. These tools have the potential to help care teams detect disease earlier, deliver results faster, and keep up with rising demand.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582191/nmcsd-becomes-first-department-war-facility-recognized-safe-use-ai-medical-imaging",
-      "publishedAt": "2026-12-28T21:43:12Z"
-    },
-    {
-      "id": "c70ced9fa05259e417a9f84c",
-      "title": "JTF-DC Soldier injured de-escalating fight at Benning Road Metro",
-      "summary": "WASHINGTON — A routine morning commute at Benning Road Metro Station took a sudden turn when a fight broke out just steps from the turnstiles and National Guardsmen stepped in to stop it on Dec. 18, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582187/jtf-dc-soldier-injured-de-escalating-fight-benning-road-metro",
-      "publishedAt": "2026-12-28T21:16:40Z"
     }
   ],
   "nextPage": "pages/page-2.json"

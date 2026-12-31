@@ -1,7 +1,61 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T17:15:48Z",
+  "generatedAt": "2026-12-31T23:39:46Z",
   "articles": [
+    {
+      "id": "3cfb4de226c96a7616251c2d",
+      "title": "Report to Congress on U.S.-North Korea Relations",
+      "summary": "The following is the Dec. 9, 2026, Congressional Research Service report, U.S.-North Korea Relations. From the Report Since the breakdown in 2019 of negotiations between President Donald Trump and North Korean leader Kim Jong-un to freeze and dismantle the North’s nuclear weapons program, North Korea (the Democratic People’s Republic of Korea, or…",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/29/report-to-congress-on-u-s-north-korea-relations-3",
+      "publishedAt": "2026-12-29T14:32:30Z"
+    },
+    {
+      "id": "b5c206ffaaee967ea8f5651d",
+      "title": "Kentucky Army National Guard’s Fitzwater promoted to colonel in Lexington",
+      "summary": "Lt. Col. Christopher Fitzwater was promoted to colonel during a ceremony in Lexington, recognizing his career of service, leadership and overseas deployments.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582207/kentucky-army-national-guards-fitzwater-promoted-colonel-lexington",
+      "publishedAt": "2026-12-29T13:28:08Z"
+    },
+    {
+      "id": "89da3c677fbe7cd73691ef9c",
+      "title": "5 AF hosts third annual All-Japan Tactical C2 and IAMD conference",
+      "summary": "U.S. service members and Japan Self-Defense Force personnel attended the third annual All-Japan Tactical Command and Control and Integrated Air and Missile Defense conference at the 5th Air Force headquarters at Yokota Air Base, Japan, Dec. 2-4, 2026. The event spanned three days, each separated into different focuses including U.S.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582199/5-af-hosts-third-annual-all-japan-tactical-c2-and-iamd-conference",
+      "publishedAt": "2026-12-29T02:48:32Z"
+    },
+    {
+      "id": "6519abdb418e17ecccf26785",
+      "title": "US prepared for retaliation by Cuba that never came",
+      "summary": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
+      "publishedAt": "2026-12-29T01:11:29Z"
+    },
+    {
+      "id": "691cc26c49156c7b810c6b58",
+      "title": "NMCSD becomes first Department of War facility recognized for safe use of AI in medical imaging",
+      "summary": "Artificial intelligence is playing a growing role in medical imaging nationwide, with more than 1,100 tools now authorized by the U.S. Food and Drug Administration. These tools have the potential to help care teams detect disease earlier, deliver results faster, and keep up with rising demand.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582191/nmcsd-becomes-first-department-war-facility-recognized-safe-use-ai-medical-imaging",
+      "publishedAt": "2026-12-28T21:43:12Z"
+    },
+    {
+      "id": "c70ced9fa05259e417a9f84c",
+      "title": "JTF-DC Soldier injured de-escalating fight at Benning Road Metro",
+      "summary": "WASHINGTON — A routine morning commute at Benning Road Metro Station took a sudden turn when a fight broke out just steps from the turnstiles and National Guardsmen stepped in to stop it on Dec. 18, 2026.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582187/jtf-dc-soldier-injured-de-escalating-fight-benning-road-metro",
+      "publishedAt": "2026-12-28T21:16:40Z"
+    },
     {
       "id": "3a6857692bc03b9081a171c9",
       "title": "Polymarket bets placed before US strikes on Cuba, report says",
@@ -307,60 +361,6 @@
       "sourceName": "Defense News",
       "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
       "publishedAt": "2026-12-23T16:47:15Z"
-    },
-    {
-      "id": "88bc968b0ed58532aa0b456c",
-      "title": "Tropic Thunder 2026: Puerto Rico strengthens contingency response and joint, multinational military readiness",
-      "summary": "Bringing together military capabilities from across the National Guard and multinational partners, Puerto Rico served as the strategic hub for Exercise Tropic Thunder 2026, a joint contingency response exercise successfully conducted Dec. 14-18, 2026, across Puerto Rico, the U.S. Virgin Islands and the Dominican Republic. Story by Siul R.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582100/tropic-thunder-2026-puerto-rico-strengthens-contingency-response-and-joint-multinational-military-readiness",
-      "publishedAt": "2026-12-23T15:58:51Z"
-    },
-    {
-      "id": "9d771b3e2b55bb051d76153e",
-      "title": "River Restoration Program Marks 40 Years of Innovation, Science, and Partnership",
-      "summary": "The U.S. Army Corps of Engineers, in partnership with the U.S. Geological Survey, U.S. Fish and Wildlife Service, and five Upper Midwest states, marks the 40th anniversary of the Upper Mississippi River Restoration (UMRR) Program this year.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582098/river-restoration-program-marks-40-years-innovation-science-and-partnership",
-      "publishedAt": "2026-12-23T15:09:37Z"
-    },
-    {
-      "id": "36150ce640a4f87bbb9754b8",
-      "title": "Building aviation readiness where it matters most",
-      "summary": "As regional conflict continues to challenge security across the Middle East, the mission of the Office of the Program Manager-Saudi Arabian National Guard (OPM-SANG) Aviation Division has become increasingly relevant. The division’s work is not limited to aircraft, equipment, or individual training events.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582093/building-aviation-readiness-matters-most",
-      "publishedAt": "2026-12-23T14:22:45Z"
-    },
-    {
-      "id": "5d029987714b7349afb11d0a",
-      "title": "Report: Assessment of Senior Service College Effectiveness",
-      "summary": "The following is an Assessment of Senior Service College Effectiveness, released Dec. 18, 2026, by the Department of Defense. The report was prepared by U.S. Air Force retired Col. Rob Maness and U.S. Army retired colonels Thomas Anderson and Kurt Schlichter for Defense Secretary Pete Hegseth.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/23/report-assessment-of-senior-service-college-effectiveness",
-      "publishedAt": "2026-12-23T14:10:40Z"
-    },
-    {
-      "id": "8624a1c2f686700aaa1d56fe",
-      "title": "EMPLOYEE SPOTLIGHT: Marshall Plumley, Regional Program Manager",
-      "summary": "In 25 years with the U.S. Army Corps of Engineers, Rock Island District, Marshall Plumley’s desk hasn’t moved more than 20 feet from where he started on the second floor of the Clock Tower Building in October 2001.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582095/employee-spotlight-marshall-plumley-regional-program-manager",
-      "publishedAt": "2026-12-23T14:10:17Z"
-    },
-    {
-      "id": "a6587222644d101714d62f39",
-      "title": "A Legacy in Formation: From First Steps to the Fleet",
-      "summary": "The toddler Cmdr. Cory Flament once watched stumbling around his kitchen is now the same young woman marching into the Great Lakes Drill Hall, ready to serve her country.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582094/legacy-formation-first-steps-fleet",
-      "publishedAt": "2026-12-23T13:59:50Z"
     }
   ],
   "nextPage": "page-3.json"
