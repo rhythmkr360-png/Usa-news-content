@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T23:40:01Z",
+  "generatedAt": "2026-12-31T06:31:41Z",
   "articles": [
+    {
+      "id": "2312eb85da5a7bfeaaec9c7c",
+      "title": "Air National Guard’s 2026: Record deployments, domestic ops, and wartime readiness",
+      "summary": "The Air National Guard activated more than 6,500 Airmen from more than 40 wings in 15 days for Operation Epic Fury, reportedly its fastest and largest deployment ever.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582302/air-national-guards-2026-record-deployments-domestic-ops-and-wartime-readiness",
+      "publishedAt": "2026-12-31T00:51:45Z"
+    },
     {
       "id": "832e9e6d93528415cdf2f8b0",
       "title": "China Studying 6th Generation Carrier Fighter, Says Pentagon",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582170/deployed-maintainers-complete-expeditionary-kc-46-refueling-boom-replacement",
       "publishedAt": "2026-12-28T16:44:09Z"
-    },
-    {
-      "id": "50eff59ba07cea8df5c1ccd6",
-      "title": "Kentucky Army National Guard officer promoted to lieutenant colonel",
-      "summary": "U.S. Army Maj. Jacob S. Lee was promoted to lieutenant colonel during a ceremony in Mt. Washington, Ky., Dec. 4, recognizing his continued service and leadership in the Kentucky Army National Guard. Lee emphasized the importance of building relationships, earning trust and developing others, while Col.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582166/kentucky-army-national-guard-officer-promoted-lieutenant-colonel",
-      "publishedAt": "2026-12-28T15:39:04Z"
     }
   ],
   "nextPage": "pages/page-2.json"

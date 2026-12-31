@@ -1,7 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T23:40:01Z",
+  "generatedAt": "2026-12-31T06:31:41Z",
   "articles": [
+    {
+      "id": "50eff59ba07cea8df5c1ccd6",
+      "title": "Kentucky Army National Guard officer promoted to lieutenant colonel",
+      "summary": "U.S. Army Maj. Jacob S. Lee was promoted to lieutenant colonel during a ceremony in Mt. Washington, Ky., Dec. 4, recognizing his continued service and leadership in the Kentucky Army National Guard. Lee emphasized the importance of building relationships, earning trust and developing others, while Col.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582166/kentucky-army-national-guard-officer-promoted-lieutenant-colonel",
+      "publishedAt": "2026-12-28T15:39:04Z"
+    },
     {
       "id": "d895d98d752acc7d0f4baa79",
       "title": "Trump, Hegseth post about Cuba strikes",
@@ -352,15 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582078/dentac-hi-and-sru-hawaii-bring-holiday-cheer-military-families-through-toy-ruck-drive",
       "publishedAt": "2026-12-22T22:41:56Z"
-    },
-    {
-      "id": "6c7fdc97a532fcbad3662ece",
-      "title": "Class 57 graduates from the Wisconsin Challenge Academy",
-      "summary": "Wisconsin National Guard leaders, state congressional representatives, academy staff, families and friends gathered at Lincoln High School Dec. 19, 2026, to witness the Wisconsin Challenge Academy’s Class 57 commencement ceremony.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582075/class-57-graduates-wisconsin-challenge-academy",
-      "publishedAt": "2026-12-22T21:52:47Z"
     }
   ],
   "nextPage": "page-3.json"
