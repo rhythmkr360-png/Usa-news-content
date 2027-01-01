@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T23:39:46Z",
+  "generatedAt": "2027-01-01T07:00:59Z",
   "articles": [
+    {
+      "id": "efe89e97d2b40d6c5e57635e",
+      "title": "Kentucky Army National Guard flight surgeon promoted to colonel",
+      "summary": "U.S. Army Lt. Col. Ronald Shashy was promoted to colonel during a ceremony Dec. 5 at the Army Aviation Support Facility in Frankfort. After a 24-year break in service, Shashy returned to the Kentucky Army National Guard, where he serves as the 63rd Theater Aviation Brigade flight surgeon and Kentucky state medical review officer.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582108/kentucky-army-national-guard-flight-surgeon-promoted-colonel",
+      "publishedAt": "2026-12-23T17:10:02Z"
+    },
+    {
+      "id": "497898fdd4ad8c6869a3e820",
+      "title": "Analysis: 2027, the year of unfinished wars?",
+      "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
+      "publishedAt": "2026-12-23T16:47:15Z"
+    },
     {
       "id": "88bc968b0ed58532aa0b456c",
       "title": "Tropic Thunder 2026: Puerto Rico strengthens contingency response and joint, multinational military readiness",
@@ -307,33 +325,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/581967/army-activates-476th-transportation-company-strengthens-maritime-capabilities-indo-pacific",
       "publishedAt": "2026-12-22T07:48:02Z"
-    },
-    {
-      "id": "058b5cae7330c808bcb76498",
-      "title": "U.S. Marines with 3rd Distribution Support Battalion conduct Autonomous Low-Profile Vessel training",
-      "summary": "U.S. Marines with Maritime Distribution Company, 3rd Distribution Support Battalion, 3rd Marine Logistics Group, conducted Autonomous Low-Profile Vessel (ALPV) training on Okinawa, Japan, Dec. 9, 2026.",
-      "category": "Marine Corps",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581963/us-marines-with-3rd-distribution-support-battalion-conduct-autonomous-low-profile-vessel-training",
-      "publishedAt": "2026-12-22T01:38:44Z"
-    },
-    {
-      "id": "0900a9127ef5382754ee4419",
-      "title": "JBER honors veterans with Wreaths Across America",
-      "summary": "The Joint Base Elmendorf-Richardson community gathered to remember and honor those who have served during the annual Wreaths Across America event at JBER Dec. 26, 2026. Every December, cemeteries and military burial sites across the country hold a special ceremony to honor deceased U.S.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581962/jber-honors-veterans-with-wreaths-across-america",
-      "publishedAt": "2026-12-22T01:32:11Z"
-    },
-    {
-      "id": "b2e41a48082dc7ba0aa57f7b",
-      "title": "169th Fighter Wing Airmen return from deployment to CENTCOM",
-      "summary": "Airmen assigned to the South Carolina Air National Guard’s 169th Fighter Wing returned home December 21, 2026 after completing a historic deployment to the U.S. Central Command area of responsibility.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581960/169th-fighter-wing-airmen-return-deployment-centcom",
-      "publishedAt": "2026-12-22T01:13:18Z"
     }
   ]
 }

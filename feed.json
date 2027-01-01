@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T23:39:46Z",
+  "generatedAt": "2027-01-01T07:00:59Z",
   "articles": [
+    {
+      "id": "38382ec7c6e8992b51cd788a",
+      "title": "DLA Weapons Support salutes 251 years of Marine readiness",
+      "summary": "The Defense Logistics Agency Weapons Support workforce marked the 251st birthday of the United States Marine Corps with observances held at Defense Supply Center Richmond, Virginia, and its headquarters at Defense Supply Center Columbus, Ohio, Nov. 10.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582361/dla-weapons-support-salutes-251-years-marine-readiness",
+      "publishedAt": "2027-01-01T04:32:17Z"
+    },
+    {
+      "id": "9bb186e32135fb6931a46340",
+      "title": "W. Va. Guard names Best Warriors ahead of Region II competition",
+      "summary": "After a grueling three-day competition, Spc. Isaiah Fox and Staff Sgt. Logan Fley earned the titles of West Virginia Army National Guard Soldier and Noncommissioned Officer of the Year, during the annual Best Warrior Competition held Apr. 10-12, 2026 at Camp Dawson, in Kingwood, West Virginia.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582349/w-va-guard-names-best-warriors-ahead-region-ii-competition",
+      "publishedAt": "2027-01-01T01:23:26Z"
+    },
     {
       "id": "ef8c16736b34b906102df91a",
       "title": "New oxygen system at Wolf Creek Dam maximizes clean hydropower, improves Cumberland River water quality",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582216/national-guard-delivers-home-and-abroad-americas-250th-year",
       "publishedAt": "2026-12-29T15:57:22Z"
-    },
-    {
-      "id": "04247598caec052c869c4296",
-      "title": "Beyond the Mission: World-Class Airmen",
-      "summary": "This was a momentous year across the U.S. Air Forces in Europe – Air Forces Africa area of responsibility. Operating across two continents and within an increasingly complex security environment, USAFE-AFAFRICA Airmen excelled across the operational spectrum as decorated technicians, lifesavers, Hollywood stars, Olympic competitors and joint-force…",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582214/beyond-mission-world-class-airmen",
-      "publishedAt": "2026-12-29T15:00:59Z"
-    },
-    {
-      "id": "5e9f10222b4f5f09a00e98ad",
-      "title": "Third Air Force welcomes new commander",
-      "summary": "U.S. Air Force Brig. Gen. Kurt C. Helphinstine assumed command of Third Air Force during a brief ceremony, Dec. 7, 2026, at Ramstein Air Base, Germany.",
-      "category": "Air Force",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582212/third-air-force-welcomes-new-commander",
-      "publishedAt": "2026-12-29T14:56:39Z"
     }
   ],
   "nextPage": "pages/page-2.json"

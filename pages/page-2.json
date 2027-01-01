@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T23:39:46Z",
+  "generatedAt": "2027-01-01T07:00:59Z",
   "articles": [
+    {
+      "id": "04247598caec052c869c4296",
+      "title": "Beyond the Mission: World-Class Airmen",
+      "summary": "This was a momentous year across the U.S. Air Forces in Europe – Air Forces Africa area of responsibility. Operating across two continents and within an increasingly complex security environment, USAFE-AFAFRICA Airmen excelled across the operational spectrum as decorated technicians, lifesavers, Hollywood stars, Olympic competitors and joint-force…",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582214/beyond-mission-world-class-airmen",
+      "publishedAt": "2026-12-29T15:00:59Z"
+    },
+    {
+      "id": "5e9f10222b4f5f09a00e98ad",
+      "title": "Third Air Force welcomes new commander",
+      "summary": "U.S. Air Force Brig. Gen. Kurt C. Helphinstine assumed command of Third Air Force during a brief ceremony, Dec. 7, 2026, at Ramstein Air Base, Germany.",
+      "category": "Air Force",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582212/third-air-force-welcomes-new-commander",
+      "publishedAt": "2026-12-29T14:56:39Z"
+    },
     {
       "id": "3cfb4de226c96a7616251c2d",
       "title": "Report to Congress on U.S.-North Korea Relations",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582114/registration-now-open-2027-us-army-small-arms-championships",
       "publishedAt": "2026-12-23T18:35:37Z"
-    },
-    {
-      "id": "efe89e97d2b40d6c5e57635e",
-      "title": "Kentucky Army National Guard flight surgeon promoted to colonel",
-      "summary": "U.S. Army Lt. Col. Ronald Shashy was promoted to colonel during a ceremony Dec. 5 at the Army Aviation Support Facility in Frankfort. After a 24-year break in service, Shashy returned to the Kentucky Army National Guard, where he serves as the 63rd Theater Aviation Brigade flight surgeon and Kentucky state medical review officer.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582108/kentucky-army-national-guard-flight-surgeon-promoted-colonel",
-      "publishedAt": "2026-12-23T17:10:02Z"
-    },
-    {
-      "id": "497898fdd4ad8c6869a3e820",
-      "title": "Analysis: 2027, the year of unfinished wars?",
-      "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/",
-      "publishedAt": "2026-12-23T16:47:15Z"
     }
   ],
   "nextPage": "page-3.json"
