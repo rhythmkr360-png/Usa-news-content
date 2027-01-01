@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:00:59Z",
+  "generatedAt": "2027-01-01T17:29:28Z",
   "articles": [
+    {
+      "id": "9db0b3992202300977b03625",
+      "title": "A mission of gratitude: Students reach soldiers deployed overseas in Lithuania",
+      "summary": "PABRADĖ, Lithuania — Before becoming an armor officer in the U.S. Army, Gunnar Oldre spent his days substitute teaching in his hometown of Luverne, Minnesota.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582365/mission-gratitude-students-reach-soldiers-deployed-overseas-lithuania",
+      "publishedAt": "2027-01-01T15:35:21Z"
+    },
+    {
+      "id": "a9346f2155c548b0cb04f7e6",
+      "title": "100 years strong: AO’s Maintain Ordnance Superiority",
+      "summary": "U.S. Navy Aviation Ordnancemen (AO’s) aboard Nimitz-class aircraft carrier USS Dwight D. Eisenhower (CVN 69) gathered together on March 2, 2026 for their rate’s 100th birthday celebration.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582356/100-years-strong-aos-maintain-ordnance-superiority",
+      "publishedAt": "2027-01-01T13:18:32Z"
+    },
+    {
+      "id": "07b1a779397addd97949478f",
+      "title": "Introducing: LIFEBOSS Life",
+      "summary": "Being on the larger U.S. Navy ships such as Nimitz-class aircraft carrier, USS Dwight D. Eisenhower (CVN 69) can have perks like the presence of two civilian Embedded Integrated Prevention Counselors (EIPC), more commonly known as Life Bosses, that assist in taking some of the pressure off of medical by teaching courses and life skills that…",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582358/introducing-lifeboss-life",
+      "publishedAt": "2027-01-01T13:18:32Z"
+    },
     {
       "id": "38382ec7c6e8992b51cd788a",
       "title": "DLA Weapons Support salutes 251 years of Marine readiness",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582232/maloneys-promotion-reflects-decade-field-artillery-leadership",
       "publishedAt": "2026-12-29T17:52:25Z"
-    },
-    {
-      "id": "5adbe6660569579e36b33f8c",
-      "title": "Fort Campbell celebrates Freedom 250 with U.S. Army and DynaCam",
-      "summary": "The U.S. Army and DynaCam are bringing the Connor O’Sully Drifting experience to the AAFES Main Exchange Friday, July 24, from 2 - 5 p.m. for an exclusive drifting exhibition as part of Freedom 250. “Formula Drift is all about teamwork, discipline, and pushing limits,” said Formula Drift Pro Driver Connor O’Sullivan of O’Sully Racing.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582235/fort-campbell-celebrates-freedom-250-with-us-army-and-dynacam",
-      "publishedAt": "2026-12-29T17:45:27Z"
-    },
-    {
-      "id": "f453f20d9c7267d8ceeedc18",
-      "title": "Top 2026 USNI News Stories",
-      "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026.",
-      "category": "Defense",
-      "sourceName": "USNI News",
-      "sourceUrl": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
-      "publishedAt": "2026-12-29T16:07:04Z"
-    },
-    {
-      "id": "2316520da8fdb0de848f112e",
-      "title": "National Guard delivers at home and abroad in America’s 250th year",
-      "summary": "As the United States marked 250 years of independence in 2026, National Guard members fought overseas, defended the homeland, rescued Americans from natural disasters and trained alongside allies and partners worldwide.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582216/national-guard-delivers-home-and-abroad-americas-250th-year",
-      "publishedAt": "2026-12-29T15:57:22Z"
     }
   ],
   "nextPage": "pages/page-2.json"

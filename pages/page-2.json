@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:00:59Z",
+  "generatedAt": "2027-01-01T17:29:28Z",
   "articles": [
+    {
+      "id": "5adbe6660569579e36b33f8c",
+      "title": "Fort Campbell celebrates Freedom 250 with U.S. Army and DynaCam",
+      "summary": "The U.S. Army and DynaCam are bringing the Connor O’Sully Drifting experience to the AAFES Main Exchange Friday, July 24, from 2 - 5 p.m. for an exclusive drifting exhibition as part of Freedom 250. “Formula Drift is all about teamwork, discipline, and pushing limits,” said Formula Drift Pro Driver Connor O’Sullivan of O’Sully Racing.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582235/fort-campbell-celebrates-freedom-250-with-us-army-and-dynacam",
+      "publishedAt": "2026-12-29T17:45:27Z"
+    },
+    {
+      "id": "f453f20d9c7267d8ceeedc18",
+      "title": "Top 2026 USNI News Stories",
+      "summary": "From the South China Sea to the Caribbean, from the U.S. offensive against Iran to North Korea’s naval advancements, from confirmation hearings to command reliefs – USNI News published more than 900 stories in 2026.",
+      "category": "Defense",
+      "sourceName": "USNI News",
+      "sourceUrl": "https://news.usni.org/2026/12/29/top-2026-usni-news-stories",
+      "publishedAt": "2026-12-29T16:07:04Z"
+    },
+    {
+      "id": "2316520da8fdb0de848f112e",
+      "title": "National Guard delivers at home and abroad in America’s 250th year",
+      "summary": "As the United States marked 250 years of independence in 2026, National Guard members fought overseas, defended the homeland, rescued Americans from natural disasters and trained alongside allies and partners worldwide.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582216/national-guard-delivers-home-and-abroad-americas-250th-year",
+      "publishedAt": "2026-12-29T15:57:22Z"
+    },
     {
       "id": "04247598caec052c869c4296",
       "title": "Beyond the Mission: World-Class Airmen",
@@ -334,33 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582123/minnesota-national-guard-host-ribbon-cutting-state-art-fitness-center",
       "publishedAt": "2026-12-23T20:07:58Z"
-    },
-    {
-      "id": "a9ffddf01b5de2881c4b1072",
-      "title": "U.S. Army Contracting Command-Redstone Arsenal honors D'Ambrosio's 40 years of federal service",
-      "summary": "REDSTONE ARSENAL, Ala. – Deisy R. D’Ambrosio was honored for 40 years of combined military and federal civilian service during a retirement ceremony on Dec. 16, 2026, at the U.S Army Aviation and Missile Command’s Executive Dining Room in the Sparkman Center Complex.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582119/us-army-contracting-command-redstone-arsenal-honors-dambrosios-40-years-federal-service",
-      "publishedAt": "2026-12-23T20:06:45Z"
-    },
-    {
-      "id": "403509edf9ef3615d90b001e",
-      "title": "Blejski promoted to major general in Fort Huachuca ceremony",
-      "summary": "The commanding general of the U.S. Army Intelligence Center of Excellence was promoted to major general during a ceremony at Fort Huachuca, Dec. 23. Maj. Gen. James T.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582117/blejski-promoted-major-general-fort-huachuca-ceremony",
-      "publishedAt": "2026-12-23T19:16:01Z"
-    },
-    {
-      "id": "acf98cefea1b6020e48ce774",
-      "title": "Registration Now Open for 2027 U.S. Army Small Arms Championships",
-      "summary": "The U.S. Army Marksmanship Unit (USAMU) announces that registration is now open for the 2027 U.S. Army Small Arms Championships, commonly known as \"All Army,\" scheduled for March 16-18, 2027, at Fort Benning, Georgia.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582114/registration-now-open-2027-us-army-small-arms-championships",
-      "publishedAt": "2026-12-23T18:35:37Z"
     }
   ],
   "nextPage": "page-3.json"

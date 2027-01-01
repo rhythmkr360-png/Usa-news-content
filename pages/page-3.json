@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:00:59Z",
+  "generatedAt": "2027-01-01T17:29:28Z",
   "articles": [
+    {
+      "id": "a9ffddf01b5de2881c4b1072",
+      "title": "U.S. Army Contracting Command-Redstone Arsenal honors D'Ambrosio's 40 years of federal service",
+      "summary": "REDSTONE ARSENAL, Ala. – Deisy R. D’Ambrosio was honored for 40 years of combined military and federal civilian service during a retirement ceremony on Dec. 16, 2026, at the U.S Army Aviation and Missile Command’s Executive Dining Room in the Sparkman Center Complex.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582119/us-army-contracting-command-redstone-arsenal-honors-dambrosios-40-years-federal-service",
+      "publishedAt": "2026-12-23T20:06:45Z"
+    },
+    {
+      "id": "403509edf9ef3615d90b001e",
+      "title": "Blejski promoted to major general in Fort Huachuca ceremony",
+      "summary": "The commanding general of the U.S. Army Intelligence Center of Excellence was promoted to major general during a ceremony at Fort Huachuca, Dec. 23. Maj. Gen. James T.",
+      "category": "Defense",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582117/blejski-promoted-major-general-fort-huachuca-ceremony",
+      "publishedAt": "2026-12-23T19:16:01Z"
+    },
+    {
+      "id": "acf98cefea1b6020e48ce774",
+      "title": "Registration Now Open for 2027 U.S. Army Small Arms Championships",
+      "summary": "The U.S. Army Marksmanship Unit (USAMU) announces that registration is now open for the 2027 U.S. Army Small Arms Championships, commonly known as \"All Army,\" scheduled for March 16-18, 2027, at Fort Benning, Georgia.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582114/registration-now-open-2027-us-army-small-arms-championships",
+      "publishedAt": "2026-12-23T18:35:37Z"
+    },
     {
       "id": "efe89e97d2b40d6c5e57635e",
       "title": "Kentucky Army National Guard flight surgeon promoted to colonel",
@@ -244,87 +271,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582028/us-marine-creates-gy6lift-app-mitigate-drunk-driving",
       "publishedAt": "2026-12-22T17:45:21Z"
-    },
-    {
-      "id": "ae59a69c7cfd9b37c51476f0",
-      "title": "Rooted in service: Natick’s Trees for Soldiers continues to grow",
-      "summary": "U.S. Army Garrison Natick partnered with Operation Service and VFW Massachusetts to distribute 200 Christmas trees to service members, veterans and their families at the third annual Trees for Soldiers giveaway Dec. 4, 2026.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582023/rooted-service-naticks-trees-soldiers-continues-grow",
-      "publishedAt": "2026-12-22T17:22:29Z"
-    },
-    {
-      "id": "4d7338a1324ec684350118ab",
-      "title": "From training to reality: Tennessee National Guard medic renders aid in Memphis",
-      "summary": "Tennessee Army National Guard Spc. William Fite applied his combat medic training to render emergency medical aid to three shooting victims in Memphis, Tennessee, Dec. 20, 2026, while supporting the Memphis Safe Task Force.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582020/training-reality-tennessee-national-guard-medic-renders-aid-memphis",
-      "publishedAt": "2026-12-22T17:20:44Z"
-    },
-    {
-      "id": "6c02a60ea088ad2e2b4a7099",
-      "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
-      "summary": "The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.",
-      "category": "Navy",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
-      "publishedAt": "2026-12-22T15:31:28Z"
-    },
-    {
-      "id": "c0fd4418fad521cde4a6691b",
-      "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
-      "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-      "category": "Defense",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-      "publishedAt": "2026-12-22T14:42:00Z"
-    },
-    {
-      "id": "a758873b83c9cd05a09b6e97",
-      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
-      "summary": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.",
-      "category": "Space Force",
-      "sourceName": "Defense News",
-      "sourceUrl": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-      "publishedAt": "2026-12-22T13:42:24Z"
-    },
-    {
-      "id": "49704a88426448906e0a53bb",
-      "title": "What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue?",
-      "summary": "U.S. Africa Command sent an autonomous Cessna 208B flying more than 687 miles over Morocco to demonstrate a new option in the world of aerial medevac missions. The post What does a pilotless Cessna flying 680 miles mean for the future of combat search and rescue? appeared first on Task & Purpose .",
-      "category": "Defense",
-      "sourceName": "Task & Purpose",
-      "sourceUrl": "https://taskandpurpose.com/news/autonomous-cessna-medevac-africa-command/",
-      "publishedAt": "2026-12-22T13:00:00Z"
-    },
-    {
-      "id": "dd38ac2c8185e763a5f6a448",
-      "title": "US, African partners continue planning for African Lion 2027",
-      "summary": "AGADIR, Morocco — U.S. Army Southern European Task Force, Africa (SETAF-AF) and the Royal Moroccan Armed Forces (Forces Armées Royales or \"FAR\") hosted the African Lion 2027 Main Planning Event in Agadir, Dec.",
-      "category": "Defense",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581970/us-african-partners-continue-planning-african-lion-2027",
-      "publishedAt": "2026-12-22T10:10:26Z"
-    },
-    {
-      "id": "53f4100dc1a80508de080138",
-      "title": "USS Mustin returns to Yokosuka following 252-day patrol",
-      "summary": "Forward-deployed U.S. Navy Arleigh Burke-class guided-missile destroyer USS Mustin (DDG 89) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 22, concluding a highly successful 252-day patrol focused on regional stability across the Indo-Pacific.",
-      "category": "Navy",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581969/uss-mustin-returns-yokosuka-following-252-day-patrol",
-      "publishedAt": "2026-12-22T09:50:06Z"
-    },
-    {
-      "id": "f04709292e73ac219e092a58",
-      "title": "Army activates 476th Transportation Company, strengthens maritime capabilities in the Indo-Pacific",
-      "summary": "The U.S. Army activated the 476th Transportation Company (Composite Watercraft Company) during a ceremony Dec. 17, 2026, at Yokohama North Dock, Japan. Assigned to the 765th Transportation (Terminal) Battalion, 45th Sustainment Brigade, the company strengthens U.S.-Japan maritime mobility and logistics capabilities throughout the Indo-Pacific.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/581967/army-activates-476th-transportation-company-strengthens-maritime-capabilities-indo-pacific",
-      "publishedAt": "2026-12-22T07:48:02Z"
     }
   ]
 }
