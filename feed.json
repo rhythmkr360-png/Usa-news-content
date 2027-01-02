@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T23:44:42Z",
+  "generatedAt": "2027-01-02T06:31:01Z",
   "articles": [
+    {
+      "id": "b734b0fc2875f20b9dc51878",
+      "title": "Tennessee National Guard supports New Year's Eve festivities on Beale Street",
+      "summary": "More than 100 Tennessee National Guard Soldiers supporting the Memphis Safe Task Force assisted local law enforcement during New Year's Eve festivities on Beale Street in Memphis, Tennessee.",
+      "category": "Army",
+      "sourceName": "DVIDS U.S. Military News",
+      "sourceUrl": "https://www.dvidshub.net/news/582367/tennessee-national-guard-supports-new-years-eve-festivities-beale-street",
+      "publishedAt": "2027-01-02T03:15:31Z"
+    },
+    {
+      "id": "d630a050ca5bc3a240dece20",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "summary": "U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks.",
+      "category": "Defense",
+      "sourceName": "Defense News",
+      "sourceUrl": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+      "publishedAt": "2027-01-02T01:05:47Z"
+    },
     {
       "id": "9db0b3992202300977b03625",
       "title": "A mission of gratitude: Students reach soldiers deployed overseas in Lithuania",
@@ -343,24 +361,6 @@
       "sourceName": "DVIDS U.S. Military News",
       "sourceUrl": "https://www.dvidshub.net/news/582238/rear-adm-benjamin-f-isherwood-helped-usher-navy-into-age-steam",
       "publishedAt": "2026-12-29T18:39:28Z"
-    },
-    {
-      "id": "931016a463bf9b9e44ef9fa0",
-      "title": "Oregon National Guard Looks Back on a Year of Challenges and Growth in 2026",
-      "summary": "Looking back at 2026, the Oregon National Guard supported operations both overseas and at home during one of the worst wildfire seasons in the state's history. Citizen Soldiers and Airmen responded to every mission while keeping pace with their training and changes to their military occupations and skill sets.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582230/oregon-national-guard-looks-back-year-challenges-and-growth-2026",
-      "publishedAt": "2026-12-29T18:09:05Z"
-    },
-    {
-      "id": "c2c85b240637d2aa293d95f8",
-      "title": "Maloney’s promotion reflects decade of field artillery leadership",
-      "summary": "Kentucky Army National Guard Maj. Shannon Maloney, a trailblazer in the state’s field artillery community, was promoted to lieutenant colonel during a ceremony in Midway, Kentucky, Dec. 2, 2026.",
-      "category": "Army",
-      "sourceName": "DVIDS U.S. Military News",
-      "sourceUrl": "https://www.dvidshub.net/news/582232/maloneys-promotion-reflects-decade-field-artillery-leadership",
-      "publishedAt": "2026-12-29T17:52:25Z"
     }
   ],
   "nextPage": "pages/page-2.json"
